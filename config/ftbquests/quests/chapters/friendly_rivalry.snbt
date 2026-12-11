@@ -1,0 +1,739 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "friendly_rivalry"
+	group: "58765D35573D3B25"
+	icon: {
+		id: "minecraft:firework_rocket"
+	}
+	id: "4561A0E1EB6B80D0"
+	images: [ ]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "minecraft:cake"
+			}
+			id: "245EDE441027AE30"
+			rewards: [
+				{
+					id: "048ED9346E16564B"
+					item: {
+						count: 1
+						id: "naturalist:plush_bear"
+					}
+					type: "item"
+				}
+				{
+					id: "266DAF585C8496B4"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					id: "49AFE22AC394525C"
+					item: {
+						count: 1
+						id: "duckling:cooked_duck"
+					}
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "7A27EE9A5D875834"
+					item: {
+						count: 1
+						id: "naturalist:cooked_duck"
+					}
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "752D18E8EA34D115"
+					item: {
+						count: 1
+						id: "naturalist:cooked_venison"
+					}
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "70596D111A102D3A"
+					item: {
+						count: 1
+						id: "naturalist:cooked_crab_meat"
+					}
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "08A08535E110D131"
+					item: {
+						count: 1
+						id: "naturalist:cooked_bass"
+					}
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "601BA68216554532"
+					item: {
+						count: 1
+						id: "duckling:holiday_fruit_cake"
+					}
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "1BD4F89B52E18D77"
+					item: {
+						count: 1
+						id: "minecraft:cake"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "minecraft:jukebox"
+			}
+			id: "68D700554ABDC94B"
+			rewards: [
+				{
+					count: 16
+					id: "6344DC143BB00358"
+					item: {
+						count: 1
+						id: "minecraft:firework_rocket"
+					}
+					type: "item"
+				}
+				{
+					id: "53F69CDDB4335FF7"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					id: "1A24E770480DD3B1"
+					item: {
+						count: 1
+						id: "minecraft:jukebox"
+					}
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "6DE0ADBF622060F8"
+					item: {
+						count: 1
+						id: "naturalist:music_disc_wild_ones"
+					}
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "6B5256C9E4931B25"
+					item: {
+						count: 1
+						id: "naturalist:music_disc_death_by_hogs"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "waystones:waystone"
+			}
+			id: "652972B98B026139"
+			rewards: [
+				{
+					id: "28DB217BA05E680C"
+					item: {
+						count: 1
+						id: "minecraft:goat_horn"
+					}
+					type: "item"
+				}
+				{
+					id: "643DF6654BD0C0E6"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					count: 8L
+					id: "18971393D5476E4C"
+					item: {
+						count: 1
+						id: "waystones:waystone"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "ironfurnaces:million_furnace"
+			}
+			id: "7363EA98882E9077"
+			rewards: [
+				{
+					count: 16
+					id: "62D48823E1192385"
+					item: {
+						count: 1
+						id: "minecraft:firework_rocket"
+					}
+					type: "item"
+				}
+				{
+					id: "6F28BE8A01719FD1"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					id: "3613DC0B8F741096"
+					item: {
+						count: 1
+						id: "ironfurnaces:million_furnace"
+					}
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "minecraft:compass"
+			}
+			id: "500D6351087468DF"
+			rewards: [
+				{
+					count: 16
+					id: "7BD0ABB56D8B49BE"
+					item: {
+						count: 1
+						id: "minecraft:firework_rocket"
+					}
+					type: "item"
+				}
+				{
+					id: "5F80FB2FF49E8841"
+					type: "xp"
+					xp: 500
+				}
+			]
+			tasks: [
+				{
+					biome: "biomeswevegone:crag_gardens"
+					id: "53FDC5E77912C273"
+					type: "biome"
+				}
+				{
+					biome: "biomeswevegone:dead_sea"
+					id: "5029B30834FFF79F"
+					type: "biome"
+				}
+				{
+					biome: "biomeswevegone:enchanted_tangle"
+					id: "4878DDF291AF4730"
+					type: "biome"
+				}
+				{
+					biome: "biomeswevegone:ironwood_gour"
+					id: "6265319A626FCF56"
+					type: "biome"
+				}
+				{
+					biome: "biomeswevegone:pale_bog"
+					id: "188414B7A1E46098"
+					type: "biome"
+				}
+				{
+					biome: "biomeswevegone:red_rock_peaks"
+					id: "664E81A3AF34F9BD"
+					type: "biome"
+				}
+				{
+					biome: "biomeswevegone:skyris_vale"
+					id: "2E096BFAB3DADF70"
+					type: "biome"
+				}
+				{
+					biome: "biomeswevegone:weeping_witch_forest"
+					id: "4EF6A77041658C5C"
+					type: "biome"
+				}
+				{
+					biome: "biomeswevegone:white_mangrove_marshes"
+					id: "5FF915A9D8ECFD7B"
+					type: "biome"
+				}
+				{
+					biome: "biomeswevegone:cika_woods"
+					id: "6F5EFB2E6A41BE85"
+					type: "biome"
+				}
+				{
+					biome: "biomeswevegone:araucaria_savanna"
+					id: "0C5C9CFF29BD3739"
+					type: "biome"
+				}
+				{
+					biome: "biomeswevegone:firecracker_chaparral"
+					id: "6FE654523C456828"
+					type: "biome"
+				}
+			]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "create:track_station"
+			}
+			id: "3D79BAAE3159EEE7"
+			rewards: [
+				{
+					count: 32
+					id: "0A1C11E4229F4362"
+					item: {
+						count: 1
+						id: "minecraft:firework_rocket"
+					}
+					type: "item"
+				}
+				{
+					id: "57D2CFFE0189EA88"
+					type: "xp"
+					xp: 500
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					count: 256L
+					id: "7D901092DAAA10D4"
+					item: {
+						count: 1
+						id: "create:track"
+					}
+					type: "item"
+				}
+				{
+					id: "7FF27084098C2908"
+					observation_type: "block"
+					observe_type: 0
+					timer: 0L
+					to_observe: "create:track_station"
+					type: "observation"
+				}
+			]
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			icon: {
+				id: "rsinfinitybooster:dimension_card"
+			}
+			id: "3E0D7D7797BA0D40"
+			rewards: [
+				{
+					count: 32
+					id: "6D4002BA099976B9"
+					item: {
+						count: 1
+						id: "minecraft:firework_rocket"
+					}
+					type: "item"
+				}
+				{
+					id: "3558DA2135F4BE8A"
+					type: "xp"
+					xp: 500
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					id: "796098B437557177"
+					item: {
+						count: 1
+						id: "rsinfinitybooster:dimension_card"
+					}
+					type: "item"
+				}
+				{
+					id: "4BB9C1A881E85A2F"
+					observation_type: "block"
+					observe_type: 0
+					timer: 0L
+					to_observe: "refinedstorage:wireless_transmitter"
+					type: "observation"
+				}
+			]
+			x: 1.5d
+			y: 2.0d
+		}
+		{
+			icon: {
+				id: "pneumaticcraft:drone"
+			}
+			id: "50828E15A85389CF"
+			rewards: [
+				{
+					count: 32
+					id: "5B9A262B4CDBF7D8"
+					item: {
+						count: 1
+						id: "minecraft:firework_rocket"
+					}
+					type: "item"
+				}
+				{
+					id: "635F914F9F041B43"
+					type: "xp"
+					xp: 500
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					count: 4L
+					id: "31E0662C9EF990BD"
+					item: {
+						count: 1
+						id: "pneumaticcraft:drone"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 2.0d
+		}
+		{
+			icon: {
+				id: "minecraft:beacon"
+			}
+			id: "79C918CC0518E988"
+			rewards: [
+				{
+					count: 32
+					id: "57C8DC9EC1F48451"
+					item: {
+						count: 1
+						id: "minecraft:firework_rocket"
+					}
+					type: "item"
+				}
+				{
+					id: "66D7203A32E10117"
+					type: "xp"
+					xp: 500
+				}
+			]
+			tasks: [
+				{
+					advancement: "minecraft:nether/create_full_beacon"
+					criterion: ""
+					id: "7FC2ABFA7A08540C"
+					type: "advancement"
+				}
+			]
+			x: 4.5d
+			y: 2.0d
+		}
+		{
+			icon: {
+				id: "sophisticatedbackpacks:netherite_backpack"
+			}
+			id: "267E3FB13FB1054A"
+			rewards: [
+				{
+					count: 32
+					id: "6E10E2A964EDB3B3"
+					item: {
+						count: 1
+						id: "minecraft:firework_rocket"
+					}
+					type: "item"
+				}
+				{
+					id: "19A9D1849E89B24C"
+					type: "xp"
+					xp: 500
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					id: "520A0B587CD21506"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:netherite_backpack"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 2.0d
+		}
+		{
+			icon: {
+				id: "minecraft:dragon_head"
+			}
+			id: "223C4C6947419655"
+			rewards: [
+				{
+					id: "2568E1DE062A5169"
+					item: {
+						count: 1
+						id: "minecraft:dragon_head"
+					}
+					type: "item"
+				}
+				{
+					id: "7AF5D8869BB07416"
+					type: "xp"
+					xp: 1000
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					advancement: "minecraft:end/kill_dragon"
+					criterion: ""
+					id: "6DDA625CB2D5EF78"
+					type: "advancement"
+				}
+			]
+			x: 0.0d
+			y: 4.0d
+		}
+		{
+			icon: {
+				id: "powah:reactor_nitro"
+			}
+			id: "1DEF09160FC0AD0D"
+			rewards: [
+				{
+					id: "4E04DE803B5786C6"
+					item: {
+						count: 1
+						id: "naturalist:plush_bear"
+					}
+					type: "item"
+				}
+				{
+					id: "500C12C97D8186D8"
+					type: "xp"
+					xp: 1000
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					consume_items: false
+					count: 36L
+					id: "7983664F974CC293"
+					item: {
+						count: 1
+						id: "powah:reactor_nitro"
+					}
+					type: "item"
+				}
+			]
+			x: 1.75d
+			y: 4.0d
+		}
+		{
+			icon: {
+				id: "mekanismgenerators:fusion_reactor_controller"
+			}
+			id: "4DB794EB9E0F4F33"
+			rewards: [
+				{
+					id: "2D46E97952557A6E"
+					item: {
+						count: 1
+						id: "naturalist:plush_bear"
+					}
+					type: "item"
+				}
+				{
+					id: "642057232A5E5117"
+					type: "xp"
+					xp: 1000
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					id: "6CDBDE36487C3134"
+					observation_type: "block"
+					observe_type: 0
+					timer: 0L
+					to_observe: "mekanismgenerators:fusion_reactor_controller"
+					type: "observation"
+				}
+			]
+			x: 3.5d
+			y: 4.0d
+		}
+		{
+			icon: {
+				id: "mekanism:pellet_antimatter"
+			}
+			id: "73FFF95153FE3940"
+			rewards: [
+				{
+					id: "7B7A300A20987493"
+					item: {
+						count: 1
+						id: "naturalist:plush_bear"
+					}
+					type: "item"
+				}
+				{
+					id: "1099AB053E5E24D8"
+					type: "xp"
+					xp: 1000
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					consume_items: false
+					id: "7D1E713A759A5700"
+					item: {
+						count: 1
+						id: "mekanism:pellet_antimatter"
+					}
+					type: "item"
+				}
+			]
+			x: 5.25d
+			y: 4.0d
+		}
+		{
+			icon: {
+				id: "mekanism:mekasuit_helmet"
+			}
+			id: "5BBD2E26D9758614"
+			rewards: [
+				{
+					id: "07DDED138C353FE3"
+					item: {
+						count: 1
+						id: "naturalist:plush_bear"
+					}
+					type: "item"
+				}
+				{
+					id: "026D0262D8C55AB3"
+					type: "xp"
+					xp: 1000
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					consume_items: false
+					id: "1E22D07F7167AC7D"
+					item: {
+						count: 1
+						id: "mekanism:mekasuit_helmet"
+					}
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "02F5EC60C64F5D44"
+					item: {
+						count: 1
+						id: "mekanism:mekasuit_bodyarmor"
+					}
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "17A41D3A8361B383"
+					item: {
+						count: 1
+						id: "mekanism:mekasuit_pants"
+					}
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "0633E24A817DC71B"
+					item: {
+						count: 1
+						id: "mekanism:mekasuit_boots"
+					}
+					type: "item"
+				}
+			]
+			x: 7.0d
+			y: 4.0d
+		}
+		{
+			icon: {
+				id: "minecraft:diamond_boots"
+			}
+			id: "5487031A1BE9D227"
+			rewards: [
+				{
+					id: "7DC96AAA8E6553CA"
+					item: {
+						count: 1
+						id: "minecraft:elytra"
+					}
+					type: "item"
+				}
+				{
+					id: "66C87826713FDDF1"
+					type: "xp"
+					xp: 1500
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					advancement: "minecraft:adventure/adventuring_time"
+					criterion: ""
+					id: "6232A9BC1C8BD62A"
+					type: "advancement"
+				}
+			]
+			x: 3.5d
+			y: 5.75d
+		}
+	]
+}

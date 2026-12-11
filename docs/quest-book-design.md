@@ -16,7 +16,7 @@ the book costs nothing, and progress made in free play counts when a player open
 |---|---|---|
 | Start Here | Welcome (how the book, parties, homes, JEI, minimap, sound muffler and waystones work); Getting Started (first-hour mods) | 1 |
 | Departments | One chapter per area: Create, Mekanism, Power (Powah, Mekanism Generators), Storage (Refined Storage + Infinity Booster, backpacks), Engineering (PneumaticCraft), Building (Macaw's, Create: Interiors), Nature & Exploration (Dynamic Trees, Naturalist, Duckling, Oh The Biomes We've Gone, YUNG's caves) | 2 |
-| Challenge track | Multi-mod goals from first base to end-game, theme to be approved before it is written | 3 |
+| Challenges | "Friendly Rivalry": standalone group goals (warm-ups, big builds, legends), open from day one in any order, cosmetic rewards | 3 |
 
 ## Rules
 

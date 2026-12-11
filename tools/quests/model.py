@@ -5,9 +5,10 @@ from dataclasses import dataclass, field
 GROUPS = [
     ("start_here", "Start Here"),
     ("departments", "Departments"),
+    ("challenge", "Challenges"),
 ]
 
-# The challenge track's group: quests in it never depend on each other (added in phase 3).
+# The challenge track's group: quests in it never depend on each other.
 CHALLENGE_GROUP = "challenge"
 
 

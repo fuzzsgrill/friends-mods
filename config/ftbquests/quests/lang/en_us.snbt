@@ -2,6 +2,7 @@
 	chapter.14FDE2A3DAA9A745.title: "Getting Started"
 	chapter.203F81DA76BBAE80.title: "Building"
 	chapter.35ADE582F84FF99E.title: "Mekanism"
+	chapter.4561A0E1EB6B80D0.title: "Friendly Rivalry"
 	chapter.45839B15E5E9C196.title: "Power"
 	chapter.520C1C9487CC441D.title: "Nature \\& Exploration"
 	chapter.52F0FA3434F1ED4D.title: "Welcome"
@@ -10,6 +11,7 @@
 	chapter.7FAFE57CF196C0EB.title: "Engineering"
 	chapter_group.3FBEA984C9FB0F67.title: "Departments"
 	chapter_group.580789D674D3858A.title: "Start Here"
+	chapter_group.58765D35573D3B25.title: "Challenges"
 	quest.0011AA4F55B95030.quest_desc: [
 		"Waystones are fast travel. Find one in a village or craft your own, then activate one at every base and teleport between them."
 	]
@@ -118,6 +120,10 @@
 		"Find an oil lake and pump it. A Refinery splits oil into lighter fuels like diesel and LPG, one fluid per output block stacked above it; more outputs give more kinds."
 	]
 	quest.1D8F431E29376338.title: "Black Gold"
+	quest.1DEF09160FC0AD0D.quest_desc: [
+		"A full Nitro-tier Powah reactor: all 36 blocks."
+	]
+	quest.1DEF09160FC0AD0D.title: "Nitro Reactor"
 	quest.20F4CC1B8622B5BF.quest_desc: [
 		"An Industrial Turbine turns steam into a lot of power. Build its casing, rotors and coil."
 	]
@@ -126,6 +132,10 @@
 		"A Mechanical Arm picks up from one place and drops off at another. Set its points before you place it."
 	]
 	quest.219BA45A459AC812.title: "Robot Arm"
+	quest.223C4C6947419655.quest_desc: [
+		"Go to the End together and kill the Ender Dragon."
+	]
+	quest.223C4C6947419655.title: "Here Be Dragons"
 	quest.2266A2DBBF583D24.quest_desc: [
 		"Capture a blaze with an Empty Blaze Burner, put it under the basin, and feed it fuel to heat recipes."
 	]
@@ -143,10 +153,19 @@
 		"Two Crushing Wheels side by side, spinning into each other, crush raw ore into crushed ore. Smelt or wash that for more metal than raw ore gives."
 	]
 	quest.236BFC72824DE52C.title: "Crush"
+	quest.245EDE441027AE30.quest_desc: [
+		"Everything in this chapter is optional and open from day one, in any order. They're big goals made for a group: split the work and race other crews. Rewards are just for show."
+		"First up, a potluck. Cook something from every corner of the world, both kinds of duck included, and bring a cake."
+	]
+	quest.245EDE441027AE30.title: "Potluck"
 	quest.262BD100D844DEC9.quest_desc: [
 		"Create: Interiors adds chairs and cushions you can sit on, and they keep working on moving Create contraptions. Give your train real seats."
 	]
 	quest.262BD100D844DEC9.title: "Take a Seat"
+	quest.267E3FB13FB1054A.quest_desc: [
+		"The top backpack tier."
+	]
+	quest.267E3FB13FB1054A.title: "Netherite Bag"
 	quest.27F8B46D63F574E5.quest_desc: [
 		"Mechanical Crafters chain together for recipes bigger than a crafting table."
 	]
@@ -226,6 +245,14 @@
 		"A Jetpack runs on hydrogen, which the Electrolytic Separator also makes. Fill it and fly."
 	]
 	quest.3D129B0B9988EE7E.title: "Lift Off"
+	quest.3D79BAAE3159EEE7.quest_desc: [
+		"Link everyone's bases by train: 256 track and a station in front of you. Bonus points for Create: Interiors seats."
+	]
+	quest.3D79BAAE3159EEE7.title: "Rail Link"
+	quest.3E0D7D7797BA0D40.quest_desc: [
+		"One Refined Storage network for the whole crew, reachable from any dimension: a Dimension Card and a Wireless Transmitter to put it in."
+	]
+	quest.3E0D7D7797BA0D40.title: "One Network"
 	quest.3E3D652409622AA7.quest_desc: [
 		"A Controller runs the network on FE. Cables connect a Disk Drive for storage and a Grid to use it."
 		"Quests check the undyed blocks; dye them after."
@@ -255,6 +282,10 @@
 		"An Ultimate Enriching Factory: the top factory tier, nine operations at once. Every tier before it has to be built first."
 	]
 	quest.4C469393BBA8466B.title: "Ultimate Factory"
+	quest.4DB794EB9E0F4F33.quest_desc: [
+		"A built Fusion Reactor. Look at its controller."
+	]
+	quest.4DB794EB9E0F4F33.title: "Star Power"
 	quest.4E39A2D4B16A0C46.quest_desc: [
 		"The Assembly Line runs programs on whatever its platform holds. The laser program turns Empty PCBs (pressed in the Pressure Chamber) into Unassembled PCBs."
 	]
@@ -276,6 +307,14 @@
 		"Vanilla furnaces are slow. An Iron Furnace smelts faster, and later you can upgrade it in place to even faster tiers without emptying it."
 	]
 	quest.4FDEFEF76A7C01BB.title: "Faster Heat"
+	quest.500D6351087468DF.quest_desc: [
+		"Twelve of Oh The Biomes We've Gone's rarer biomes. Split the map and race each other."
+	]
+	quest.500D6351087468DF.title: "Biome Hunters"
+	quest.50828E15A85389CF.quest_desc: [
+		"Four PneumaticCraft drones. Give them jobs."
+	]
+	quest.50828E15A85389CF.title: "Drone Squadron"
 	quest.50C159BA144D043E.quest_desc: [
 		"Build a Drone: circuit boards, plastic and a pressure system all come together here. Program it and put it to work."
 	]
@@ -285,6 +324,10 @@
 		"The Create department goes much further."
 	]
 	quest.517BE3C215C4553C.title: "First Spin"
+	quest.5487031A1BE9D227.quest_desc: [
+		"The long one: Minecraft's own Adventuring Time advancement, every vanilla Overworld biome. Each player earns this one alone."
+	]
+	quest.5487031A1BE9D227.title: "Adventuring Time"
 	quest.55369AC7AB237A6B.quest_desc: [
 		"Electron tubes go into most brass-tier machines."
 	]
@@ -335,6 +378,10 @@
 		"Visit six biomes spread across the world: snow, desert, jungle, swamp, peaks and forest. Waystones along the way make the trip home easier."
 	]
 	quest.5B1D98C799D15695.title: "World Tour"
+	quest.5BBD2E26D9758614.quest_desc: [
+		"A full MekaSuit."
+	]
+	quest.5BBD2E26D9758614.title: "Iron Friend"
 	quest.5C95C593CE83B6B5.quest_desc: [
 		"Dynamic Trees drop seeds for their own kind. Collect seeds from four different trees and start a tree farm."
 	]
@@ -360,6 +407,10 @@
 		"Diamond backpacks have room for a lot more, and more upgrade slots."
 	]
 	quest.64ECC7043C829282.title: "Diamond Bag"
+	quest.652972B98B026139.quest_desc: [
+		"Build a waystone network: eight waystones, one at each base, farm and point of interest your crew cares about."
+	]
+	quest.652972B98B026139.title: "Waystone Web"
 	quest.65A8628B93FFD5DE.quest_desc: [
 		"The Digital Miner mines what you filter for, in a big radius around it, while you do something else."
 	]
@@ -368,6 +419,10 @@
 		"A Mechanical Mixer above a Basin mixes recipes. Check JEI: some need heat under the basin."
 	]
 	quest.683063CA379EECB0.title: "Mix"
+	quest.68D700554ABDC94B.quest_desc: [
+		"Throw a party: a jukebox and both of Naturalist's music discs. Twerking encouraged."
+	]
+	quest.68D700554ABDC94B.title: "Dance Party"
 	quest.6BC906E9B78E095A.quest_desc: [
 		"This book is optional. Play however you like: quests check what you have when you open them, so things you did on your own still count."
 		"Start Here covers the basics. Departments go deeper into each big mod, starting easy and ending with a real build."
@@ -402,10 +457,22 @@
 		"Precision Mechanisms only come out of sequenced assembly: a line of deployers adding parts to one piece, step after step. Automate it and make 16."
 	]
 	quest.71D34E571196FE3F.title: "Precision"
+	quest.7363EA98882E9077.quest_desc: [
+		"Iron Furnaces' Million Furnace. Pool every furnace upgrade you've got."
+	]
+	quest.7363EA98882E9077.title: "A Million Furnace"
+	quest.73FFF95153FE3940.quest_desc: [
+		"Mekanism's hardest material: one antimatter pellet from a Supercritical Phase Shifter, fed polonium."
+	]
+	quest.73FFF95153FE3940.title: "Antimatter"
 	quest.754EBB5AEA0A9743.quest_desc: [
 		"Deep underground, YUNG's Cave Biomes adds the Lost Caves: sandstone caverns with their own plants and creatures. Find them and bring back a prickly peach."
 	]
 	quest.754EBB5AEA0A9743.title: "Lost Caves"
+	quest.79C918CC0518E988.quest_desc: [
+		"A full four-layer beacon pyramid. Mine it, mill it, or automate it."
+	]
+	quest.79C918CC0518E988.title: "Full Beacon"
 	quest.7A3F4E2FC5F807B5.quest_desc: [
 		"The Gas-Burning Generator turns burnable gases like ethylene or hydrogen into steady power."
 	]

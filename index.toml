@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "config/ftbquests/quests/chapter_groups.snbt"
-hash = "005260e9efd55cc70ed6689a5f5ddeeb67ba07b45bdafdf260f60ed73f85fe86"
+hash = "05b1604e519b0237af98d09003e4c751a3c316a5883f4abdb967417ca75714e6"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/building.snbt"
@@ -15,6 +15,10 @@ hash = "dbb52effb5622b1790e65dc2142285f3960c0ec91f9e412862792e7c759e97ef"
 [[files]]
 file = "config/ftbquests/quests/chapters/engineering.snbt"
 hash = "d52f34edcf29b926a2f9ef3c0928328cc26cbc62ee8b1c4068b85aec198d2a20"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/friendly_rivalry.snbt"
+hash = "a2cb5c90ae712ff9874fc7ef53e1d7fb460c0dc2e52a523b50aee95ec392669d"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/getting_started.snbt"
@@ -46,7 +50,7 @@ hash = "903db747e1b9fd04821aaa64e3b823beebc6015a51d437f287fd1646b2ba45b9"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "0bbf9737e82cc89dc592327642172737a4f731e36d040509675fa8c4a589774e"
+hash = "e9f05a33fa211541d56250614a9b8d502daad519b99f437c1f7d4db681dfef7d"
 
 [[files]]
 file = "mods/architectury-api.pw.toml"
