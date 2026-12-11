@@ -1,6 +1,6 @@
 # Mods for Friends: Player Guide
 
-Everything you need to get into the server, on a Mac or Windows PC. It takes about 15
+Everything you need to get into the server, on a Mac or Windows PC. It takes about 10
 minutes the first time. After that, you just press Launch: the pack updates itself.
 
 | | |
@@ -9,7 +9,7 @@ minutes the first time. After that, you just press Launch: the pack updates itse
 | **Minecraft** | Java Edition 1.21.1 |
 | **Mod loader** | NeoForge 21.1.268 |
 | **Launcher** | Prism Launcher |
-| **Pack URL** (used in step 4) | `https://raw.githubusercontent.com/fuzzsgrill/friends-mods/main/pack.toml` |
+| **Pack URL** (manual setup only) | `https://raw.githubusercontent.com/fuzzsgrill/friends-mods/main/pack.toml` |
 
 > **Before you start**
 > - You need to own **Minecraft: Java Edition** (the Microsoft account you play with).
@@ -58,83 +58,41 @@ right one.
 
 ---
 
-## 3. Create the instance
+## 3. Import the pack
 
-An "instance" is a separate Minecraft install just for this pack.
+The pack comes as a ready-made Prism instance zip with NeoForge, the auto-updater and
+memory already set up.
 
-1. Click **Add Instance** (top left).
-2. On the **Custom** tab:
-   - **Name:** `Mods for Friends`
-   - **Version:** pick **1.21.1** from the list (type `1.21.1` in the filter box to find it).
-   - **Mod loader** (bottom of the window): choose **NeoForge**, then pick **21.1.268**
-     from the list.
-3. Click **OK**. The new instance appears in your library.
-
-> Always start from a **new, empty** instance. Don't reuse an old instance from another
-> pack: leftover mods will clash with this one.
-
----
-
-## 4. Add the auto-updater
-
-This is the part that keeps your mods in sync with the server. You only do it once.
-
-### 4a. Download the updater
-
-Download **packwiz-installer-bootstrap.jar** from:
-
-**https://github.com/packwiz/packwiz-installer-bootstrap/releases/latest**
-
-(click `packwiz-installer-bootstrap.jar` under **Assets**). If your browser warns that the
-file "isn't commonly downloaded", choose **Keep**.
-
-### 4b. Put it in the instance folder
-
-1. In Prism, **right-click** the instance → **Folder**. A Finder (Mac) or File Explorer
-   (Windows) window opens.
-2. Open the folder named **`minecraft`**. On some older setups it's named
-   **`.minecraft`** (with a dot). On a Mac, dot folders are hidden: press
-   **Cmd + Shift + .** in Finder to show them.
-3. Move `packwiz-installer-bootstrap.jar` into that folder.
-
-It should look like this:
-
-```
-Mods for Friends/
-└── minecraft/
-    └── packwiz-installer-bootstrap.jar
-```
-
-### 4c. Tell Prism to run it before every launch
-
-1. **Right-click** the instance → **Edit** → **Settings**.
-2. Open the **Custom commands** tab and tick the **Custom commands** box.
-3. In **Pre-launch command**, paste this exactly (it's the same on Mac and Windows):
+1. In Prism, click **Add Instance** (top left) and choose **Import** on the left.
+2. Paste this link into the box:
 
    ```
-   "$INST_JAVA" -jar packwiz-installer-bootstrap.jar https://raw.githubusercontent.com/fuzzsgrill/friends-mods/main/pack.toml
+   https://raw.githubusercontent.com/fuzzsgrill/friends-mods/main/dist/Mods-for-Friends.zip
    ```
 
----
+3. Click **OK**. **Mods for Friends** appears in your library.
 
-## 5. Give it enough memory
-
-Still in the instance's **Settings**:
-
-1. Open the **Java** tab and tick the box to override the memory settings.
-2. Set **Maximum memory allocation** to:
-
-| Your computer's RAM | Set it to |
-|---|---|
-| 16 GB | **6144 MiB** (6 GB) |
-| 32 GB or more | **8192 MiB** (8 GB) |
-
-More isn't better. Going above 8 GB doesn't help this pack, and leaving memory free
-keeps your computer smooth. Close the Settings window when you're done.
+> **Prefer to download the file?** Get it here:
+> **https://github.com/fuzzsgrill/friends-mods/raw/main/dist/Mods-for-Friends.zip**,
+> then in **Import** click **Browse** and pick it (or drag the zip onto the Prism window).
+> **Mac + Safari:** Safari unzips downloads by itself, and Prism needs the `.zip`. Paste
+> the link instead, or download with a different browser.
 
 ---
 
-## 6. Launch and join
+## 4. Memory (optional)
+
+The pack is set to **6 GB**, which suits a computer with 16 GB of RAM. If yours has
+**32 GB or more**, you can give it **8 GB**:
+
+1. **Right-click** the instance → **Edit** → **Settings** → **Java** tab.
+2. Set **Maximum memory allocation** to **8192 MiB**.
+
+More than 8 GB doesn't help this pack.
+
+---
+
+## 5. Launch and join
 
 1. Select the instance and click **Launch**.
 2. The first time, a small **packwiz installer** window appears and downloads about 55
@@ -195,14 +153,14 @@ are optional; things you've already done still count.
 
 **The game says mods are missing, or the server says your mods don't match**: close
 Minecraft and launch again from Prism so the updater runs. If that doesn't fix it,
-check step 4: the `.jar` must be inside the `minecraft` folder, and the pre-launch
-command must be pasted exactly.
+delete the instance and import it again (step 3). If you set it up by hand, the `.jar` must be
+inside the `minecraft` folder and the pre-launch command must be pasted exactly.
 
 **The packwiz installer never appears**: in the instance Settings → Custom commands,
 make sure the **Custom commands** box is ticked and the command is in
 **Pre-launch command**, not a different box.
 
-**It stutters or runs out of memory**: check step 5. Close other big programs, such as
+**It stutters or runs out of memory**: check step 4. Close other big programs, such as
 browsers with lots of tabs.
 
 **Snapdragon / ARM Windows laptop: the game won't start with an OpenGL error**: update
@@ -212,3 +170,79 @@ reinstall Prism with the regular (non-arm64) installer.
 
 **Anything else**: in Prism, select the instance → **Edit** → **Minecraft Log**, click
 **Upload**, and send fuzz the link.
+
+---
+
+## Manual setup (only if the import doesn't work)
+
+This builds the same instance by hand. Then continue at step 5.
+
+### A. Create the instance
+
+An "instance" is a separate Minecraft install just for this pack.
+
+1. Click **Add Instance** (top left).
+2. On the **Custom** tab:
+   - **Name:** `Mods for Friends`
+   - **Version:** pick **1.21.1** from the list (type `1.21.1` in the filter box to find it).
+   - **Mod loader** (bottom of the window): choose **NeoForge**, then pick **21.1.268**
+     from the list.
+3. Click **OK**. The new instance appears in your library.
+
+> Always start from a **new, empty** instance. Don't reuse an old instance from another
+> pack: leftover mods will clash with this one.
+
+### B. Add the auto-updater
+
+This is the part that keeps your mods in sync with the server. You only do it once.
+
+#### B1. Download the updater
+
+Download **packwiz-installer-bootstrap.jar** from:
+
+**https://github.com/packwiz/packwiz-installer-bootstrap/releases/latest**
+
+(click `packwiz-installer-bootstrap.jar` under **Assets**). If your browser warns that the
+file "isn't commonly downloaded", choose **Keep**.
+
+#### B2. Put it in the instance folder
+
+1. In Prism, **right-click** the instance → **Folder**. A Finder (Mac) or File Explorer
+   (Windows) window opens.
+2. Open the folder named **`minecraft`**. On some older setups it's named
+   **`.minecraft`** (with a dot). On a Mac, dot folders are hidden: press
+   **Cmd + Shift + .** in Finder to show them.
+3. Move `packwiz-installer-bootstrap.jar` into that folder.
+
+It should look like this:
+
+```
+Mods for Friends/
+└── minecraft/
+    └── packwiz-installer-bootstrap.jar
+```
+
+#### B3. Tell Prism to run it before every launch
+
+1. **Right-click** the instance → **Edit** → **Settings**.
+2. Open the **Custom commands** tab and tick the **Custom commands** box.
+3. In **Pre-launch command**, paste this exactly (it's the same on Mac and Windows):
+
+   ```
+   "$INST_JAVA" -jar packwiz-installer-bootstrap.jar https://raw.githubusercontent.com/fuzzsgrill/friends-mods/main/pack.toml
+   ```
+
+### C. Give it enough memory
+
+Still in the instance's **Settings**:
+
+1. Open the **Java** tab and tick the box to override the memory settings.
+2. Set **Maximum memory allocation** to:
+
+| Your computer's RAM | Set it to |
+|---|---|
+| 16 GB | **6144 MiB** (6 GB) |
+| 32 GB or more | **8192 MiB** (8 GB) |
+
+More isn't better. Going above 8 GB doesn't help this pack, and leaving memory free
+keeps your computer smooth. Close the Settings window when you're done.

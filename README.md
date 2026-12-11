@@ -13,8 +13,15 @@ Server: `friendsminecraft.fuzzsgrill.com:14192` (whitelisted).
 ## Players
 
 **Step-by-step setup for Mac and Windows (Prism Launcher): [docs/player-guide.md](docs/player-guide.md).**
-Send friends that page. It covers installing Prism, the auto-updater, memory, joining,
+Send friends that page. It covers installing Prism, importing the pack, memory, joining,
 the first-hour controls and troubleshooting.
+
+The easy path is a ready-made Prism instance: **Add Instance → Import** and paste
+`https://raw.githubusercontent.com/fuzzsgrill/friends-mods/main/dist/Mods-for-Friends.zip`.
+It sets up Minecraft 1.21.1 + NeoForge, 6 GB of memory, `packwiz-installer-bootstrap.jar` and
+the pre-launch command. Rebuild it with `python3 tools/make_prism_zip.py` only when the
+Minecraft/NeoForge version or the pack URL changes. Mod updates don't need a new zip.
+`dist/` is in `.packwizignore`, so packwiz never installs the zip into anyone's game.
 
 ## Maintainers
 
