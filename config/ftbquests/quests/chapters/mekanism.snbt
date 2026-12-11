@@ -1,0 +1,464 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "mekanism"
+	group: "3FBEA984C9FB0F67"
+	icon: {
+		id: "mekanism:digital_miner"
+	}
+	id: "35ADE582F84FF99E"
+	images: [ ]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "mekanism:metallurgic_infuser"
+			}
+			id: "3C73722B4E4D49C0"
+			rewards: [
+				{
+					count: 8
+					id: "56107404AC4B3388"
+					item: {
+						count: 1
+						id: "mekanism:ingot_osmium"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					id: "08713AEBF33A607F"
+					item: {
+						count: 1
+						id: "mekanism:metallurgic_infuser"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "mekanism:basic_control_circuit"
+			}
+			id: "3AF4FB08ED961805"
+			rewards: [
+				{
+					id: "5C04DC4BD60EBFDB"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					count: 4L
+					id: "5CD144229617EF10"
+					item: {
+						count: 1
+						id: "mekanism:basic_control_circuit"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 1.5d
+		}
+		{
+			icon: {
+				id: "mekanism:enrichment_chamber"
+			}
+			id: "57743C420785A741"
+			rewards: [
+				{
+					id: "197022A59F0CE04A"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					id: "48BE6474D0D99F25"
+					item: {
+						count: 1
+						id: "mekanism:enrichment_chamber"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: -1.5d
+		}
+		{
+			icon: {
+				id: "mekanism:purification_chamber"
+			}
+			id: "2934C0D36E0A51DE"
+			rewards: [
+				{
+					id: "4500EDD1372ABE70"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					id: "27D9BBA5A6AD61A5"
+					item: {
+						count: 1
+						id: "mekanism:purification_chamber"
+					}
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "491021F6066F6927"
+					item: {
+						count: 1
+						id: "mekanism:electrolytic_separator"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: -1.5d
+		}
+		{
+			icon: {
+				id: "mekanism:chemical_injection_chamber"
+			}
+			id: "4931680A386A74D1"
+			rewards: [
+				{
+					id: "4CC90DA80E3F750C"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					id: "04AE4A084D06A7DA"
+					item: {
+						count: 1
+						id: "mekanism:chemical_injection_chamber"
+					}
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: -1.5d
+		}
+		{
+			icon: {
+				id: "mekanism:chemical_crystallizer"
+			}
+			id: "7C341A3F99C6DA6C"
+			rewards: [
+				{
+					id: "10DCB91406091052"
+					type: "xp"
+					xp: 250
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					id: "0C53A1C124F1119A"
+					item: {
+						count: 1
+						id: "mekanism:chemical_dissolution_chamber"
+					}
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "501C45641E5EA573"
+					item: {
+						count: 1
+						id: "mekanism:chemical_washer"
+					}
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "3A8DBC2A58EA704A"
+					item: {
+						count: 1
+						id: "mekanism:chemical_crystallizer"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -1.5d
+		}
+		{
+			icon: {
+				id: "mekanism:basic_universal_cable"
+			}
+			id: "39E90B83FC491DB7"
+			rewards: [
+				{
+					id: "62E747FA280DCE93"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					count: 8L
+					id: "674F170B95D541B7"
+					item: {
+						count: 1
+						id: "mekanism:basic_universal_cable"
+					}
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 8L
+					id: "76533CF222766090"
+					item: {
+						count: 1
+						id: "mekanism:basic_logistical_transporter"
+					}
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "0421C624B726699D"
+					item: {
+						count: 1
+						id: "mekanism:configurator"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 1.5d
+		}
+		{
+			icon: {
+				id: "mekanism:basic_enriching_factory"
+			}
+			id: "1CE3140E150AF51A"
+			rewards: [
+				{
+					id: "6ED9E792AB736579"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					id: "77DCC1751E021D67"
+					item: {
+						count: 1
+						id: "mekanism:basic_enriching_factory"
+					}
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "2B4A0461D2741CCF"
+					item: {
+						count: 1
+						id: "mekanism:basic_tier_installer"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "mekanism:ingot_refined_obsidian"
+			}
+			id: "08A9913AF1C139BF"
+			rewards: [
+				{
+					id: "59A921A38D5C2E20"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					count: 8L
+					id: "15E3A6EB03C15490"
+					item: {
+						count: 1
+						id: "mekanism:ingot_refined_obsidian"
+					}
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "mekanismtools:refined_obsidian_pickaxe"
+			}
+			id: "023A22FBBAE415E9"
+			rewards: [
+				{
+					id: "6D8A5DC57DE55473"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					id: "2FB9BE985F59A74A"
+					item: {
+						count: 1
+						id: "mekanismtools:refined_obsidian_pickaxe"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "mekanism:jetpack"
+			}
+			id: "3D129B0B9988EE7E"
+			rewards: [
+				{
+					id: "040340D7A5557A76"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					id: "1D33DE199DEB1127"
+					item: {
+						count: 1
+						id: "mekanism:jetpack"
+					}
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 1.5d
+		}
+		{
+			icon: {
+				id: "mekanism:digital_miner"
+			}
+			id: "65A8628B93FFD5DE"
+			rewards: [
+				{
+					id: "5D8F468CEDF632C2"
+					type: "xp"
+					xp: 250
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					id: "35821A9BC7C3AEB5"
+					item: {
+						count: 1
+						id: "mekanism:digital_miner"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 1.5d
+		}
+		{
+			icon: {
+				id: "mekanism:shard_iron"
+			}
+			id: "2D531DF27339F66F"
+			rewards: [
+				{
+					count: 4
+					id: "20E2F2636F9C738C"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
+					id: "7242E8F09D2FCD0B"
+					type: "xp"
+					xp: 500
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					consume_items: false
+					count: 64L
+					id: "2E0FF48DB8D6EF80"
+					item: {
+						count: 1
+						id: "mekanism:shard_iron"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: -1.5d
+		}
+		{
+			icon: {
+				id: "mekanism:ultimate_enriching_factory"
+			}
+			id: "4C469393BBA8466B"
+			rewards: [
+				{
+					count: 4
+					id: "3CBA7599F106E64F"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
+					id: "0D63F851BA024CE6"
+					type: "xp"
+					xp: 500
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					consume_items: false
+					id: "46D9C7D9D1C9A6F0"
+					item: {
+						count: 1
+						id: "mekanism:ultimate_enriching_factory"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 0.75d
+		}
+	]
+}

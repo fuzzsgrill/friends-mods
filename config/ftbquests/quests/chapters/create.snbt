@@ -1,0 +1,472 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "create"
+	group: "3FBEA984C9FB0F67"
+	icon: {
+		id: "create:precision_mechanism"
+	}
+	id: "60DEA82FD7FFB20E"
+	images: [ ]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "create:goggles"
+			}
+			id: "57C00329610D3B5F"
+			rewards: [
+				{
+					count: 8
+					id: "37FB61BEC00D29F1"
+					item: {
+						count: 1
+						id: "create:andesite_alloy"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					id: "31C66A8D7206AC17"
+					item: {
+						count: 1
+						id: "create:goggles"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "create:crushing_wheel"
+			}
+			id: "236BFC72824DE52C"
+			rewards: [
+				{
+					id: "1ECD2E394E33B1DD"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					count: 2L
+					id: "081A7C6AE1EBB0D5"
+					item: {
+						count: 1
+						id: "create:crushing_wheel"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: -1.5d
+		}
+		{
+			icon: {
+				id: "create:mechanical_mixer"
+			}
+			id: "683063CA379EECB0"
+			rewards: [
+				{
+					id: "248D6C9CFCB187CE"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					id: "2BD2C5453D0F9F35"
+					item: {
+						count: 1
+						id: "create:mechanical_mixer"
+					}
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "2D97AB7D98A3AA98"
+					item: {
+						count: 1
+						id: "create:basin"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "create:blaze_burner"
+			}
+			id: "2266A2DBBF583D24"
+			rewards: [
+				{
+					id: "4235CEC62E3411CB"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					id: "44D1108DA2650442"
+					item: {
+						count: 1
+						id: "create:blaze_burner"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "create:brass_ingot"
+			}
+			id: "3C58D3CA563BDE46"
+			rewards: [
+				{
+					count: 8
+					id: "2A98F3BE86F5EAD2"
+					item: {
+						count: 1
+						id: "create:brass_ingot"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					count: 16L
+					id: "2E98EF4BEF4C79FF"
+					item: {
+						count: 1
+						id: "create:brass_ingot"
+					}
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "create:electron_tube"
+			}
+			id: "55369AC7AB237A6B"
+			rewards: [
+				{
+					id: "279A97D781C008BA"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					count: 4L
+					id: "547288E6717E085D"
+					item: {
+						count: 1
+						id: "create:electron_tube"
+					}
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: -1.5d
+		}
+		{
+			icon: {
+				id: "create:deployer"
+			}
+			id: "3459626342680376"
+			rewards: [
+				{
+					id: "6F41EFFE3BAAD512"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					id: "6DA92C8AF3B01903"
+					item: {
+						count: 1
+						id: "create:deployer"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: -1.5d
+		}
+		{
+			icon: {
+				id: "create:mechanical_arm"
+			}
+			id: "219BA45A459AC812"
+			rewards: [
+				{
+					id: "07EB59737022E2C3"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					id: "4614C916CA3EE86D"
+					item: {
+						count: 1
+						id: "create:mechanical_arm"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -1.5d
+		}
+		{
+			icon: {
+				id: "create:steam_engine"
+			}
+			id: "3BD9DADA38617E5A"
+			rewards: [
+				{
+					id: "5BB169D624CB328C"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					count: 2L
+					id: "239B570454EB8212"
+					item: {
+						count: 1
+						id: "create:steam_engine"
+					}
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 4L
+					id: "14F576C69C933E8B"
+					item: {
+						count: 1
+						id: "create:fluid_tank"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 1.5d
+		}
+		{
+			icon: {
+				id: "create:mechanical_crafter"
+			}
+			id: "27F8B46D63F574E5"
+			rewards: [
+				{
+					id: "712D7EA65A615B4D"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					count: 9L
+					id: "20F5E761A23B05B7"
+					item: {
+						count: 1
+						id: "create:mechanical_crafter"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 1.5d
+		}
+		{
+			icon: {
+				id: "create:item_vault"
+			}
+			id: "232E48095AF3D830"
+			rewards: [
+				{
+					id: "151575FC50314201"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					count: 4L
+					id: "1460E49FAB29EB1B"
+					item: {
+						count: 1
+						id: "create:item_vault"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 1.5d
+		}
+		{
+			icon: {
+				id: "create:package_frogport"
+			}
+			id: "6D9B18997C8CFF65"
+			rewards: [
+				{
+					id: "4143D51F9EDAA995"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					id: "2E4038847EDBD0AE"
+					item: {
+						count: 1
+						id: "create:packager"
+					}
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 2L
+					id: "1D5E2452E48DF609"
+					item: {
+						count: 1
+						id: "create:package_frogport"
+					}
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "5CC8EFF1E3BB49CE"
+					item: {
+						count: 1
+						id: "create:stock_ticker"
+					}
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 1.5d
+		}
+		{
+			icon: {
+				id: "create:precision_mechanism"
+			}
+			id: "71D34E571196FE3F"
+			rewards: [
+				{
+					count: 4
+					id: "4F2EFFC638DAC257"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
+					id: "3897FC755DA599A7"
+					type: "xp"
+					xp: 500
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					consume_items: false
+					count: 16L
+					id: "6CF1B7BD6C3A20D1"
+					item: {
+						count: 1
+						id: "create:precision_mechanism"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: -0.75d
+		}
+		{
+			icon: {
+				id: "create:track_station"
+			}
+			id: "6E463D7CE726DA39"
+			rewards: [
+				{
+					count: 4
+					id: "1243D10F4E8F674A"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
+					id: "0EE6CCB255790A37"
+					type: "xp"
+					xp: 500
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					id: "694EEEAEAA8084E1"
+					observation_type: "block"
+					observe_type: 0
+					timer: 0L
+					to_observe: "create:track_station"
+					type: "observation"
+				}
+				{
+					consume_items: false
+					count: 32L
+					id: "7BD404E79CC6836E"
+					item: {
+						count: 1
+						id: "create:track"
+					}
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "0FA34C224F68D982"
+					item: {
+						count: 1
+						id: "create:schedule"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 1.5d
+		}
+	]
+}

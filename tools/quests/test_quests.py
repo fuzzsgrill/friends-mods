@@ -6,7 +6,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
-from model import CHALLENGE_GROUP, Chapter, Quest, checkmark, item, observe, observe_tag, stable_id  # noqa: E402
+from model import CHALLENGE_GROUP, Chapter, Quest, biome, checkmark, item, observe, observe_tag, stable_id  # noqa: E402
 from build import build, load_chapters  # noqa: E402
 from check import check  # noqa: E402
 from roundtrip import diff, parse  # noqa: E402
@@ -89,6 +89,10 @@ class FormatTests(unittest.TestCase):
         self.assertIn('"Lights \\\\& sound."', lang)
         self.assertNotRegex(lang, r'[^\\]& ')
 
+    def test_biome_task(self):
+        data = parse(built(chapter(quests=[quest(tasks=[biome("minecraft:plains")])]))[0])
+        self.assertEqual(data["quests"][0]["tasks"][0]["biome"], "minecraft:plains")
+
     def test_roundtrip_parser_reads_our_output(self):
         text, lang = built(chapter(quests=[quest()]))
         self.assertEqual(list(diff(parse(text), parse(text))), [])
@@ -126,6 +130,11 @@ class CheckTests(unittest.TestCase):
         ch = chapter(quests=[quest("a"), quest("a")])
         errors = check([ch], known_items={"minecraft:oak_log", "minecraft:book"})
         self.assertTrue(any("duplicate quest slug" in e for e in errors))
+
+    def test_unknown_biome_fails(self):
+        ch = chapter(quests=[quest(tasks=[biome("x:nowhere")])])
+        errors = check([ch], known_items={"minecraft:book"}, known_biomes={"x:somewhere"})
+        self.assertTrue(any("biome x:nowhere does not exist" in e for e in errors))
 
     def test_loader_requires_lang_key(self):
         import zipfile

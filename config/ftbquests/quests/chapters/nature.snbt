@@ -1,0 +1,328 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "nature"
+	group: "3FBEA984C9FB0F67"
+	icon: {
+		id: "minecraft:filled_map"
+	}
+	id: "520C1C9487CC441D"
+	images: [ ]
+	order_index: 6
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "minecraft:filled_map"
+			}
+			id: "06B0D4D0FC706467"
+			rewards: [
+				{
+					id: "6933F2CCE8F17CB0"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					biome: "biomeswevegone:sakura_grove"
+					id: "4FC2475433ACCEF4"
+					type: "biome"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "minecraft:spruce_sapling"
+			}
+			id: "7B51DE67B21C475A"
+			rewards: [
+				{
+					id: "503E64BAB5835D25"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					biome: "biomeswevegone:redwood_thicket"
+					id: "19B1800EF7BB11CE"
+					type: "biome"
+				}
+			]
+			x: 1.5d
+			y: -1.5d
+		}
+		{
+			icon: {
+				id: "minecraft:sand"
+			}
+			id: "14A5D3B515A8956D"
+			rewards: [
+				{
+					id: "79FC7959BF2F042D"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					biome: "biomeswevegone:rainbow_beach"
+					id: "29F935D27F63D77D"
+					type: "biome"
+				}
+			]
+			x: 1.5d
+			y: 1.5d
+		}
+		{
+			icon: {
+				id: "dynamictrees:spruce_seed"
+			}
+			id: "5C95C593CE83B6B5"
+			rewards: [
+				{
+					count: 32
+					id: "5BC6C1A9D1BD86C8"
+					item: {
+						count: 1
+						id: "minecraft:bone_meal"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					id: "7A0987B79149ABEC"
+					item: {
+						count: 1
+						id: "dynamictrees:oak_seed"
+					}
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "243CDCE6AD4FC62A"
+					item: {
+						count: 1
+						id: "dynamictrees:birch_seed"
+					}
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "57F1CD148C8CAECE"
+					item: {
+						count: 1
+						id: "dynamictrees:spruce_seed"
+					}
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "11263CD1519A3084"
+					item: {
+						count: 1
+						id: "dynamictrees:jungle_seed"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: -1.5d
+		}
+		{
+			icon: {
+				id: "duckling:duck_egg"
+			}
+			id: "00E3EFEC7185BDA0"
+			rewards: [
+				{
+					id: "0F3EEDF71496D1DD"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					id: "3227A4EB47A499F0"
+					item: {
+						count: 1
+						id: "duckling:duck_egg"
+					}
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "03EAA77FA749D78B"
+					item: {
+						count: 1
+						id: "naturalist:duck_egg"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "naturalist:capture_net"
+			}
+			id: "5F1E8E3335D57F82"
+			rewards: [
+				{
+					id: "0E7F3795A5AD6DE5"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					id: "5322B641475D5C68"
+					item: {
+						count: 1
+						id: "naturalist:capture_net"
+					}
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "11B25935830FA244"
+					item: {
+						count: 1
+						id: "naturalist:butterfly"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 1.5d
+		}
+		{
+			icon: {
+				id: "yungscavebiomes:ancient_sand"
+			}
+			id: "754EBB5AEA0A9743"
+			rewards: [
+				{
+					id: "6FBC2B706B3A60E5"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					biome: "yungscavebiomes:lost_caves"
+					id: "121823F6F1B7ABD7"
+					type: "biome"
+				}
+				{
+					consume_items: false
+					id: "1AC90D1CDBD33581"
+					item: {
+						count: 1
+						id: "yungscavebiomes:prickly_peach"
+					}
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: -1.5d
+		}
+		{
+			icon: {
+				id: "yungscavebiomes:ice_sheet"
+			}
+			id: "1D5B72D5F3201C42"
+			rewards: [
+				{
+					id: "7A7B4D4977E8E33D"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					biome: "yungscavebiomes:frosted_caves"
+					id: "093FD0B157BC8D56"
+					type: "biome"
+				}
+				{
+					consume_items: false
+					id: "243A8FA0CC73B854"
+					item: {
+						count: 1
+						id: "yungscavebiomes:frost_lily"
+					}
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 1.5d
+		}
+		{
+			icon: {
+				id: "minecraft:compass"
+			}
+			id: "5B1D98C799D15695"
+			rewards: [
+				{
+					count: 4
+					id: "5C106BC15EF4B23C"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
+					id: "43C356FE5E0C2DD9"
+					type: "xp"
+					xp: 500
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					biome: "biomeswevegone:shattered_glacier"
+					id: "413796CC47A09149"
+					type: "biome"
+				}
+				{
+					biome: "biomeswevegone:mojave_desert"
+					id: "0BAE782F9DEFA16B"
+					type: "biome"
+				}
+				{
+					biome: "biomeswevegone:jacaranda_jungle"
+					id: "15E3FBEA82BFB28F"
+					type: "biome"
+				}
+				{
+					biome: "biomeswevegone:bayou"
+					id: "097C1537FB6F5765"
+					type: "biome"
+				}
+				{
+					biome: "biomeswevegone:howling_peaks"
+					id: "12E82B079D29C3D1"
+					type: "biome"
+				}
+				{
+					biome: "biomeswevegone:black_forest"
+					id: "724130F83C707EB2"
+					type: "biome"
+				}
+			]
+			x: 6.5d
+			y: 0.0d
+		}
+	]
+}

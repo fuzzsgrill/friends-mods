@@ -1,0 +1,354 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "building"
+	group: "3FBEA984C9FB0F67"
+	icon: {
+		id: "mcwfurnitures:oak_chair"
+	}
+	id: "203F81DA76BBAE80"
+	images: [ ]
+	order_index: 5
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "mcwdoors:oak_barn_door"
+			}
+			id: "04E849A82DF5E2D7"
+			rewards: [
+				{
+					id: "48BE46DFABE2EB17"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					id: "5A02D1542FC4ABD4"
+					item: {
+						count: 1
+						id: "mcwdoors:oak_barn_door"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "mcwwindows:oak_window"
+			}
+			id: "3AE3C8E1FF03407D"
+			rewards: [
+				{
+					id: "3FB1823A6838A6A7"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					count: 4L
+					id: "22E3A9F6D1BD0DB2"
+					item: {
+						count: 1
+						id: "mcwwindows:oak_window"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: -1.5d
+		}
+		{
+			icon: {
+				id: "mcwroofs:oak_roof"
+			}
+			id: "14EAB417E0986BDD"
+			rewards: [
+				{
+					id: "6A13D07F48248F0D"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					count: 16L
+					id: "3ED8823C76BDE385"
+					item: {
+						count: 1
+						id: "mcwroofs:oak_roof"
+					}
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 4L
+					id: "3A4D5BFEBDC6BB62"
+					item: {
+						count: 1
+						id: "mcwroofs:oak_top_roof"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "mcwfurnitures:oak_table"
+			}
+			id: "2FADD4BA5761F0FE"
+			rewards: [
+				{
+					id: "6DB7D66590E34BCE"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					count: 2L
+					id: "7F6211BEAD02E32F"
+					item: {
+						count: 1
+						id: "mcwfurnitures:oak_chair"
+					}
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "3765C986A44C15F9"
+					item: {
+						count: 1
+						id: "mcwfurnitures:oak_table"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: -1.5d
+		}
+		{
+			icon: {
+				id: "mcwfurnitures:oak_kitchen_cabinet"
+			}
+			id: "1487A79D41E0E076"
+			rewards: [
+				{
+					id: "62B5D7FAB17CBF00"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					count: 2L
+					id: "46151B17667AC9AD"
+					item: {
+						count: 1
+						id: "mcwfurnitures:oak_kitchen_cabinet"
+					}
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "2B1A1EA5729E5CAF"
+					item: {
+						count: 1
+						id: "mcwfurnitures:oak_wardrobe"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "mcwbridges:rope_oak_bridge"
+			}
+			id: "7DF56A04B9D1247E"
+			rewards: [
+				{
+					id: "6949AF0A034F84DC"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					count: 8L
+					id: "630383F56C08B41F"
+					item: {
+						count: 1
+						id: "mcwbridges:rope_oak_bridge"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 1.5d
+		}
+		{
+			icon: {
+				id: "mcwpaths:andesite_running_bond_path"
+			}
+			id: "6E3514FC8F5D421B"
+			rewards: [
+				{
+					id: "5DAC89F39100E23C"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					count: 16L
+					id: "170B3E164355FFD9"
+					item: {
+						count: 1
+						id: "mcwpaths:andesite_running_bond_path"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 1.5d
+		}
+		{
+			icon: {
+				id: "interiors:red_chair"
+			}
+			id: "262BD100D844DEC9"
+			rewards: [
+				{
+					id: "56D3094C96A3EFEF"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					count: 2L
+					id: "3011157AFFF90F4D"
+					item: {
+						count: 1
+						id: "interiors:red_chair"
+					}
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 1.5d
+		}
+		{
+			icon: {
+				id: "mcwroofs:oak_steep_roof"
+			}
+			id: "0F045874F7655C96"
+			rewards: [
+				{
+					count: 2
+					id: "5F7E247CF42E93E0"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
+					id: "7D2F86478FC3D9A0"
+					type: "xp"
+					xp: 300
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					consume_items: false
+					id: "5700625CD04426B1"
+					item: {
+						count: 1
+						id: "mcwdoors:oak_cottage_door"
+					}
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 6L
+					id: "263FE7E23C2729E8"
+					item: {
+						count: 1
+						id: "mcwwindows:oak_window2"
+					}
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 24L
+					id: "0EADAD8BCA71247C"
+					item: {
+						count: 1
+						id: "mcwroofs:oak_steep_roof"
+					}
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "414B00B311318D1E"
+					item: {
+						count: 1
+						id: "mcwfurnitures:oak_bookshelf"
+					}
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 2L
+					id: "71A547F5654C0B44"
+					item: {
+						count: 1
+						id: "mcwfurnitures:oak_counter"
+					}
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 4L
+					id: "5A4542D33A874166"
+					item: {
+						count: 1
+						id: "mcwbridges:oak_log_bridge_middle"
+					}
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 16L
+					id: "1D802BAC128EE201"
+					item: {
+						count: 1
+						id: "mcwpaths:andesite_flagstone_path"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 0.0d
+		}
+	]
+}

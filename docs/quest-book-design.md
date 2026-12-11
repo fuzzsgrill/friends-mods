@@ -40,3 +40,4 @@ FTB Quests 2101.1.41 re-saves (`tools/quests/roundtrip.py`, 0 differences):
   task's required amount in the task's own `count` (omitted when 1). Plain-string icons are
   dropped silently.
 - Observation tasks use `observation_type: "block" | "block_tag"` (plus the older `observe_type`).
+- Biome tasks store just `biome: "<namespace>:<id>"` (a leading `#` would mean a biome tag). `check.py` validates biome IDs against `data/*/worldgen/biome/` in the jars.

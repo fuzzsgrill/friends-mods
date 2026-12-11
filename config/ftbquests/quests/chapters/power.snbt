@@ -1,0 +1,414 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "power"
+	group: "3FBEA984C9FB0F67"
+	icon: {
+		id: "powah:energy_cell_nitro"
+	}
+	id: "45839B15E5E9C196"
+	images: [ ]
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "mekanismgenerators:solar_generator"
+			}
+			id: "4E670017EBF13EE9"
+			rewards: [
+				{
+					id: "0850FAED0952A61A"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					id: "0EC178269E84BD22"
+					item: {
+						count: 1
+						id: "mekanismgenerators:solar_generator"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "powah:energizing_orb"
+			}
+			id: "59292C6D6F31A2EA"
+			rewards: [
+				{
+					id: "5B2C9765AB123C9A"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					id: "571CE9B4B653ABE0"
+					item: {
+						count: 1
+						id: "powah:energizing_orb"
+					}
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 2L
+					id: "0666775F6FB6821F"
+					item: {
+						count: 1
+						id: "powah:energizing_rod_basic"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "powah:energy_cell_hardened"
+			}
+			id: "708D0C24FCEC6B05"
+			rewards: [
+				{
+					count: 16
+					id: "4F36469BD3F69366"
+					item: {
+						count: 1
+						id: "powah:dielectric_paste"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					id: "5BDD06D8F0118523"
+					item: {
+						count: 1
+						id: "powah:energy_cell_hardened"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "powah:thermo_generator_basic"
+			}
+			id: "31289F80A2D5E455"
+			rewards: [
+				{
+					id: "1596B92806CD875E"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					id: "07619AD3BE1FA4A1"
+					item: {
+						count: 1
+						id: "powah:thermo_generator_basic"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: -1.5d
+		}
+		{
+			icon: {
+				id: "powah:reactor_basic"
+			}
+			id: "0A3B1BC4A47FDDC1"
+			rewards: [
+				{
+					id: "32BF14917B92AFA9"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					count: 36L
+					id: "406F47F08A9D192F"
+					item: {
+						count: 1
+						id: "powah:reactor_basic"
+					}
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 16L
+					id: "09702C38B9D86A27"
+					item: {
+						count: 1
+						id: "powah:uraninite"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: -1.5d
+		}
+		{
+			icon: {
+				id: "powah:crystal_blazing"
+			}
+			id: "4F446D1093161289"
+			rewards: [
+				{
+					id: "3822CF551ED55F77"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					count: 8L
+					id: "749527EEDE781DC6"
+					item: {
+						count: 1
+						id: "powah:crystal_blazing"
+					}
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "mekanismgenerators:wind_generator"
+			}
+			id: "03FD67375B6FA7A0"
+			rewards: [
+				{
+					id: "40FEAD994C255370"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					id: "6C250C5830AEBBBB"
+					item: {
+						count: 1
+						id: "mekanismgenerators:wind_generator"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 1.5d
+		}
+		{
+			icon: {
+				id: "mekanismgenerators:gas_burning_generator"
+			}
+			id: "7A3F4E2FC5F807B5"
+			rewards: [
+				{
+					id: "1E81D552A3886C1A"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					id: "2BA880C6DC2F407F"
+					item: {
+						count: 1
+						id: "mekanismgenerators:gas_burning_generator"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 1.5d
+		}
+		{
+			icon: {
+				id: "mekanismgenerators:turbine_casing"
+			}
+			id: "20F4CC1B8622B5BF"
+			rewards: [
+				{
+					id: "4D4FADC2205E8DDF"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					count: 16L
+					id: "46717767BB98E2EC"
+					item: {
+						count: 1
+						id: "mekanismgenerators:turbine_casing"
+					}
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 4L
+					id: "11366F332388AE86"
+					item: {
+						count: 1
+						id: "mekanismgenerators:turbine_rotor"
+					}
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "1F2B18A73EA3429F"
+					item: {
+						count: 1
+						id: "mekanismgenerators:electromagnetic_coil"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 1.5d
+		}
+		{
+			icon: {
+				id: "mekanismgenerators:fission_reactor_casing"
+			}
+			id: "2DBF18656E459777"
+			rewards: [
+				{
+					id: "2FB363A59E5A8825"
+					type: "xp"
+					xp: 250
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					count: 16L
+					id: "73EB0C93F1DD9D08"
+					item: {
+						count: 1
+						id: "mekanismgenerators:fission_reactor_casing"
+					}
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "32BC4B57D04346C6"
+					item: {
+						count: 1
+						id: "mekanismgenerators:fission_fuel_assembly"
+					}
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "1E066514EB3D583E"
+					item: {
+						count: 1
+						id: "mekanismgenerators:control_rod_assembly"
+					}
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 1.5d
+		}
+		{
+			icon: {
+				id: "powah:energy_cell_nitro"
+			}
+			id: "1909C15BB41933D9"
+			rewards: [
+				{
+					count: 4
+					id: "5F8089E4BA45AE99"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
+					id: "2995E6EF411D8475"
+					type: "xp"
+					xp: 500
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					consume_items: false
+					id: "54D0C4466F2985B8"
+					item: {
+						count: 1
+						id: "powah:energy_cell_nitro"
+					}
+					type: "item"
+				}
+			]
+			x: 6.5d
+			y: -0.75d
+		}
+		{
+			icon: {
+				id: "mekanismgenerators:fusion_reactor_controller"
+			}
+			id: "38562B6DFE5DD7E8"
+			rewards: [
+				{
+					count: 4
+					id: "61BF8BE3C255128C"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
+					id: "4A832DF75C6D93B8"
+					type: "xp"
+					xp: 500
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					consume_items: false
+					id: "12151C58069823BC"
+					item: {
+						count: 1
+						id: "mekanismgenerators:fusion_reactor_controller"
+					}
+					type: "item"
+				}
+			]
+			x: 6.5d
+			y: 1.5d
+		}
+	]
+}

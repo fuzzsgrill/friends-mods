@@ -90,6 +90,8 @@ def _task(ch, q, i, t):
         d["timer"] = Long(0)
     elif t.type == "dimension":
         d["dimension"] = t.fields["dimension"]
+    elif t.type == "biome":
+        d["biome"] = t.fields["biome"]
     elif t.type == "advancement":
         d["advancement"] = t.fields["advancement"]
         d["criterion"] = ""

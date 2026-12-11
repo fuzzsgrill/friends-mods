@@ -50,6 +50,11 @@ def observe_tag(tag: str) -> Task:
     return Task("observation", {"tag": tag})
 
 
+def biome(biome_id: str) -> Task:
+    """Stand in a biome (an ID like "biomeswevegone:sakura_grove")."""
+    return Task("biome", {"biome": biome_id})
+
+
 def checkmark() -> Task:
     return Task("checkmark")
 

@@ -5,8 +5,36 @@ file = "config/ftbquests/quests/chapter_groups.snbt"
 hash = "005260e9efd55cc70ed6689a5f5ddeeb67ba07b45bdafdf260f60ed73f85fe86"
 
 [[files]]
+file = "config/ftbquests/quests/chapters/building.snbt"
+hash = "143c3b399ac4a31e7bb895207165aadf5009f92ba6d2e39f2baef7c6f94bee8a"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/create.snbt"
+hash = "dbb52effb5622b1790e65dc2142285f3960c0ec91f9e412862792e7c759e97ef"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/engineering.snbt"
+hash = "d52f34edcf29b926a2f9ef3c0928328cc26cbc62ee8b1c4068b85aec198d2a20"
+
+[[files]]
 file = "config/ftbquests/quests/chapters/getting_started.snbt"
 hash = "1228fdebcc5623e0fbbf9a3d7cfdceec557dd983a81abaee538f40d3526a98ef"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/mekanism.snbt"
+hash = "758135ed698c88b62d2da350431816b012c8406c4f950afa5610664f2eede838"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/nature.snbt"
+hash = "6401486927a3b4fd09f1bc7b7249dd63cfe2084e202049e71a0de0ba2b514f95"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/power.snbt"
+hash = "932be15807aedd5aaa1b47e9a2a0f956ac43658e3b32f44c211661fe2659f963"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/storage.snbt"
+hash = "f9084286cb1b811e0f88f39bd662022d72419f0b674c0abf1e7ab262c9e919b9"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/welcome.snbt"
@@ -18,7 +46,7 @@ hash = "903db747e1b9fd04821aaa64e3b823beebc6015a51d437f287fd1646b2ba45b9"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "46f10dea4e82cb6b8f533f839392f216f05ef92c93461e25999ba6be22669b80"
+hash = "0bbf9737e82cc89dc592327642172737a4f731e36d040509675fa8c4a589774e"
 
 [[files]]
 file = "mods/architectury-api.pw.toml"

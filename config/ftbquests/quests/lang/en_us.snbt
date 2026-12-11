@@ -1,34 +1,160 @@
 {
 	chapter.14FDE2A3DAA9A745.title: "Getting Started"
+	chapter.203F81DA76BBAE80.title: "Building"
+	chapter.35ADE582F84FF99E.title: "Mekanism"
+	chapter.45839B15E5E9C196.title: "Power"
+	chapter.520C1C9487CC441D.title: "Nature \\& Exploration"
 	chapter.52F0FA3434F1ED4D.title: "Welcome"
+	chapter.6029FF385E809A5F.title: "Storage \\& Logistics"
+	chapter.60DEA82FD7FFB20E.title: "Create"
+	chapter.7FAFE57CF196C0EB.title: "Engineering"
 	chapter_group.3FBEA984C9FB0F67.title: "Departments"
 	chapter_group.580789D674D3858A.title: "Start Here"
 	quest.0011AA4F55B95030.quest_desc: [
 		"Waystones are fast travel. Find one in a village or craft your own, then activate one at every base and teleport between them."
 	]
 	quest.0011AA4F55B95030.title: "Get Around"
+	quest.00E3EFEC7185BDA0.quest_desc: [
+		"This pack has two kinds of duck, from Duckling and from Naturalist. Find both and bring back an egg from each."
+	]
+	quest.00E3EFEC7185BDA0.title: "Duck, Duck"
+	quest.023A22FBBAE415E9.quest_desc: [
+		"Mekanism Tools adds gear in Mekanism's metals. Make a refined obsidian pickaxe."
+	]
+	quest.023A22FBBAE415E9.title: "Tooled Up"
+	quest.03FD67375B6FA7A0.quest_desc: [
+		"Mekanism's Wind Generator makes more power the higher you build it."
+	]
+	quest.03FD67375B6FA7A0.title: "Up High"
+	quest.04805A7CA19E57C1.quest_desc: [
+		"A network that crafts for you: look at your Controller and an Autocrafter on it, and bring an Autocrafting Monitor to watch the jobs."
+	]
+	quest.04805A7CA19E57C1.title: "Autocrafting"
+	quest.04E849A82DF5E2D7.quest_desc: [
+		"Macaw's mods add hundreds of building blocks in every wood and stone: doors, windows, roofs, furniture, bridges and paths."
+		"Browse them in JEI by typing the mod name (for example @macaw). Start with a better front door."
+	]
+	quest.04E849A82DF5E2D7.title: "Front Door"
 	quest.05E458CB4776D510.quest_desc: [
 		"Stand where you want your home and type /trigger SetHome. Type /trigger Home to go back from anywhere, even another dimension."
 		"You get one home; setting it again moves it."
 	]
 	quest.05E458CB4776D510.title: "Home Sweet Home"
+	quest.06B0D4D0FC706467.quest_desc: [
+		"Oh The Biomes We've Gone adds over 50 new biomes, YUNG's mods rebuild the caves, and Trek adds new structures to find. Pack a bag and go."
+		"Start with a Sakura Grove: pink trees, hard to miss."
+	]
+	quest.06B0D4D0FC706467.title: "A Bigger World"
+	quest.08A9913AF1C139BF.quest_desc: [
+		"Refined obsidian is Mekanism's high-end metal."
+	]
+	quest.08A9913AF1C139BF.title: "Refined Obsidian"
+	quest.0A3B1BC4A47FDDC1.quest_desc: [
+		"Powah's Reactor is a multiblock built from 36 reactor blocks; place one and it shows where the rest go. It burns uraninite and slows down as it heats up, so keep it cool."
+	]
+	quest.0A3B1BC4A47FDDC1.title: "Reactor"
 	quest.0D07E8C9B7D418D6.quest_desc: [
 		"A Sophisticated Backpack is extra inventory you carry. Upgrades turn it into a magnet, an auto-pickup filter, a portable crafting table and more."
 	]
 	quest.0D07E8C9B7D418D6.title: "Pack Your Bag"
+	quest.0D512C5F394A70F5.quest_desc: [
+		"Top-tier item storage: a 64k storage disk."
+	]
+	quest.0D512C5F394A70F5.title: "Big Disk"
+	quest.0EEA556F96F6059B.quest_desc: [
+		"Drones do what the Programmer tells them. Programs are built from puzzle pieces: go here, dig this, drop it there."
+	]
+	quest.0EEA556F96F6059B.title: "Programmer"
+	quest.0F045874F7655C96.quest_desc: [
+		"A finished home: bring a door, windows, a roof with its top, furniture, a kitchen, a bridge to the door and a path to it. Then invite your friends over."
+	]
+	quest.0F045874F7655C96.title: "Open House"
 	quest.10C75E054170BD91.quest_desc: [
 		"Playing together? Form a party to share quest progress: /ftbteams party create <name>, then /ftbteams party invite <player>."
 		"Without a party, your progress is your own."
 	]
 	quest.10C75E054170BD91.title: "Call Your Crew"
+	quest.143B7D3A08400A05.quest_desc: [
+		"A Magnet Upgrade pulls drops into the bag; a Pickup Upgrade filters what it keeps."
+	]
+	quest.143B7D3A08400A05.title: "Smart Bag"
+	quest.1487A79D41E0E076.quest_desc: [
+		"Kitchen cabinets, counters and wardrobes are real storage: open them like chests."
+	]
+	quest.1487A79D41E0E076.title: "Kitchen"
+	quest.14A5D3B515A8956D.quest_desc: [
+		"Find a Rainbow Beach, a shore covered in colourful plants."
+	]
+	quest.14A5D3B515A8956D.title: "Rainbow Beach"
+	quest.14EAB417E0986BDD.quest_desc: [
+		"Macaw's Roofs have steep, lower, attic and top pieces, so a roof can have a real pitch."
+	]
+	quest.14EAB417E0986BDD.title: "Raise the Roof"
+	quest.158F032C1DBDAC0E.quest_desc: [
+		"The Pressure Chamber is a hollow multiblock of walls and glass, fed air through a valve. Items dropped inside are pressed into new ones. Iron becomes compressed iron at 2 bar."
+	]
+	quest.158F032C1DBDAC0E.title: "Pressure Chamber"
 	quest.169E91860C8629AA.quest_desc: [
 		"An Item Trash Can deletes whatever goes in it. Pipe junk into it, or use its filter to delete only what you don't want."
 	]
 	quest.169E91860C8629AA.title: "Take Out the Trash"
+	quest.1909C15BB41933D9.quest_desc: [
+		"Top-tier Powah: a Nitro Energy Cell. Every tier before it had to be built to get here."
+	]
+	quest.1909C15BB41933D9.title: "Nitro"
 	quest.1A7DA8DD0C9D25E9.quest_desc: [
 		"Crops and saplings grow faster if you stand next to them and crouch up and down quickly. Yes, really: twerk your farm along."
 	]
 	quest.1A7DA8DD0C9D25E9.title: "Shake It"
+	quest.1CE3140E150AF51A.quest_desc: [
+		"A Factory runs several operations side by side. A Tier Installer upgrades a machine into a factory in place."
+	]
+	quest.1CE3140E150AF51A.title: "Factories"
+	quest.1D5B72D5F3201C42.quest_desc: [
+		"The Frosted Caves are icy caverns underground. Find them and bring back a frost lily."
+	]
+	quest.1D5B72D5F3201C42.title: "Frosted Caves"
+	quest.1D8F431E29376338.quest_desc: [
+		"Find an oil lake and pump it. A Refinery splits oil into lighter fuels like diesel and LPG, one fluid per output block stacked above it; more outputs give more kinds."
+	]
+	quest.1D8F431E29376338.title: "Black Gold"
+	quest.20F4CC1B8622B5BF.quest_desc: [
+		"An Industrial Turbine turns steam into a lot of power. Build its casing, rotors and coil."
+	]
+	quest.20F4CC1B8622B5BF.title: "Turbine Hall"
+	quest.219BA45A459AC812.quest_desc: [
+		"A Mechanical Arm picks up from one place and drops off at another. Set its points before you place it."
+	]
+	quest.219BA45A459AC812.title: "Robot Arm"
+	quest.2266A2DBBF583D24.quest_desc: [
+		"Capture a blaze with an Empty Blaze Burner, put it under the basin, and feed it fuel to heat recipes."
+	]
+	quest.2266A2DBBF583D24.title: "Heat"
+	quest.22FAA8DE0C94A293.quest_desc: [
+		"PneumaticCraft runs on compressed air. An Air Compressor burns fuel to pressurize air, and Pressure Tubes carry it to machines."
+		"Watch the pressure: past a machine's limit, it explodes. A Manometer reads it."
+	]
+	quest.22FAA8DE0C94A293.title: "Under Pressure"
+	quest.232E48095AF3D830.quest_desc: [
+		"Item Vaults merge into one big storage block that funnels and arms can use."
+	]
+	quest.232E48095AF3D830.title: "Vault"
+	quest.236BFC72824DE52C.quest_desc: [
+		"Two Crushing Wheels side by side, spinning into each other, crush raw ore into crushed ore. Smelt or wash that for more metal than raw ore gives."
+	]
+	quest.236BFC72824DE52C.title: "Crush"
+	quest.262BD100D844DEC9.quest_desc: [
+		"Create: Interiors adds chairs and cushions you can sit on, and they keep working on moving Create contraptions. Give your train real seats."
+	]
+	quest.262BD100D844DEC9.title: "Take a Seat"
+	quest.27F8B46D63F574E5.quest_desc: [
+		"Mechanical Crafters chain together for recipes bigger than a crafting table."
+	]
+	quest.27F8B46D63F574E5.title: "Big Crafts"
+	quest.2934C0D36E0A51DE.quest_desc: [
+		"3x: the Purification Chamber makes clumps. Feed it oxygen, which an Electrolytic Separator splits from water."
+	]
+	quest.2934C0D36E0A51DE.title: "3x"
 	quest.2A7D0F5029DA8A6E.quest_desc: [
 		"Trees here are Dynamic Trees: they grow branch by branch, and cutting the trunk brings the whole tree down."
 		"Fallen trees drop seeds. Plant one to grow a new tree."
@@ -38,6 +164,81 @@
 		"If you die, your gear goes into a grave where you fell, and you get an Obituary item with the coordinates. Go back and open the grave to get it all back."
 	]
 	quest.2B0F3C288EB087BD.title: "Insurance"
+	quest.2D531DF27339F66F.quest_desc: [
+		"Prove a running 4x line: bring 64 iron shards. Only the Chemical Injection Chamber makes them."
+	]
+	quest.2D531DF27339F66F.title: "Shard Line"
+	quest.2DBF18656E459777.quest_desc: [
+		"Mekanism's Fission Reactor makes huge heat for steam. It can melt down, so read up before you turn it on, and keep it fed with coolant."
+	]
+	quest.2DBF18656E459777.title: "Fission"
+	quest.2FADD4BA5761F0FE.quest_desc: [
+		"Macaw's Furniture: chairs you can sit on, tables, desks and more."
+	]
+	quest.2FADD4BA5761F0FE.title: "Furnish It"
+	quest.31289F80A2D5E455.quest_desc: [
+		"A Thermo Generator makes power from something hot underneath it, like lava or magma. It also needs a coolant such as water."
+	]
+	quest.31289F80A2D5E455.title: "Thermo"
+	quest.33079957551DF8D4.quest_desc: [
+		"The Infinity Card from RS Infinity Booster goes in a Wireless Transmitter: unlimited range in that dimension. The Dimension Card reaches across dimensions too."
+	]
+	quest.33079957551DF8D4.title: "Infinite Range"
+	quest.3459626342680376.quest_desc: [
+		"A Deployer uses whatever it holds, like a player would. It's the key to sequenced assembly."
+	]
+	quest.3459626342680376.title: "Deployer"
+	quest.35DF12D9EB1BDA8E.quest_desc: [
+		"Refined Storage puts all your items in one searchable network instead of a wall of chests."
+		"Its parts start with processors (cook the raw ones) and quartz-enriched iron."
+	]
+	quest.35DF12D9EB1BDA8E.title: "Processors"
+	quest.38562B6DFE5DD7E8.quest_desc: [
+		"The Fusion Reactor Controller: the heart of Mekanism's end-game power."
+	]
+	quest.38562B6DFE5DD7E8.title: "Fusion"
+	quest.39E90B83FC491DB7.quest_desc: [
+		"Universal Cables carry power, Mechanical Pipes carry fluids, and Logistical Transporters carry items. Use a Configurator to set which side of a machine does what."
+	]
+	quest.39E90B83FC491DB7.title: "Plumbing"
+	quest.3AE3C8E1FF03407D.quest_desc: [
+		"Macaw's Windows come with frames, shutters and curtains."
+	]
+	quest.3AE3C8E1FF03407D.title: "Let the Light In"
+	quest.3AF4FB08ED961805.quest_desc: [
+		"Control circuits go into almost every Mekanism machine. Infuse osmium with redstone to make them."
+	]
+	quest.3AF4FB08ED961805.title: "Circuits"
+	quest.3BD9DADA38617E5A.quest_desc: [
+		"Steam Engines on a heated Fluid Tank of water are Create's big power. More heat and a bigger tank run more engines."
+	]
+	quest.3BD9DADA38617E5A.title: "Full Steam"
+	quest.3C58D3CA563BDE46.quest_desc: [
+		"Brass comes from mixing copper and zinc in a heated basin. It unlocks Create's precision machines."
+	]
+	quest.3C58D3CA563BDE46.title: "Brass"
+	quest.3C73722B4E4D49C0.quest_desc: [
+		"Mekanism is powered machines that multiply your ore and automate everything after. It runs on FE."
+		"Most of its parts start in the Metallurgic Infuser, which infuses metals with redstone, carbon and more. Start with steel and Infused Alloy."
+	]
+	quest.3C73722B4E4D49C0.title: "Where It Starts"
+	quest.3D129B0B9988EE7E.quest_desc: [
+		"A Jetpack runs on hydrogen, which the Electrolytic Separator also makes. Fill it and fly."
+	]
+	quest.3D129B0B9988EE7E.title: "Lift Off"
+	quest.3E3D652409622AA7.quest_desc: [
+		"A Controller runs the network on FE. Cables connect a Disk Drive for storage and a Grid to use it."
+		"Quests check the undyed blocks; dye them after."
+	]
+	quest.3E3D652409622AA7.title: "The Network"
+	quest.3FD54E26EECC6BA6.quest_desc: [
+		"Finish Unassembled PCBs with transistors and capacitors into Printed Circuit Boards. Drones and advanced machines need them. Make four."
+	]
+	quest.3FD54E26EECC6BA6.title: "Circuit Boards"
+	quest.405667239F732917.quest_desc: [
+		"A Wireless Transmitter on the network and a Wireless Grid in your hand reach your storage from anywhere in range. Range Upgrades extend it."
+	]
+	quest.405667239F732917.title: "Wireless"
 	quest.420D60276432CFAF.quest_desc: [
 		"Most tech mods run on FE (energy). A Furnator burns fuel into FE, and an Energy Cell stores it so your machines don't stall."
 	]
@@ -46,30 +247,136 @@
 		"Away from home? A Sleeping Bag lets you skip the night without moving your spawn point. Place one (any colour) and look at it."
 	]
 	quest.4452FAB2934A0B79.title: "Camp Out"
+	quest.4931680A386A74D1.quest_desc: [
+		"4x: the Chemical Injection Chamber, fed hydrogen chloride, makes shards."
+	]
+	quest.4931680A386A74D1.title: "4x"
+	quest.4C469393BBA8466B.quest_desc: [
+		"An Ultimate Enriching Factory: the top factory tier, nine operations at once. Every tier before it has to be built first."
+	]
+	quest.4C469393BBA8466B.title: "Ultimate Factory"
+	quest.4E39A2D4B16A0C46.quest_desc: [
+		"The Assembly Line runs programs on whatever its platform holds. The laser program turns Empty PCBs (pressed in the Pressure Chamber) into Unassembled PCBs."
+	]
+	quest.4E39A2D4B16A0C46.title: "Assembly Line"
+	quest.4E670017EBF13EE9.quest_desc: [
+		"Machines from Mekanism, Powah, Refined Storage and PneumaticCraft can all run on FE. Generators make it, cells store it, cables move it."
+		"Start simple: a Solar Generator makes a trickle of FE all day, for free."
+	]
+	quest.4E670017EBF13EE9.title: "Free Sunshine"
+	quest.4EA85610F583A7DF.quest_desc: [
+		"Autocrafting: write a recipe onto a Pattern in the Pattern Grid and put it in an Autocrafter."
+	]
+	quest.4EA85610F583A7DF.title: "Patterns"
+	quest.4F446D1093161289.quest_desc: [
+		"Blazing crystals unlock Powah's middle tiers. Energize a blaze rod to make one."
+	]
+	quest.4F446D1093161289.title: "Blazing"
 	quest.4FDEFEF76A7C01BB.quest_desc: [
 		"Vanilla furnaces are slow. An Iron Furnace smelts faster, and later you can upgrade it in place to even faster tiers without emptying it."
 	]
 	quest.4FDEFEF76A7C01BB.title: "Faster Heat"
+	quest.50C159BA144D043E.quest_desc: [
+		"Build a Drone: circuit boards, plastic and a pressure system all come together here. Program it and put it to work."
+	]
+	quest.50C159BA144D043E.title: "Drone"
 	quest.517BE3C215C4553C.quest_desc: [
 		"Create machines run on rotation. Put a Water Wheel in flowing water and carry its rotation along Shafts to a machine."
 		"The Create department goes much further."
 	]
 	quest.517BE3C215C4553C.title: "First Spin"
+	quest.55369AC7AB237A6B.quest_desc: [
+		"Electron tubes go into most brass-tier machines."
+	]
+	quest.55369AC7AB237A6B.title: "Electron Tube"
+	quest.55C7FE599C554330.quest_desc: [
+		"Importers pull items into the network from a chest or machine; Exporters push them out."
+	]
+	quest.55C7FE599C554330.title: "In and Out"
+	quest.5638436090B31DDF.quest_desc: [
+		"A pneumatic Elevator lifts you up its column of frames on compressed air."
+	]
+	quest.5638436090B31DDF.title: "Going Up"
+	quest.56AE4B8460C05622.quest_desc: [
+		"Backpacks upgrade in place, contents and all: craft one into the next tier. Iron is the first big jump."
+	]
+	quest.56AE4B8460C05622.title: "Bigger Bag"
+	quest.57743C420785A741.quest_desc: [
+		"Ore processing starts at 2x: the Enrichment Chamber turns one raw ore into two dusts. Smelt the dusts."
+	]
+	quest.57743C420785A741.title: "2x"
+	quest.57C00329610D3B5F.quest_desc: [
+		"Create machines share rotation from one source, and every machine adds stress. Too much stress and everything stops."
+		"Engineer's Goggles show the speed and stress of whatever you look at. Wear them while you build."
+	]
+	quest.57C00329610D3B5F.title: "See the Numbers"
+	quest.58A885D0D593798C.quest_desc: [
+		"A full set of Pneumatic Armor, charged with air. Upgrades add jet boots, night vision, block tracking and more."
+	]
+	quest.58A885D0D593798C.title: "Suit Up"
+	quest.5916EBB89A16BA8D.quest_desc: [
+		"Compressed iron is PneumaticCraft's basic metal. Blow up iron ingots with TNT for your first batch (some are lost), then press it properly in a Pressure Chamber."
+	]
+	quest.5916EBB89A16BA8D.title: "Compressed Iron"
+	quest.59292C6D6F31A2EA.quest_desc: [
+		"Powah's progression runs through the Energizing Orb. Place Energizing Rods near it and send power into the rods. The orb itself needs no power."
+	]
+	quest.59292C6D6F31A2EA.title: "Energizing"
+	quest.5A991076CCD76404.quest_desc: [
+		"The Amadron Tablet trades with an online shop. Drones pick up your payment and drop off your order."
+	]
+	quest.5A991076CCD76404.title: "Amadron"
 	quest.5ADCBFFE84ED7AD8.quest_desc: [
 		"JEI is your manual. Hover over any item and press R to see how to make it, or U to see what it's used in."
 		"Jade shows what you're looking at in the top of the screen, including what mod it's from."
 	]
 	quest.5ADCBFFE84ED7AD8.title: "Look It Up"
+	quest.5B1D98C799D15695.quest_desc: [
+		"Visit six biomes spread across the world: snow, desert, jungle, swamp, peaks and forest. Waystones along the way make the trip home easier."
+	]
+	quest.5B1D98C799D15695.title: "World Tour"
+	quest.5C95C593CE83B6B5.quest_desc: [
+		"Dynamic Trees drop seeds for their own kind. Collect seeds from four different trees and start a tree farm."
+	]
+	quest.5C95C593CE83B6B5.title: "Branch Out"
 	quest.5D80E06ACFFEC13D.quest_desc: [
 		"Something too loud? Extreme Sound Muffler can turn down or mute any single sound. Open it from the button in your inventory, then pick sounds you heard recently."
 		"It only changes what you hear, not anyone else."
 	]
 	quest.5D80E06ACFFEC13D.title: "Quiet, Please"
+	quest.5F1E8E3335D57F82.quest_desc: [
+		"Naturalist adds wildlife all over the world. Make a Capture Net and catch a butterfly with it."
+	]
+	quest.5F1E8E3335D57F82.title: "Bug Catcher"
+	quest.62F1D5EAD60176D5.quest_desc: [
+		"Storage parts go into disks. Step up from 1k to 4k and 16k."
+	]
+	quest.62F1D5EAD60176D5.title: "Disks"
+	quest.649A56D7F48DE886.quest_desc: [
+		"Heat a Thermopneumatic Processing Plant above 100 °C and feed it LPG and coal to make molten plastic. Cool that with a Heat Frame to get plastic sheets."
+	]
+	quest.649A56D7F48DE886.title: "Plastic"
+	quest.64ECC7043C829282.quest_desc: [
+		"Diamond backpacks have room for a lot more, and more upgrade slots."
+	]
+	quest.64ECC7043C829282.title: "Diamond Bag"
+	quest.65A8628B93FFD5DE.quest_desc: [
+		"The Digital Miner mines what you filter for, in a big radius around it, while you do something else."
+	]
+	quest.65A8628B93FFD5DE.title: "Digital Miner"
+	quest.683063CA379EECB0.quest_desc: [
+		"A Mechanical Mixer above a Basin mixes recipes. Check JEI: some need heat under the basin."
+	]
+	quest.683063CA379EECB0.title: "Mix"
 	quest.6BC906E9B78E095A.quest_desc: [
 		"This book is optional. Play however you like: quests check what you have when you open them, so things you did on your own still count."
 		"Start Here covers the basics. Departments go deeper into each big mod, starting easy and ending with a real build."
 	]
 	quest.6BC906E9B78E095A.title: "Read Me First"
+	quest.6D9B18997C8CFF65.quest_desc: [
+		"Create's logistics: a Packager boxes items into packages, Frogports send them along chain conveyors, and a Stock Ticker lets you order from your whole storage."
+	]
+	quest.6D9B18997C8CFF65.title: "Special Delivery"
 	quest.6DC0941682D3C9BE.quest_desc: [
 		"Curios adds accessory slots (back, belt, rings, charms and more). Open them with the Curios button in your inventory."
 		"Your backpack fits the back slot, which frees up your chest slot for armour."
@@ -79,4 +386,40 @@
 		"The minimap in the corner is Xaero's Minimap. Press B to drop a waypoint where you stand, so you can find your base and your best finds again."
 	]
 	quest.6E2012336A6943D8.title: "Find Your Way"
+	quest.6E3514FC8F5D421B.quest_desc: [
+		"Macaw's Paths turn stone into paving patterns, with slabs and stairs to match."
+	]
+	quest.6E3514FC8F5D421B.title: "Paths"
+	quest.6E463D7CE726DA39.quest_desc: [
+		"Run a train: lay track, build a station, give the train its controls and a schedule. Then look at your station."
+	]
+	quest.6E463D7CE726DA39.title: "All Aboard"
+	quest.708D0C24FCEC6B05.quest_desc: [
+		"Powah's tiers go starter, basic, hardened, blazing, niotic, spirited, nitro. Reach hardened storage."
+	]
+	quest.708D0C24FCEC6B05.title: "Tier Up"
+	quest.71D34E571196FE3F.quest_desc: [
+		"Precision Mechanisms only come out of sequenced assembly: a line of deployers adding parts to one piece, step after step. Automate it and make 16."
+	]
+	quest.71D34E571196FE3F.title: "Precision"
+	quest.754EBB5AEA0A9743.quest_desc: [
+		"Deep underground, YUNG's Cave Biomes adds the Lost Caves: sandstone caverns with their own plants and creatures. Find them and bring back a prickly peach."
+	]
+	quest.754EBB5AEA0A9743.title: "Lost Caves"
+	quest.7A3F4E2FC5F807B5.quest_desc: [
+		"The Gas-Burning Generator turns burnable gases like ethylene or hydrogen into steady power."
+	]
+	quest.7A3F4E2FC5F807B5.title: "Gas Burner"
+	quest.7B51DE67B21C475A.quest_desc: [
+		"Find a Redwood Thicket, with some of the biggest trees in the game."
+	]
+	quest.7B51DE67B21C475A.title: "Tall Trees"
+	quest.7C341A3F99C6DA6C.quest_desc: [
+		"5x: dissolve ore into slurry, wash it, then crystallize it."
+	]
+	quest.7C341A3F99C6DA6C.title: "5x"
+	quest.7DF56A04B9D1247E.quest_desc: [
+		"Macaw's Bridges: rope bridges, log bridges and stone ones. They connect neatly when you place them in a line."
+	]
+	quest.7DF56A04B9D1247E.title: "Mind the Gap"
 }

@@ -116,6 +116,16 @@ def load_block_tags(jar_paths, datapacks=()) -> set:
     return tags
 
 
+def load_biomes(jar_paths) -> set:
+    """Biome IDs from data/<ns>/worldgen/biome/*.json in the jars (vanilla included)."""
+    biomes = set()
+    for name, _ in _iter_data_files(jar_paths):
+        parts = name.split("/")
+        if len(parts) >= 5 and parts[0] == "data" and parts[2:4] == ["worldgen", "biome"] and name.endswith(".json"):
+            biomes.add(f"{parts[1]}:{'/'.join(parts[4:])[:-5]}")
+    return biomes
+
+
 def load_uncraftable_namespaces(jar_paths, known_items, datapacks=()) -> set:
     """Namespaces with items but no mention in any recipe anywhere (creative-only content)."""
     import re
@@ -175,7 +185,7 @@ CRAFTED_ONLY_NAMESPACES = set()
 
 
 def check(chapters, known_items, known_blocks=None, uncraftable_namespaces=None, known_block_tags=None,
-          crafted_only=None) -> list:
+          crafted_only=None, known_biomes=None) -> list:
     errors = []
     for ch in chapters:
         slugs = [q.slug for q in ch.quests]
@@ -204,6 +214,10 @@ def check(chapters, known_items, known_blocks=None, uncraftable_namespaces=None,
                 for t in q.tasks:
                     if t.type == "observation" and "block" in t.fields and t.fields["block"] not in known_blocks:
                         errors.append(f"{where}: observe target {t.fields['block']} is not a placeable block")
+            if known_biomes is not None:
+                for t in q.tasks:
+                    if t.type == "biome" and t.fields["biome"] not in known_biomes:
+                        errors.append(f"{where}: biome {t.fields['biome']} does not exist")
             for d in q.depends:
                 if d not in slugs:
                     errors.append(f"{where}: depends on '{d}', which is not a quest in this chapter")
@@ -229,7 +243,7 @@ def main(argv):
     tags = load_block_tags(jars, PACK_DATAPACKS)
     chapters = load_chapters()
     made = _recipe_results(jars, PACK_DATAPACKS)
-    errors = check(chapters, known, blocks, uncraftable, tags, (CRAFTED_ONLY_NAMESPACES, made))
+    errors = check(chapters, known, blocks, uncraftable, tags, (CRAFTED_ONLY_NAMESPACES, made), load_biomes(jars))
     for e in errors:
         print("ERROR", e)
     print(f"checked {len(chapters)} chapters, {sum(len(c.quests) for c in chapters)} quests "

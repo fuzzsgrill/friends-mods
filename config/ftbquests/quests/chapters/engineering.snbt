@@ -1,0 +1,464 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "engineering"
+	group: "3FBEA984C9FB0F67"
+	icon: {
+		id: "pneumaticcraft:drone"
+	}
+	id: "7FAFE57CF196C0EB"
+	images: [ ]
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "pneumaticcraft:air_compressor"
+			}
+			id: "22FAA8DE0C94A293"
+			rewards: [
+				{
+					id: "2AA2EC6B3C99275B"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					id: "19B0153BA8C7617B"
+					item: {
+						count: 1
+						id: "pneumaticcraft:air_compressor"
+					}
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 8L
+					id: "1C6AE427AF8846E2"
+					item: {
+						count: 1
+						id: "pneumaticcraft:pressure_tube"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "pneumaticcraft:ingot_iron_compressed"
+			}
+			id: "5916EBB89A16BA8D"
+			rewards: [
+				{
+					id: "3AE11C84044B5ED8"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					count: 16L
+					id: "1778C8A54449872D"
+					item: {
+						count: 1
+						id: "pneumaticcraft:ingot_iron_compressed"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: -1.5d
+		}
+		{
+			icon: {
+				id: "pneumaticcraft:pressure_chamber_valve"
+			}
+			id: "158F032C1DBDAC0E"
+			rewards: [
+				{
+					id: "7F6B1D04C70E36D9"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					count: 16L
+					id: "7FA7147B9469A61F"
+					item: {
+						count: 1
+						id: "pneumaticcraft:pressure_chamber_wall"
+					}
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "1EFD114199AC61F0"
+					item: {
+						count: 1
+						id: "pneumaticcraft:pressure_chamber_valve"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "pneumaticcraft:refinery"
+			}
+			id: "1D8F431E29376338"
+			rewards: [
+				{
+					id: "5409230DE409CD14"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					id: "40CE6F254EC51DA9"
+					item: {
+						count: 1
+						id: "pneumaticcraft:refinery"
+					}
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 2L
+					id: "1EBB723311C16F9F"
+					item: {
+						count: 1
+						id: "pneumaticcraft:refinery_output"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: -1.5d
+		}
+		{
+			icon: {
+				id: "pneumaticcraft:plastic"
+			}
+			id: "649A56D7F48DE886"
+			rewards: [
+				{
+					id: "15FD61794EF28D7D"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					id: "504E8AE7E50CE40D"
+					item: {
+						count: 1
+						id: "pneumaticcraft:thermopneumatic_processing_plant"
+					}
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 16L
+					id: "67043A6113DF3B14"
+					item: {
+						count: 1
+						id: "pneumaticcraft:plastic"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "pneumaticcraft:assembly_controller"
+			}
+			id: "4E39A2D4B16A0C46"
+			rewards: [
+				{
+					id: "493156274A797E44"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					id: "12013A09C17AB35E"
+					item: {
+						count: 1
+						id: "pneumaticcraft:assembly_controller"
+					}
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "6B3E30A8D5EA46B0"
+					item: {
+						count: 1
+						id: "pneumaticcraft:assembly_platform"
+					}
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "1E201C04299A3CA1"
+					item: {
+						count: 1
+						id: "pneumaticcraft:assembly_laser"
+					}
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "66FE6B2B9A26C621"
+					item: {
+						count: 1
+						id: "pneumaticcraft:assembly_io_unit_import"
+					}
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "13D8F49BBCA8902F"
+					item: {
+						count: 1
+						id: "pneumaticcraft:assembly_io_unit_export"
+					}
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "pneumaticcraft:printed_circuit_board"
+			}
+			id: "3FD54E26EECC6BA6"
+			rewards: [
+				{
+					id: "5A1A98E84091DA09"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					count: 4L
+					id: "2A1F9DE7B810A96C"
+					item: {
+						count: 1
+						id: "pneumaticcraft:printed_circuit_board"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "pneumaticcraft:programmer"
+			}
+			id: "0EEA556F96F6059B"
+			rewards: [
+				{
+					id: "49A99EB03EF56EDF"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					id: "7BF1EBF64F31710F"
+					item: {
+						count: 1
+						id: "pneumaticcraft:programmer"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 1.5d
+		}
+		{
+			icon: {
+				id: "pneumaticcraft:elevator_base"
+			}
+			id: "5638436090B31DDF"
+			rewards: [
+				{
+					id: "15473BAD5F7903B7"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					id: "209A616352549DB5"
+					item: {
+						count: 1
+						id: "pneumaticcraft:elevator_base"
+					}
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 8L
+					id: "16A2ACEDD354F3E2"
+					item: {
+						count: 1
+						id: "pneumaticcraft:elevator_frame"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 1.5d
+		}
+		{
+			icon: {
+				id: "pneumaticcraft:amadron_tablet"
+			}
+			id: "5A991076CCD76404"
+			rewards: [
+				{
+					id: "728104074299AE5D"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					id: "5B5555AF2CD5B6EC"
+					item: {
+						count: 1
+						id: "pneumaticcraft:amadron_tablet"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 1.5d
+		}
+		{
+			icon: {
+				id: "pneumaticcraft:drone"
+			}
+			id: "50C159BA144D043E"
+			rewards: [
+				{
+					count: 4
+					id: "6C16DBAEB07F7E12"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
+					id: "6C4A455FE446D511"
+					type: "xp"
+					xp: 500
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					consume_items: false
+					id: "489A593F95E538EE"
+					item: {
+						count: 1
+						id: "pneumaticcraft:drone"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "pneumaticcraft:pneumatic_helmet"
+			}
+			id: "58A885D0D593798C"
+			rewards: [
+				{
+					count: 4
+					id: "4A39E96C188A6C73"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
+					id: "3EA6CD0C74A4FFCA"
+					type: "xp"
+					xp: 500
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					consume_items: false
+					id: "7E82A3AD219D9865"
+					item: {
+						count: 1
+						id: "pneumaticcraft:pneumatic_helmet"
+					}
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "383BE664001A80A4"
+					item: {
+						count: 1
+						id: "pneumaticcraft:pneumatic_chestplate"
+					}
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4A90E0F97E226397"
+					item: {
+						count: 1
+						id: "pneumaticcraft:pneumatic_leggings"
+					}
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "7F197953C10BFC30"
+					item: {
+						count: 1
+						id: "pneumaticcraft:pneumatic_boots"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 1.75d
+		}
+	]
+}
