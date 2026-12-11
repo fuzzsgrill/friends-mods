@@ -1,0 +1,82 @@
+{
+	chapter.14FDE2A3DAA9A745.title: "Getting Started"
+	chapter.52F0FA3434F1ED4D.title: "Welcome"
+	chapter_group.3FBEA984C9FB0F67.title: "Departments"
+	chapter_group.580789D674D3858A.title: "Start Here"
+	quest.0011AA4F55B95030.quest_desc: [
+		"Waystones are fast travel. Find one in a village or craft your own, then activate one at every base and teleport between them."
+	]
+	quest.0011AA4F55B95030.title: "Get Around"
+	quest.05E458CB4776D510.quest_desc: [
+		"Stand where you want your home and type /trigger SetHome. Type /trigger Home to go back from anywhere, even another dimension."
+		"You get one home; setting it again moves it."
+	]
+	quest.05E458CB4776D510.title: "Home Sweet Home"
+	quest.0D07E8C9B7D418D6.quest_desc: [
+		"A Sophisticated Backpack is extra inventory you carry. Upgrades turn it into a magnet, an auto-pickup filter, a portable crafting table and more."
+	]
+	quest.0D07E8C9B7D418D6.title: "Pack Your Bag"
+	quest.10C75E054170BD91.quest_desc: [
+		"Playing together? Form a party to share quest progress: /ftbteams party create <name>, then /ftbteams party invite <player>."
+		"Without a party, your progress is your own."
+	]
+	quest.10C75E054170BD91.title: "Call Your Crew"
+	quest.169E91860C8629AA.quest_desc: [
+		"An Item Trash Can deletes whatever goes in it. Pipe junk into it, or use its filter to delete only what you don't want."
+	]
+	quest.169E91860C8629AA.title: "Take Out the Trash"
+	quest.1A7DA8DD0C9D25E9.quest_desc: [
+		"Crops and saplings grow faster if you stand next to them and crouch up and down quickly. Yes, really: twerk your farm along."
+	]
+	quest.1A7DA8DD0C9D25E9.title: "Shake It"
+	quest.2A7D0F5029DA8A6E.quest_desc: [
+		"Trees here are Dynamic Trees: they grow branch by branch, and cutting the trunk brings the whole tree down."
+		"Fallen trees drop seeds. Plant one to grow a new tree."
+	]
+	quest.2A7D0F5029DA8A6E.title: "Timber"
+	quest.2B0F3C288EB087BD.quest_desc: [
+		"If you die, your gear goes into a grave where you fell, and you get an Obituary item with the coordinates. Go back and open the grave to get it all back."
+	]
+	quest.2B0F3C288EB087BD.title: "Insurance"
+	quest.420D60276432CFAF.quest_desc: [
+		"Most tech mods run on FE (energy). A Furnator burns fuel into FE, and an Energy Cell stores it so your machines don't stall."
+	]
+	quest.420D60276432CFAF.title: "First Power"
+	quest.4452FAB2934A0B79.quest_desc: [
+		"Away from home? A Sleeping Bag lets you skip the night without moving your spawn point. Place one (any colour) and look at it."
+	]
+	quest.4452FAB2934A0B79.title: "Camp Out"
+	quest.4FDEFEF76A7C01BB.quest_desc: [
+		"Vanilla furnaces are slow. An Iron Furnace smelts faster, and later you can upgrade it in place to even faster tiers without emptying it."
+	]
+	quest.4FDEFEF76A7C01BB.title: "Faster Heat"
+	quest.517BE3C215C4553C.quest_desc: [
+		"Create machines run on rotation. Put a Water Wheel in flowing water and carry its rotation along Shafts to a machine."
+		"The Create department goes much further."
+	]
+	quest.517BE3C215C4553C.title: "First Spin"
+	quest.5ADCBFFE84ED7AD8.quest_desc: [
+		"JEI is your manual. Hover over any item and press R to see how to make it, or U to see what it's used in."
+		"Jade shows what you're looking at in the top of the screen, including what mod it's from."
+	]
+	quest.5ADCBFFE84ED7AD8.title: "Look It Up"
+	quest.5D80E06ACFFEC13D.quest_desc: [
+		"Something too loud? Extreme Sound Muffler can turn down or mute any single sound. Open it from the button in your inventory, then pick sounds you heard recently."
+		"It only changes what you hear, not anyone else."
+	]
+	quest.5D80E06ACFFEC13D.title: "Quiet, Please"
+	quest.6BC906E9B78E095A.quest_desc: [
+		"This book is optional. Play however you like: quests check what you have when you open them, so things you did on your own still count."
+		"Start Here covers the basics. Departments go deeper into each big mod, starting easy and ending with a real build."
+	]
+	quest.6BC906E9B78E095A.title: "Read Me First"
+	quest.6DC0941682D3C9BE.quest_desc: [
+		"Curios adds accessory slots (back, belt, rings, charms and more). Open them with the Curios button in your inventory."
+		"Your backpack fits the back slot, which frees up your chest slot for armour."
+	]
+	quest.6DC0941682D3C9BE.title: "Wear It"
+	quest.6E2012336A6943D8.quest_desc: [
+		"The minimap in the corner is Xaero's Minimap. Press B to drop a waypoint where you stand, so you can find your base and your best finds again."
+	]
+	quest.6E2012336A6943D8.title: "Find Your Way"
+}

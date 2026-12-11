@@ -1,0 +1,42 @@
+# Mods for Friends quest book design
+
+Date: 2026-12-11
+Pack: Mods for Friends (NeoForge 1.21.1), repo `fuzzsgrill/friends-mods`
+Modelled on the Tech Theatre Mods book (`fuzzsgrill/tech-theatremods`, `docs/superpowers/specs/2026-11-24-quest-book-design.md`).
+
+## Intent
+
+An optional quest book for a group of friends. Each chapter starts **guided** (what the mod
+is for, for players who haven't used it) and climbs to a **real build** at the end. Ignoring
+the book costs nothing, and progress made in free play counts when a player opens it later.
+
+## Structure
+
+| Group | Contents | Phase |
+|---|---|---|
+| Start Here | Welcome (how the book, parties, homes, JEI, minimap, sound muffler and waystones work); Getting Started (first-hour mods) | 1 |
+| Departments | One chapter per area: Create, Mekanism, Power (Powah, Mekanism Generators), Storage (Refined Storage + Infinity Booster, backpacks), Engineering (PneumaticCraft), Building (Macaw's, Create: Interiors), Nature & Exploration (Dynamic Trees, Naturalist, Duckling, Oh The Biomes We've Gone, YUNG's caves) | 2 |
+| Challenge track | Multi-mod goals from first base to end-game, theme to be approved before it is written | 3 |
+
+## Rules
+
+- No locks across chapters, and none inside the challenge track. Start Here has no locks.
+  Inside a department a quest may depend on an earlier one only where it's genuinely needed.
+- Detect, don't consume: item tasks never take items.
+- Checkmarks only where nothing can be detected, and never on a capstone.
+- Each department has one or two capstones (`shape="gear"`).
+- Rewards are small and never skip a quest's own progression.
+
+## FTB Quests 2101.x file format (verified 2026-12-11)
+
+Established by booting the book on a NeoForge 21.1.268 test server and comparing what
+FTB Quests 2101.1.41 re-saves (`tools/quests/roundtrip.py`, 0 differences):
+
+- IDs must be positive signed 64-bit values; FTB silently replaces IDs whose first hex digit
+  is 8-F, which breaks dependencies and saved progress. `stable_id` clears the top bit.
+- Titles and descriptions live in `lang/en_us.snbt` (`chapter.<ID>.title`,
+  `chapter_group.<ID>.title`, `quest.<ID>.title`, `quest.<ID>.quest_desc`), not in the chapter files.
+- Icons are `{ id: "..." }`; task and reward items are `{ count: 1, id: "..." }`, with the
+  task's required amount in the task's own `count` (omitted when 1). Plain-string icons are
+  dropped silently.
+- Observation tasks use `observation_type: "block" | "block_tag"` (plus the older `observe_type`).

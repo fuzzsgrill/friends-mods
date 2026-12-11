@@ -1,0 +1,171 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "welcome"
+	group: "580789D674D3858A"
+	icon: {
+		id: "ftbquests:book"
+	}
+	id: "52F0FA3434F1ED4D"
+	images: [ ]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "ftbquests:book"
+			}
+			id: "6BC906E9B78E095A"
+			rewards: [
+				{
+					id: "6F8415E137ADE8ED"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "64C36AE8090DC09F"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "minecraft:player_head"
+			}
+			id: "10C75E054170BD91"
+			rewards: [
+				{
+					id: "22429A55CA934498"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "0CCABB9A4487AEFB"
+					type: "checkmark"
+				}
+			]
+			x: 1.5d
+			y: -1.0d
+		}
+		{
+			icon: {
+				id: "minecraft:red_bed"
+			}
+			id: "05E458CB4776D510"
+			rewards: [
+				{
+					id: "0517DFEA81BBA666"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "65284AD2946DBE35"
+					type: "checkmark"
+				}
+			]
+			x: 1.5d
+			y: 1.0d
+		}
+		{
+			icon: {
+				id: "minecraft:knowledge_book"
+			}
+			id: "5ADCBFFE84ED7AD8"
+			rewards: [
+				{
+					id: "78C1CD928E306863"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "41D20782C2EA9AA4"
+					type: "checkmark"
+				}
+			]
+			x: 3.0d
+			y: -1.0d
+		}
+		{
+			icon: {
+				id: "minecraft:compass"
+			}
+			id: "6E2012336A6943D8"
+			rewards: [
+				{
+					id: "3D1890D6D7A61D52"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "6ABEABD7661E6F4A"
+					type: "checkmark"
+				}
+			]
+			x: 3.0d
+			y: 1.0d
+		}
+		{
+			icon: {
+				id: "minecraft:note_block"
+			}
+			id: "5D80E06ACFFEC13D"
+			rewards: [
+				{
+					id: "3D7FA29F9ADED824"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "51F0E0430BE14B6D"
+					type: "checkmark"
+				}
+			]
+			x: 4.5d
+			y: -1.0d
+		}
+		{
+			icon: {
+				id: "waystones:waystone"
+			}
+			id: "0011AA4F55B95030"
+			rewards: [
+				{
+					count: 2
+					id: "526C08962219D075"
+					item: {
+						count: 1
+						id: "waystones:warp_scroll"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					id: "3C6B47412938B323"
+					item: {
+						count: 1
+						id: "waystones:waystone"
+					}
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 1.0d
+		}
+	]
+}

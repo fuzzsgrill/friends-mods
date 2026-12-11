@@ -1,0 +1,13 @@
+name = "Set Home"
+filename = "set-home-0.0.2-1.21.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/2khkV8xP/versions/E1gsIyW1/set-home-0.0.2-1.21.jar"
+hash-format = "sha512"
+hash = "9f0d3e2eba068e77b2250281410d1a289252ca21d4cd3b7a848a4695b03218dee7be2ea8f987bbb0234abee3e5d746c836a3f487026daa210c95e780a398e6a2"
+
+[update]
+[update.modrinth]
+mod-id = "2khkV8xP"
+version = "E1gsIyW1"

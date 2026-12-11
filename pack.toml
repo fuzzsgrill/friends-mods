@@ -1,0 +1,15 @@
+name = "Mods for Friends"
+version = "1.2.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "86b02ed251f95c706da34fd971a5d593ca33b177cb8f3d9f5a86e76ff1c92290"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.268"
+
+[options]
+acceptable-game-versions = ["1.21"]

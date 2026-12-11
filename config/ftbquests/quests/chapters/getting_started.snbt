@@ -1,0 +1,293 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "getting_started"
+	group: "580789D674D3858A"
+	icon: {
+		id: "sophisticatedbackpacks:backpack"
+	}
+	id: "14FDE2A3DAA9A745"
+	images: [ ]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "ironfurnaces:iron_furnace"
+			}
+			id: "4FDEFEF76A7C01BB"
+			rewards: [
+				{
+					count: 16
+					id: "701EEE00B977CA86"
+					item: {
+						count: 1
+						id: "minecraft:coal"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					id: "4B2D61F25986BFAC"
+					item: {
+						count: 1
+						id: "ironfurnaces:iron_furnace"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "sophisticatedbackpacks:backpack"
+			}
+			id: "0D07E8C9B7D418D6"
+			rewards: [
+				{
+					id: "053C2CDAFB9350E8"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:upgrade_base"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					id: "1DFB1A0B29E17D7C"
+					item: {
+						count: 1
+						id: "sophisticatedbackpacks:backpack"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: -1.5d
+		}
+		{
+			icon: {
+				id: "minecraft:leather_chestplate"
+			}
+			id: "6DC0941682D3C9BE"
+			rewards: [
+				{
+					id: "45F48FA36D652A81"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "29D2C2B4E3C2E7C2"
+					type: "checkmark"
+				}
+			]
+			x: 3.0d
+			y: -1.5d
+		}
+		{
+			icon: {
+				id: "minecraft:skeleton_skull"
+			}
+			id: "2B0F3C288EB087BD"
+			rewards: [
+				{
+					id: "29BF948B27EFE940"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "2F2744E30E6973DF"
+					type: "checkmark"
+				}
+			]
+			x: 1.5d
+			y: 1.5d
+		}
+		{
+			icon: {
+				id: "comforts:sleeping_bag_white"
+			}
+			id: "4452FAB2934A0B79"
+			rewards: [
+				{
+					id: "5C791FBDBA0251A1"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "074D2904E77CFC14"
+					observation_type: "block_tag"
+					observe_type: 1
+					timer: 0L
+					to_observe: "comforts:sleeping_bags"
+					type: "observation"
+				}
+			]
+			x: 3.0d
+			y: 1.5d
+		}
+		{
+			icon: {
+				id: "dynamictrees:oak_seed"
+			}
+			id: "2A7D0F5029DA8A6E"
+			rewards: [
+				{
+					count: 16
+					id: "0777275E967A9715"
+					item: {
+						count: 1
+						id: "minecraft:bone_meal"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					id: "7B721B821CD6DF3C"
+					item: {
+						count: 1
+						id: "dynamictrees:oak_seed"
+					}
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: -1.5d
+		}
+		{
+			icon: {
+				id: "minecraft:wheat_seeds"
+			}
+			id: "1A7DA8DD0C9D25E9"
+			rewards: [
+				{
+					id: "5F17A6BBBD152270"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "6BBA7576E5908620"
+					type: "checkmark"
+				}
+			]
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "trashcans:item_trash_can"
+			}
+			id: "169E91860C8629AA"
+			rewards: [
+				{
+					id: "2CB16F0B29DABE33"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					id: "14041393AB90DB4F"
+					item: {
+						count: 1
+						id: "trashcans:item_trash_can"
+					}
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 1.5d
+		}
+		{
+			icon: {
+				id: "create:water_wheel"
+			}
+			id: "517BE3C215C4553C"
+			rewards: [
+				{
+					count: 8
+					id: "3E7383AB381CC53C"
+					item: {
+						count: 1
+						id: "create:andesite_alloy"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					id: "707B18194E0914AC"
+					item: {
+						count: 1
+						id: "create:water_wheel"
+					}
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 4L
+					id: "7AE879ED6A92643D"
+					item: {
+						count: 1
+						id: "create:shaft"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -0.75d
+		}
+		{
+			icon: {
+				id: "powah:furnator_starter"
+			}
+			id: "420D60276432CFAF"
+			rewards: [
+				{
+					id: "44A33BF18ABBAB10"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					id: "7FC456AB4BB68CEB"
+					item: {
+						count: 1
+						id: "powah:furnator_starter"
+					}
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "139060E0D59858A4"
+					item: {
+						count: 1
+						id: "powah:energy_cell_starter"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 0.75d
+		}
+	]
+}
