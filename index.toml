@@ -50,7 +50,7 @@ hash = "903db747e1b9fd04821aaa64e3b823beebc6015a51d437f287fd1646b2ba45b9"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "e9f05a33fa211541d56250614a9b8d502daad519b99f437c1f7d4db681dfef7d"
+hash = "e123745d590084b4486a1ec74e15a0acea83966558c52ff2edc1323b9041a9b6"
 
 [[files]]
 file = "mods/architectury-api.pw.toml"

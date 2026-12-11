@@ -438,7 +438,8 @@
 	]
 	quest.6DC0941682D3C9BE.title: "Wear It"
 	quest.6E2012336A6943D8.quest_desc: [
-		"The minimap in the corner is Xaero's Minimap. Press B to drop a waypoint where you stand, so you can find your base and your best finds again."
+		"The minimap in the corner is Xaero's Minimap. Its New Waypoint key drops a waypoint where you stand, so you can find your base and your best finds again."
+		"It starts on B, which Sophisticated Backpacks also uses to open your backpack. Move one in Options → Controls → Key Binds (clashing keys show in red)."
 	]
 	quest.6E2012336A6943D8.title: "Find Your Way"
 	quest.6E3514FC8F5D421B.quest_desc: [

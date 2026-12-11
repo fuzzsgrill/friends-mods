@@ -38,7 +38,8 @@ CHAPTER = Chapter(
         Quest(
             slug="find_your_way", title="Find Your Way", icon="minecraft:compass", x=3.0, y=1.0,
             description=[
-                "The minimap in the corner is Xaero's Minimap. Press B to drop a waypoint where you stand, so you can find your base and your best finds again.",
+                "The minimap in the corner is Xaero's Minimap. Its New Waypoint key drops a waypoint where you stand, so you can find your base and your best finds again.",
+                "It starts on B, which Sophisticated Backpacks also uses to open your backpack. Move one in Options → Controls → Key Binds (clashing keys show in red).",
             ],
             tasks=[checkmark()], rewards=[xp(50)],
         ),

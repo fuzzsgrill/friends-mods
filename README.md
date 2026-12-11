@@ -8,25 +8,13 @@ Pack URL (players and the server both install from this):
 https://raw.githubusercontent.com/fuzzsgrill/friends-mods/main/pack.toml
 ```
 
-Server: `76.154.214.201:14192` (whitelisted).
+Server: `friendsminecraft.fuzzsgrill.com:14192` (whitelisted).
 
-## Players: auto-updating Prism Launcher instance
+## Players
 
-1. Create a **new** instance: Minecraft 1.21.1, NeoForge 21.1.268. Start from an empty
-   instance rather than an old `.mrpack` one, so old mod files don't linger next to
-   updated ones.
-2. Download `packwiz-installer-bootstrap.jar` from
-   https://github.com/packwiz/packwiz-installer-bootstrap/releases and put it in the
-   instance's `minecraft` folder (Prism: right-click the instance → Folder).
-3. Edit the instance → Settings → Custom commands → tick **Custom commands** and set
-   **Pre-launch command** to:
-
-   ```
-   "$INST_JAVA" -jar packwiz-installer-bootstrap.jar https://raw.githubusercontent.com/fuzzsgrill/friends-mods/main/pack.toml
-   ```
-
-4. Give the instance 6–8 GB of memory (Settings → Java).
-5. Launch. Every launch checks the pack and downloads only what changed.
+**Step-by-step setup for Mac and Windows (Prism Launcher): [docs/player-guide.md](docs/player-guide.md).**
+Send friends that page. It covers installing Prism, the auto-updater, memory, joining,
+the first-hour controls and troubleshooting.
 
 ## Maintainers
 

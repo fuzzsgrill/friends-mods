@@ -1,0 +1,214 @@
+# Mods for Friends: Player Guide
+
+Everything you need to get into the server, on a Mac or Windows PC. It takes about 15
+minutes the first time. After that, you just press Launch: the pack updates itself.
+
+| | |
+|---|---|
+| **Server address** | `friendsminecraft.fuzzsgrill.com:14192` |
+| **Minecraft** | Java Edition 1.21.1 |
+| **Mod loader** | NeoForge 21.1.268 |
+| **Launcher** | Prism Launcher |
+| **Pack URL** (used in step 4) | `https://raw.githubusercontent.com/fuzzsgrill/friends-mods/main/pack.toml` |
+
+> **Before you start**
+> - You need to own **Minecraft: Java Edition** (the Microsoft account you play with).
+> - The server is invite-only. Send fuzz your exact Minecraft username so it can be
+>   added to the whitelist, or you'll be told you're not whitelisted.
+
+---
+
+## 1. Install Prism Launcher
+
+Prism Launcher is a free Minecraft launcher that handles mods properly. Download it from
+**https://prismlauncher.org/download/**.
+
+### Mac
+
+1. On the download page, choose **macOS** and download the `.dmg`.
+2. Open the `.dmg` and drag **Prism Launcher** into **Applications**.
+3. Open it from Applications. If macOS says it can't be opened, go to
+   **System Settings → Privacy & Security**, scroll down, and click **Open Anyway**.
+
+### Windows
+
+1. On the download page, choose **Windows**, then pick the installer for your PC:
+   - **Most PCs (Intel or AMD):** the regular **Setup** installer (`...-Windows-MSVC-Setup-....exe`).
+   - **Snapdragon / ARM laptops** (for example Surface or other Copilot+ PCs with a
+     Snapdragon X chip): the **arm64 Setup** installer (`...-Windows-MSVC-arm64-Setup-....exe`).
+     Not sure? Open **Settings → System → About** and look at "System type".
+2. Run the installer. If Windows shows "Windows protected your PC", click
+   **More info → Run anyway**.
+3. Open Prism Launcher.
+
+### First run (both)
+
+Prism walks you through a short setup. The defaults are fine. If it asks about Java, let
+it **download Java automatically**. Minecraft 1.21.1 needs Java 21, and Prism picks the
+right one.
+
+---
+
+## 2. Sign in
+
+1. In Prism, click **Accounts** (top right) → **Manage Accounts** → **Add Microsoft**.
+2. A code appears. Open the link it shows, enter the code, and sign in with the
+   Microsoft account you play Minecraft with.
+3. Back in Prism, your account should be listed. Close the window.
+
+---
+
+## 3. Create the instance
+
+An "instance" is a separate Minecraft install just for this pack.
+
+1. Click **Add Instance** (top left).
+2. On the **Custom** tab:
+   - **Name:** `Mods for Friends`
+   - **Version:** pick **1.21.1** from the list (type `1.21.1` in the filter box to find it).
+   - **Mod loader** (bottom of the window): choose **NeoForge**, then pick **21.1.268**
+     from the list.
+3. Click **OK**. The new instance appears in your library.
+
+> Always start from a **new, empty** instance. Don't reuse an old instance from another
+> pack: leftover mods will clash with this one.
+
+---
+
+## 4. Add the auto-updater
+
+This is the part that keeps your mods in sync with the server. You only do it once.
+
+### 4a. Download the updater
+
+Download **packwiz-installer-bootstrap.jar** from:
+
+**https://github.com/packwiz/packwiz-installer-bootstrap/releases/latest**
+
+(click `packwiz-installer-bootstrap.jar` under **Assets**). If your browser warns that the
+file "isn't commonly downloaded", choose **Keep**.
+
+### 4b. Put it in the instance folder
+
+1. In Prism, **right-click** the instance → **Folder**. A Finder (Mac) or File Explorer
+   (Windows) window opens.
+2. Open the folder named **`minecraft`**. On some older setups it's named
+   **`.minecraft`** (with a dot). On a Mac, dot folders are hidden: press
+   **Cmd + Shift + .** in Finder to show them.
+3. Move `packwiz-installer-bootstrap.jar` into that folder.
+
+It should look like this:
+
+```
+Mods for Friends/
+└── minecraft/
+    └── packwiz-installer-bootstrap.jar
+```
+
+### 4c. Tell Prism to run it before every launch
+
+1. **Right-click** the instance → **Edit** → **Settings**.
+2. Open the **Custom commands** tab and tick the **Custom commands** box.
+3. In **Pre-launch command**, paste this exactly (it's the same on Mac and Windows):
+
+   ```
+   "$INST_JAVA" -jar packwiz-installer-bootstrap.jar https://raw.githubusercontent.com/fuzzsgrill/friends-mods/main/pack.toml
+   ```
+
+---
+
+## 5. Give it enough memory
+
+Still in the instance's **Settings**:
+
+1. Open the **Java** tab and tick the box to override the memory settings.
+2. Set **Maximum memory allocation** to:
+
+| Your computer's RAM | Set it to |
+|---|---|
+| 16 GB | **6144 MiB** (6 GB) |
+| 32 GB or more | **8192 MiB** (8 GB) |
+
+More isn't better. Going above 8 GB doesn't help this pack, and leaving memory free
+keeps your computer smooth. Close the Settings window when you're done.
+
+---
+
+## 6. Launch and join
+
+1. Select the instance and click **Launch**.
+2. The first time, a small **packwiz installer** window appears and downloads about 55
+   mods. Give it a few minutes. Minecraft then starts. The first start is slow too;
+   that's normal.
+3. Click **Multiplayer** → **Add Server**:
+   - **Server Name:** `Mods for Friends`
+   - **Server Address:** `friendsminecraft.fuzzsgrill.com:14192`
+
+   The `:14192` at the end matters: without it you can't connect.
+4. Click **Done**, then double-click the server to join.
+
+---
+
+## Updates
+
+You don't have to do anything. Every time you click Launch, the updater checks the pack
+and downloads only what changed. If the server ever says your mods don't match, close
+Minecraft and launch again from Prism.
+
+---
+
+## Your first hour
+
+Open the **quest book** first: click the quest icon in the top-left of your inventory
+screen. Its **Start Here** chapter walks through everything below in-game. The quests
+are optional; things you've already done still count.
+
+| What | How |
+|---|---|
+| **Quest book** | Quest icon in the top-left of your inventory screen |
+| **Look up any recipe** (JEI) | Hover over an item: **R** shows how to make it, **U** shows what it's used in |
+| **What am I looking at?** (Jade) | Shown at the top of the screen, including which mod it's from |
+| **Set your home** | Stand there and type `/trigger SetHome` (one home per player; setting it again moves it) |
+| **Go home** | `/trigger Home`, from anywhere, even another dimension |
+| **Fast travel** | Waystones: find one in a village or craft one, activate it, and teleport between them |
+| **Minimap and waypoints** | Xaero's Minimap is in the corner. **New waypoint** is bound to **B** (see the note below) |
+| **Backpack** | Craft a Sophisticated Backpack. **B** opens it while you wear it |
+| **Accessory slots** (Curios) | Curios button in your inventory. Your backpack can go in the back slot |
+| **Mute an annoying sound** | Extreme Sound Muffler button in your inventory, then pick a recent sound. Only you hear the change |
+| **Died?** | Your items are in a grave where you fell. You get an Obituary item with the coordinates |
+| **Skip the night away from home** | Sleep in a Comforts sleeping bag. It doesn't move your spawn point |
+| **Grow crops faster** | Stand next to them and crouch up and down quickly. Yes, really |
+| **Play with friends** | Form a party to share quest progress: `/ftbteams party create <name>`, then `/ftbteams party invite <player>` |
+
+> **The B key:** Xaero's Minimap ("New Waypoint") and Sophisticated Backpacks ("Open
+> Backpack") both start on **B**. Go to **Options → Controls → Key Binds** and move one
+> of them to a free key. Keys that clash show in red.
+
+---
+
+## Troubleshooting
+
+**"You are not whitelisted on this server"**: send fuzz your exact Minecraft username.
+
+**Can't connect / "Connection refused" / it times out**: check the address ends in
+`:14192`. If it still fails, the server may be restarting; try again in a few minutes.
+
+**The game says mods are missing, or the server says your mods don't match**: close
+Minecraft and launch again from Prism so the updater runs. If that doesn't fix it,
+check step 4: the `.jar` must be inside the `minecraft` folder, and the pre-launch
+command must be pasted exactly.
+
+**The packwiz installer never appears**: in the instance Settings → Custom commands,
+make sure the **Custom commands** box is ticked and the command is in
+**Pre-launch command**, not a different box.
+
+**It stutters or runs out of memory**: check step 5. Close other big programs, such as
+browsers with lots of tabs.
+
+**Snapdragon / ARM Windows laptop: the game won't start with an OpenGL error**: update
+your graphics driver through Windows Update, and install Microsoft's **"OpenCL,
+OpenGL, and Vulkan Compatibility Pack"** from the Microsoft Store. If it still fails,
+reinstall Prism with the regular (non-arm64) installer.
+
+**Anything else**: in Prism, select the instance → **Edit** → **Minecraft Log**, click
+**Upload**, and send fuzz the link.
