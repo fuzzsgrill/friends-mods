@@ -55,8 +55,13 @@ Pack tweaks:
   and health of Naturalist's aggressive animals. Change the numbers there, re-run it, then `packwiz refresh`.
 
 Commit and push to `main`; players get it on their next launch, and the server on its
-next restart. Wait until `https://raw.githubusercontent.com/fuzzsgrill/friends-mods/main/pack.toml`
-shows the new `hash = ` line before restarting the server (GitHub caches for a few minutes).
+next restart. GitHub caches the files for about 5 minutes, and keeps a separate cache for compressed
+requests, which is the one packwiz-installer reads. Before restarting the server, wait until this shows the
+new version, or the server will say "already up to date" and keep the old pack:
+
+```bash
+curl -s --compressed https://raw.githubusercontent.com/fuzzsgrill/friends-mods/main/pack.toml | grep ^version
+```
 
 ## Quest book
 
