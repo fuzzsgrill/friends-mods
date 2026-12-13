@@ -53,6 +53,14 @@ file = "config/ftbquests/quests/lang/en_us.snbt"
 hash = "e123745d590084b4486a1ec74e15a0acea83966558c52ff2edc1323b9041a9b6"
 
 [[files]]
+file = "config/gravestone-server.toml"
+hash = "988716181a7da42501e3a2cb300914062658d0b62744b631c852bb0cd9509429"
+
+[[files]]
+file = "config/naturalist-server.toml"
+hash = "9b2e0a6ba380a7e1211991552798c29cfc461fca0e388b26f75516529fd2d345"
+
+[[files]]
 file = "mods/architectury-api.pw.toml"
 hash = "9412ae80a3b8633c4b8507402610c4d8ad3e27809a27a9a76263d16fa7347b2e"
 metafile = true
@@ -60,6 +68,11 @@ metafile = true
 [[files]]
 file = "mods/balm.pw.toml"
 hash = "a680f13dea4ffe89f04607877ea30ed670097500ca16ecbfaa72af8b4f547ea7"
+metafile = true
+
+[[files]]
+file = "mods/bear-necessities.pw.toml"
+hash = "0a6a5574a4305e9d4fd557f24f4d9494426b150d174068defde405f63e770a00"
 metafile = true
 
 [[files]]
@@ -123,6 +136,10 @@ hash = "7d61ad815f97afb27f7e97475e80376aa19fecf25a1b04a500a4c3a6e5055973"
 metafile = true
 
 [[files]]
+file = "mods/friends-naturalist-balance.jar"
+hash = "4b52c404737c31d67fa7ebeac4eb321eead0b7d3dfaa524af97919a729a75619"
+
+[[files]]
 file = "mods/ftb-library-forge.pw.toml"
 hash = "7b6106fe1b2d49a4ef126c49bdc59259734ff6f0c69911aac9c45f6c1c86c4f1"
 metafile = true
@@ -170,6 +187,11 @@ metafile = true
 [[files]]
 file = "mods/jei.pw.toml"
 hash = "ceae33d762a9e4d3fda14f576fec5d00f93983cbfdee6aef27fe24e009937d78"
+metafile = true
+
+[[files]]
+file = "mods/just-dire-things.pw.toml"
+hash = "fd6d935a0145a7992c3ba365c66f655c65587c9c812db55adab264144e11ce3f"
 metafile = true
 
 [[files]]
@@ -250,6 +272,11 @@ metafile = true
 [[files]]
 file = "mods/refined-storage.pw.toml"
 hash = "aaf0d7287d0b48ed96307ffa1fd8bbe7a3d6bfc837be1e6ba42c09063b988e69"
+metafile = true
+
+[[files]]
+file = "mods/rideablepolarbears.pw.toml"
+hash = "63bda79f90728f721e4901eb06772903d2f3b8cc73fcdec1c614d343a3ad6fa3"
 metafile = true
 
 [[files]]

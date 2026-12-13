@@ -133,7 +133,7 @@ are optional; things you've already done still count.
 | **Backpack** | Craft a Sophisticated Backpack. **B** opens it while you wear it |
 | **Accessory slots** (Curios) | Curios button in your inventory. Your backpack can go in the back slot |
 | **Mute an annoying sound** | Extreme Sound Muffler button in your inventory, then pick a recent sound. Only you hear the change |
-| **Died?** | Your items are in a grave where you fell. You get an Obituary item with the coordinates |
+| **Died?** | Your items are in a grave where you fell. You get an Obituary item with the coordinates. Only you (or a server admin) can open your grave |
 | **Skip the night away from home** | Sleep in a Comforts sleeping bag. It doesn't move your spawn point |
 | **Grow crops faster** | Stand next to them and crouch up and down quickly. Yes, really |
 | **Play with friends** | Form a party to share quest progress: `/ftbteams party create <name>`, then `/ftbteams party invite <player>` |

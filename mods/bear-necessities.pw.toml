@@ -1,0 +1,13 @@
+name = "Bear Necessities"
+filename = "bear_necessities-1.1.5.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/ufydizjt/versions/dEsXWWCQ/bear_necessities-1.1.5.jar"
+hash-format = "sha512"
+hash = "77db3bc6d5afc78f40b847595e37c105ff67c74868053de6b665a8e6229801f75fb62c4b7ddd5a10ed9dd81ad103bb18c8b4e30bcfd24dbaac59db0f5ac5aee0"
+
+[update]
+[update.modrinth]
+mod-id = "ufydizjt"
+version = "dEsXWWCQ"

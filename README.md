@@ -41,8 +41,14 @@ from the Modrinth project pages:
 | oh-the-trees-youll-grow | both | Oh The Biomes We've Gone requires it on both sides |
 | yungs-better-caves | both | world generation also runs in single player |
 
-FTB Quests, FTB Library, FTB Teams and Architectury come from CurseForge
+FTB Quests, FTB Library, FTB Teams, Architectury and Just Dire Things come from CurseForge
 (`packwiz curseforge`); everything else is Modrinth.
+
+Pack tweaks:
+- `config/gravestone-server.toml`: only the owner (or a server op) can break a grave.
+- `config/naturalist-server.toml`: Naturalist's bears are off; bears come from Bear Necessities and RideablePolarBears.
+- `mods/friends-naturalist-balance.jar`: built by `tools/make_naturalist_balance.py`; lowers the damage
+  and health of Naturalist's aggressive animals. Change the numbers there, re-run it, then `packwiz refresh`.
 
 Commit and push to `main`; players get it on their next launch, and the server on its
 next restart. Wait until `https://raw.githubusercontent.com/fuzzsgrill/friends-mods/main/pack.toml`
