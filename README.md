@@ -46,6 +46,10 @@ FTB Quests, FTB Library, FTB Teams, Architectury and Just Dire Things come from 
 
 Pack tweaks:
 - `config/gravestone-server.toml`: only the owner (or a server op) can break a grave.
+- `kubejs/server_scripts/protect_graves.js`: the gravestone mod only checks the owner when a player breaks a
+  grave, so this stops machines from robbing graves (Create drills, Mekanism laser/miner/cardboard box,
+  Refined Storage destructor, Just Dire Things breaker/swapper). Needs KubeJS and Rhino. When adding a mod
+  with a block-breaking machine, test it on a grave owned by someone else.
 - `config/naturalist-server.toml`: Naturalist's bears are off; bears come from Bear Necessities and RideablePolarBears.
 - `mods/friends-naturalist-balance.jar`: built by `tools/make_naturalist_balance.py`; lowers the damage
   and health of Naturalist's aggressive animals. Change the numbers there, re-run it, then `packwiz refresh`.

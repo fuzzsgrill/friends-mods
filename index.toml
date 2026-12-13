@@ -61,6 +61,10 @@ file = "config/naturalist-server.toml"
 hash = "9b2e0a6ba380a7e1211991552798c29cfc461fca0e388b26f75516529fd2d345"
 
 [[files]]
+file = "kubejs/server_scripts/protect_graves.js"
+hash = "6b8b94c2c0e457f0bdaf928f423df95ea93ee93cde94d17a7ef158f199a4fc65"
+
+[[files]]
 file = "mods/architectury-api.pw.toml"
 hash = "9412ae80a3b8633c4b8507402610c4d8ad3e27809a27a9a76263d16fa7347b2e"
 metafile = true
@@ -73,6 +77,11 @@ metafile = true
 [[files]]
 file = "mods/bear-necessities.pw.toml"
 hash = "0a6a5574a4305e9d4fd557f24f4d9494426b150d174068defde405f63e770a00"
+metafile = true
+
+[[files]]
+file = "mods/better-advanced-tooltips.pw.toml"
+hash = "03084ff4f74cedc1b8ac6c85a98842f75956fb4fa811d285d8ca7caa8d54da5d"
 metafile = true
 
 [[files]]
@@ -195,6 +204,11 @@ hash = "fd6d935a0145a7992c3ba365c66f655c65587c9c812db55adab264144e11ce3f"
 metafile = true
 
 [[files]]
+file = "mods/kubejs.pw.toml"
+hash = "be9f3f981dd69822b4a3e5ab6fd677ec69a4e01dcf66c62e239b6ef65f31f0fd"
+metafile = true
+
+[[files]]
 file = "mods/macaws-bridges.pw.toml"
 hash = "0c961c709297bcc89f2f07e1eb1049e4d21a331adb020f1786e5a9a0883e037c"
 metafile = true
@@ -272,6 +286,11 @@ metafile = true
 [[files]]
 file = "mods/refined-storage.pw.toml"
 hash = "aaf0d7287d0b48ed96307ffa1fd8bbe7a3d6bfc837be1e6ba42c09063b988e69"
+metafile = true
+
+[[files]]
+file = "mods/rhino.pw.toml"
+hash = "e55ca32b338a0e0540f4fec5170675d860566255ae0f45692a00cb4ebf2eb535"
 metafile = true
 
 [[files]]
