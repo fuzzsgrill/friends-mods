@@ -58,6 +58,7 @@ Pack tweaks:
 - `kubejs/server_scripts/early_game_materials.js`: sluice and crook recipes for FTB Stuff & Things, which ships
   none of its own. Drop chances and mesh bonuses are at the top of the file.
 - `kubejs/server_scripts/home_commands.js`: adds `/sethome` and `/home` on top of the Set Home mod's `/trigger` commands.
+- `kubejs/server_scripts/back_command.js`: `/back` to your newest remaining grave, using the gravestone mod's death records.
 - `config/twerkcropgrowth-common.toml`: the mod picks random blocks around you before checking for plants, so its
   defaults took ~200 crouches for one wheat plant. Raised to about 35.
 - `config/naturalist-server.toml`: Naturalist's bears are off; bears come from Bear Necessities and RideablePolarBears.

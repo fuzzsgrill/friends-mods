@@ -65,6 +65,10 @@ file = "config/twerkcropgrowth-common.toml"
 hash = "f10c808b5246cc9371206e4117b4c65f1280fb352e96c1a560c813a2aed11e87"
 
 [[files]]
+file = "kubejs/server_scripts/back_command.js"
+hash = "8e7169322ad50234dbb9de9b0789f3c35c7067e3e08eb8aa75b8d76b6595a337"
+
+[[files]]
 file = "kubejs/server_scripts/early_game_materials.js"
 hash = "812215a65528eb152942259b1638bdfacf0af26036fd50cc6af62fed4aee4d51"
 

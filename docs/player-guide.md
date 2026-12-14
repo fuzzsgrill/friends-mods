@@ -128,6 +128,7 @@ are optional; things you've already done still count.
 | **What am I looking at?** (Jade) | Shown at the top of the screen, including which mod it's from |
 | **Set your home** | Stand there and type `/sethome` (one home per player; setting it again moves it) |
 | **Go home** | `/home`, from anywhere, even another dimension |
+| **Get back to your grave** | `/back` takes you to your newest grave. It only works while the grave is still there |
 | **Fast travel** | Waystones: find one in a village or craft one, activate it, and teleport between them |
 | **Minimap and waypoints** | Xaero's Minimap is in the corner. **New waypoint** is bound to **B** (see the note below) |
 | **Backpack** | Craft a Sophisticated Backpack. **B** opens it while you wear it |
