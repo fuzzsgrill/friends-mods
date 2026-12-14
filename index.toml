@@ -73,6 +73,10 @@ file = "kubejs/server_scripts/early_game_materials.js"
 hash = "812215a65528eb152942259b1638bdfacf0af26036fd50cc6af62fed4aee4d51"
 
 [[files]]
+file = "kubejs/server_scripts/fix_invisible_pets.js"
+hash = "6e2520594e241ec8e4fa3f917971dc2e3cae47b788544741d4ecb942df48b05d"
+
+[[files]]
 file = "kubejs/server_scripts/home_commands.js"
 hash = "072adb36220d0ab89b27f6e44e66422178e5fb2b3157ddafb4cb0e2966a105ca"
 
