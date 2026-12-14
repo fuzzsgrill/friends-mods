@@ -57,6 +57,7 @@ Pack tweaks:
   with a block-breaking machine, test it on a grave owned by someone else.
 - `kubejs/server_scripts/early_game_materials.js`: sluice and crook recipes for FTB Stuff & Things, which ships
   none of its own. Drop chances and mesh bonuses are at the top of the file.
+- `kubejs/server_scripts/home_commands.js`: adds `/sethome` and `/home` on top of the Set Home mod's `/trigger` commands.
 - `config/naturalist-server.toml`: Naturalist's bears are off; bears come from Bear Necessities and RideablePolarBears.
 - `mods/friends-naturalist-balance.jar`: built by `tools/make_naturalist_balance.py`; lowers the damage
   and health of Naturalist's aggressive animals. Change the numbers there, re-run it, then `packwiz refresh`.

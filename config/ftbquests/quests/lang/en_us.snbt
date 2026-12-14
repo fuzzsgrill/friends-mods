@@ -38,7 +38,7 @@
 	]
 	quest.04E849A82DF5E2D7.title: "Front Door"
 	quest.05E458CB4776D510.quest_desc: [
-		"Stand where you want your home and type /trigger SetHome. Type /trigger Home to go back from anywhere, even another dimension."
+		"Stand where you want your home and type /sethome. Type /home to go back from anywhere, even another dimension."
 		"You get one home; setting it again moves it."
 	]
 	quest.05E458CB4776D510.title: "Home Sweet Home"

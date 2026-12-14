@@ -126,8 +126,8 @@ are optional; things you've already done still count.
 | **Quest book** | Quest icon in the top-left of your inventory screen |
 | **Look up any recipe** (JEI) | Hover over an item: **R** shows how to make it, **U** shows what it's used in |
 | **What am I looking at?** (Jade) | Shown at the top of the screen, including which mod it's from |
-| **Set your home** | Stand there and type `/trigger SetHome` (one home per player; setting it again moves it) |
-| **Go home** | `/trigger Home`, from anywhere, even another dimension |
+| **Set your home** | Stand there and type `/sethome` (one home per player; setting it again moves it) |
+| **Go home** | `/home`, from anywhere, even another dimension |
 | **Fast travel** | Waystones: find one in a village or craft one, activate it, and teleport between them |
 | **Minimap and waypoints** | Xaero's Minimap is in the corner. **New waypoint** is bound to **B** (see the note below) |
 | **Backpack** | Craft a Sophisticated Backpack. **B** opens it while you wear it |

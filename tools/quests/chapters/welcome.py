@@ -22,7 +22,7 @@ CHAPTER = Chapter(
         Quest(
             slug="home_sweet_home", title="Home Sweet Home", icon="minecraft:red_bed", x=1.5, y=1.0,
             description=[
-                "Stand where you want your home and type /trigger SetHome. Type /trigger Home to go back from anywhere, even another dimension.",
+                "Stand where you want your home and type /sethome. Type /home to go back from anywhere, even another dimension.",
                 "You get one home; setting it again moves it.",
             ],
             tasks=[checkmark()], rewards=[xp(50)],
