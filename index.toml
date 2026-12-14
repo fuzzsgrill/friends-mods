@@ -100,6 +100,11 @@ hash = "36f2f6e74b7dbeccb504572d47006582207544fa234a095093b97adfc7ecd5ac"
 metafile = true
 
 [[files]]
+file = "mods/controlling.pw.toml"
+hash = "457183ffa57dbc41080df031a87117e511b6d5fa5c488bf21bbd2c02cb0c919b"
+metafile = true
+
+[[files]]
 file = "mods/corgilib.pw.toml"
 hash = "9ae835550d113663b527b6ba934dd7d758d8e0a93c68bb44d84eb1ef1be69159"
 metafile = true
@@ -186,6 +191,11 @@ metafile = true
 [[files]]
 file = "mods/interiors.pw.toml"
 hash = "e7e6b3effe3022cf1fdb900c857111fdcbfd6b385c2d5bd28c914efaed436ecb"
+metafile = true
+
+[[files]]
+file = "mods/iris.pw.toml"
+hash = "b11b108db94486152457fef8ae05699963324e3132e03211f160928857c8a338"
 metafile = true
 
 [[files]]
@@ -289,6 +299,11 @@ hash = "dc9fec9f7c8410ed73c1d9dec65df90b83af5a62a86e6a33b55dec5641f49f17"
 metafile = true
 
 [[files]]
+file = "mods/reeses-sodium-options.pw.toml"
+hash = "195f7b3fc29f010350348c0a89166fff363880e93cb3a0fa5873ef7fce7b5faf"
+metafile = true
+
+[[files]]
 file = "mods/refined-storage.pw.toml"
 hash = "aaf0d7287d0b48ed96307ffa1fd8bbe7a3d6bfc837be1e6ba42c09063b988e69"
 metafile = true
@@ -309,8 +324,18 @@ hash = "e0e7ad88341a1f78844a71154d965dc37b97e8be434d89a9f61945ef7d2412cf"
 metafile = true
 
 [[files]]
+file = "mods/searchables.pw.toml"
+hash = "ce9ddada6ffd55a512149cc474c6a453281a997a5fdf1b7b4a2cc73f875e704a"
+metafile = true
+
+[[files]]
 file = "mods/set-home.pw.toml"
 hash = "f3951a9b5e505e2ff7b573653af492df39eda293003246fbba393df38014e72f"
+metafile = true
+
+[[files]]
+file = "mods/sodium.pw.toml"
+hash = "fd7473a15dd771e7a7f53159840799afffc62dda2abc4ee95d7ee0cbeac569b2"
 metafile = true
 
 [[files]]
@@ -381,4 +406,19 @@ metafile = true
 [[files]]
 file = "resourcepacks/create-trash-cans.pw.toml"
 hash = "24633397f6518ff2fe2728a143ec30bea9ceb3d4f1a9b41803996c5150f532f2"
+metafile = true
+
+[[files]]
+file = "shaderpacks/bsl-shaders.pw.toml"
+hash = "d8818f61290c3c9dfec723e8505ee24c8952437b3c3f02a0628350286cf5ae20"
+metafile = true
+
+[[files]]
+file = "shaderpacks/complementary-reimagined.pw.toml"
+hash = "49a78441f92ca290d17cbbb288c96e058f5cf34950b459eef79f92d002d7b80a"
+metafile = true
+
+[[files]]
+file = "shaderpacks/makeup-ultra-fast-shaders.pw.toml"
+hash = "dd2b23fc7c9523117c44e01d6b4ad918bb9a2d63e32d886e39bfc480dad84956"
 metafile = true

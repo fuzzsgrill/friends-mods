@@ -136,11 +136,27 @@ are optional; things you've already done still count.
 | **Died?** | Your items are in a grave where you fell. You get an Obituary item with the coordinates. Only you (or a server admin) can open your grave |
 | **Skip the night away from home** | Sleep in a Comforts sleeping bag. It doesn't move your spawn point |
 | **Grow crops faster** | Stand next to them and crouch up and down quickly. Yes, really |
+| **Shaders** (nicer graphics) | Press **O** to pick a shader pack, **K** to turn shaders on or off. They're off until you pick one |
+| **Find or fix a key** | **Options → Controls → Key Binds** has a search box and a button that shows only clashing keys |
 | **Play with friends** | Form a party to share quest progress: `/ftbteams party create <name>`, then `/ftbteams party invite <player>` |
 
 > **The B key:** Xaero's Minimap ("New Waypoint") and Sophisticated Backpacks ("Open
 > Backpack") both start on **B**. Go to **Options → Controls → Key Binds** and move one
 > of them to a free key. Keys that clash show in red.
+
+---
+
+## Shaders
+
+Shaders are optional and need a decent graphics card. Press **O** in-game, click a pack, then **Apply**.
+
+| Pack | Good for |
+|---|---|
+| **MakeUp - Ultra Fast** | Laptops and slower computers. Start here if you're not sure |
+| **Complementary Reimagined** | Keeps the Minecraft look, with better light and water |
+| **BSL** | Softer, more cinematic look |
+
+Create machines can run slower with shaders on. If the game stutters, press **K** to turn them off.
 
 ---
 

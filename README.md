@@ -44,6 +44,11 @@ from the Modrinth project pages:
 FTB Quests, FTB Library, FTB Teams, Architectury and Just Dire Things come from CurseForge
 (`packwiz curseforge`); everything else is Modrinth.
 
+Sodium, Iris and Reese's Sodium Options are **pinned** because they only work in matching versions (Iris
+1.8.14-beta.1 and Reese's 2.2.6 both want Sodium 0.8.13). Update all three together: check which Sodium
+version the new Iris lists on Modrinth, then pick the Reese's release built for that one.
+Shader packs are in `shaderpacks/`.
+
 Pack tweaks:
 - `config/gravestone-server.toml`: only the owner (or a server op) can break a grave.
 - `kubejs/server_scripts/protect_graves.js`: the gravestone mod only checks the owner when a player breaks a
