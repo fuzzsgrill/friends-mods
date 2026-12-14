@@ -61,6 +61,10 @@ file = "config/naturalist-server.toml"
 hash = "9b2e0a6ba380a7e1211991552798c29cfc461fca0e388b26f75516529fd2d345"
 
 [[files]]
+file = "config/twerkcropgrowth-common.toml"
+hash = "f10c808b5246cc9371206e4117b4c65f1280fb352e96c1a560c813a2aed11e87"
+
+[[files]]
 file = "kubejs/server_scripts/early_game_materials.js"
 hash = "812215a65528eb152942259b1638bdfacf0af26036fd50cc6af62fed4aee4d51"
 
