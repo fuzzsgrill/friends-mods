@@ -61,6 +61,10 @@ file = "config/naturalist-server.toml"
 hash = "9b2e0a6ba380a7e1211991552798c29cfc461fca0e388b26f75516529fd2d345"
 
 [[files]]
+file = "kubejs/server_scripts/early_game_materials.js"
+hash = "812215a65528eb152942259b1638bdfacf0af26036fd50cc6af62fed4aee4d51"
+
+[[files]]
 file = "kubejs/server_scripts/protect_graves.js"
 hash = "6b8b94c2c0e457f0bdaf928f423df95ea93ee93cde94d17a7ef158f199a4fc65"
 
@@ -171,6 +175,11 @@ metafile = true
 [[files]]
 file = "mods/ftb-quests-forge.pw.toml"
 hash = "3917248ee66d098492b2cb91160a28d3ae3c4b52485611e788c76444461721c1"
+metafile = true
+
+[[files]]
+file = "mods/ftb-stuff-things.pw.toml"
+hash = "29887fd9701a1fe7e612817892f8066a0395642002c4325a3a471ca7d87eed0c"
 metafile = true
 
 [[files]]

@@ -146,6 +146,28 @@ are optional; things you've already done still count.
 
 ---
 
+## Easy early materials
+
+FTB Stuff & Things lets you get ores without finding a cave first:
+
+1. Craft a **Stone Hammer** (cobblestone and sticks). Breaking blocks with it crushes them:
+   cobblestone → gravel → dirt → sand → dust.
+2. Craft a wooden **Sluice** and a **Cloth Mesh** (string and sticks). Place the sluice, put the mesh in
+   and fill it with water.
+3. Put in gravel, sand or dust. Each one has a chance to give you something:
+
+| Put in | You can get |
+|---|---|
+| Gravel | Coal, raw iron, raw copper, raw zinc |
+| Sand | Redstone, raw gold, tin, osmium, lead |
+| Dust | Lapis, quartz, and rarely diamond (needs a Gold Mesh or better) |
+
+Better meshes give more. Wooden sluices are filled by hand; better sluices can be automated. A **Stone Crook**
+gets string, saplings and apples from leaves, and string and seeds from short grass. Look any of these up in
+the recipe viewer for the exact chances.
+
+---
+
 ## Shaders
 
 Shaders are optional and need a decent graphics card. Press **O** in-game, click a pack, then **Apply**.
