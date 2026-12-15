@@ -18,19 +18,27 @@ hash = "d52f34edcf29b926a2f9ef3c0928328cc26cbc62ee8b1c4068b85aec198d2a20"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/friendly_rivalry.snbt"
-hash = "a2cb5c90ae712ff9874fc7ef53e1d7fb460c0dc2e52a523b50aee95ec392669d"
+hash = "89fa9458d1046cb1c6d35d4da561355ab67ef0d0fc6a7ce466986a56c32d63e6"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/getting_started.snbt"
-hash = "1228fdebcc5623e0fbbf9a3d7cfdceec557dd983a81abaee538f40d3526a98ef"
+hash = "927d5e4ef1f1dc8936b80b4a8d68b010038fa86dc31f216186c3a0cfe4cf86f7"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/just_dire_things.snbt"
+hash = "0447fd986d87ade3db9ffd64f49d11bef730c7d512b81f09928b08f742e12b17"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/mekanism.snbt"
 hash = "758135ed698c88b62d2da350431816b012c8406c4f950afa5610664f2eede838"
 
 [[files]]
+file = "config/ftbquests/quests/chapters/mystical_agriculture.snbt"
+hash = "373567fada51db8431446035aaeeb427cbe31c6eef410c3c52c8333b67f26ce5"
+
+[[files]]
 file = "config/ftbquests/quests/chapters/nature.snbt"
-hash = "6401486927a3b4fd09f1bc7b7249dd63cfe2084e202049e71a0de0ba2b514f95"
+hash = "48cafb2dbbc99be864ea6cedb385bfb8d0a2c82c64305315d4465903cbe564ff"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/power.snbt"
@@ -38,11 +46,11 @@ hash = "932be15807aedd5aaa1b47e9a2a0f956ac43658e3b32f44c211661fe2659f963"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/storage.snbt"
-hash = "f9084286cb1b811e0f88f39bd662022d72419f0b674c0abf1e7ab262c9e919b9"
+hash = "87995e5bf96b648466e67d537f6f38a2d0b4c0a055cdc036227209e6531ac6c4"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/welcome.snbt"
-hash = "1e538816ada05d058a057c32cf134afc9e36bf39b7a16689bfb31a6b4989a4f0"
+hash = "1788fe5e8964061e83a83bad9bee5ed2da32e19a1890f2eebb40cf8e8686c39d"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -50,7 +58,7 @@ hash = "903db747e1b9fd04821aaa64e3b823beebc6015a51d437f287fd1646b2ba45b9"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "8c90435be6de6e5e5fb914820ec0d5ecfe13d13f60ffb9a6fb049766d4c66246"
+hash = "a1fa11a9e2524000cd948580762ae12a45b4f88377f0b9c6307cd88445c49220"
 
 [[files]]
 file = "config/gravestone-server.toml"

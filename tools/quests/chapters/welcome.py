@@ -7,7 +7,7 @@ CHAPTER = Chapter(
             slug="read_me", title="Read Me First", icon="ftbquests:book", x=0.0, y=0.0,
             description=[
                 "This book is optional. Play however you like: quests check what you have when you open them, so things you did on your own still count.",
-                "Start Here covers the basics. Departments go deeper into each big mod, starting easy and ending with a real build.",
+                "Start Here covers the basics. Departments go deeper into each big mod, starting easy and ending with a real build. Friendly Rivalry has big goals for the whole group.",
             ],
             tasks=[checkmark()], rewards=[xp(50)],
         ),
@@ -57,6 +57,30 @@ CHAPTER = Chapter(
                 "Waystones are fast travel. Find one in a village or craft your own, then activate one at every base and teleport between them.",
             ],
             tasks=[item("waystones:waystone")], rewards=[give("waystones:warp_scroll", 2)],
+        ),
+        Quest(
+            slug="back_to_your_grave", title="Back to Your Grave", icon="gravestone:gravestone", x=6.0, y=-1.0,
+            description=[
+                "Died? Type /back to go straight to your newest grave, even in another dimension. It only works while the grave is still there.",
+                "Only you (or a server admin) can open your grave.",
+            ],
+            tasks=[checkmark()], rewards=[xp(50)],
+        ),
+        Quest(
+            slug="look_around", title="Looking Good", icon="minecraft:spyglass", x=6.0, y=1.0,
+            description=[
+                "Want nicer graphics? Press O to pick a shader pack and K to turn shaders on or off. They are off until you pick one.",
+                "If the game gets slow, press K first, then set Render Distance to 8 in Video Settings.",
+            ],
+            tasks=[checkmark()], rewards=[xp(50)],
+        ),
+        Quest(
+            slug="stay_close", title="Stay Close", icon="minecraft:clock", x=7.5, y=0.0,
+            description=[
+                "Farms and machines pause when nobody is within about 110 blocks of them. That keeps the server fast.",
+                "Nothing is lost: they carry on when someone comes back. Build the farms you use most near where you spend your time.",
+            ],
+            tasks=[checkmark()], rewards=[xp(50)],
         ),
     ],
 )

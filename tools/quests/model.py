@@ -51,6 +51,11 @@ def observe_tag(tag: str) -> Task:
     return Task("observation", {"tag": tag})
 
 
+def observe_entity(entity_id: str) -> Task:
+    """Look at a creature (an entity ID like "minecraft:polar_bear")."""
+    return Task("observation", {"entity": entity_id})
+
+
 def biome(biome_id: str) -> Task:
     """Stand in a biome (an ID like "biomeswevegone:sakura_grove")."""
     return Task("biome", {"biome": biome_id})

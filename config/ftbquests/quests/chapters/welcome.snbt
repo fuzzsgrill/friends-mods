@@ -167,5 +167,68 @@
 			x: 4.5d
 			y: 1.0d
 		}
+		{
+			icon: {
+				id: "gravestone:gravestone"
+			}
+			id: "2B8457B2143FD6EF"
+			rewards: [
+				{
+					id: "1A9EE19B4A9D47FA"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "2640A939CC74EE0B"
+					type: "checkmark"
+				}
+			]
+			x: 6.0d
+			y: -1.0d
+		}
+		{
+			icon: {
+				id: "minecraft:spyglass"
+			}
+			id: "46ACF650695F9B73"
+			rewards: [
+				{
+					id: "230747EAC23C3873"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "604E6C80E028273D"
+					type: "checkmark"
+				}
+			]
+			x: 6.0d
+			y: 1.0d
+		}
+		{
+			icon: {
+				id: "minecraft:clock"
+			}
+			id: "0729C31CE41B9463"
+			rewards: [
+				{
+					id: "3C6A7413EB61E8A7"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "0EADCC1CFDCC72AF"
+					type: "checkmark"
+				}
+			]
+			x: 7.5d
+			y: 0.0d
+		}
 	]
 }

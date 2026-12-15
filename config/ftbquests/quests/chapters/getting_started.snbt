@@ -289,5 +289,174 @@
 			x: 6.0d
 			y: 0.75d
 		}
+		{
+			icon: {
+				id: "ftbstuff:stone_crook"
+			}
+			id: "65D2E51EB6945D99"
+			rewards: [
+				{
+					count: 4
+					id: "7515DAB12E07B771"
+					item: {
+						count: 1
+						id: "minecraft:string"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					id: "6305ACFF13E3FCBE"
+					item: {
+						count: 1
+						id: "ftbstuff:stone_crook"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 3.5d
+		}
+		{
+			icon: {
+				id: "ftbstuff:stone_hammer"
+			}
+			id: "436DA51D67862996"
+			rewards: [
+				{
+					id: "1FDE1C1E3AF272AC"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					id: "31719E56A50DE18C"
+					item: {
+						count: 1
+						id: "ftbstuff:stone_hammer"
+					}
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 8L
+					id: "1E16C8E1E787937B"
+					item: {
+						count: 1
+						id: "ftbstuff:dust"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 3.5d
+		}
+		{
+			icon: {
+				id: "ftbstuff:oak_sluice"
+			}
+			id: "34D9A89165EDA606"
+			rewards: [
+				{
+					count: 32
+					id: "7397143A0DE5414C"
+					item: {
+						count: 1
+						id: "minecraft:gravel"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					id: "2355D6FEEF71972E"
+					item: {
+						count: 1
+						id: "ftbstuff:oak_sluice"
+					}
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4AA4F844A10E4E02"
+					item: {
+						count: 1
+						id: "ftbstuff:cloth_mesh"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 3.5d
+		}
+		{
+			icon: {
+				id: "ftbstuff:stone_cobblestone_generator"
+			}
+			id: "6CD8F35700FDD511"
+			rewards: [
+				{
+					id: "05895C6EE23DAF0C"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					id: "6F14996B80A2AC00"
+					item: {
+						count: 1
+						id: "ftbstuff:stone_cobblestone_generator"
+					}
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 3.5d
+		}
+		{
+			icon: {
+				id: "bonsaitrees4:bonsaipot"
+			}
+			id: "7CF56DB40CE56A60"
+			rewards: [
+				{
+					count: 2
+					id: "0688438F0BEE99C2"
+					item: {
+						count: 1
+						id: "minecraft:oak_sapling"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					id: "5EABBB26DE0BBBC0"
+					item: {
+						count: 1
+						id: "bonsaitrees4:bonsaipot"
+					}
+					type: "item"
+				}
+				{
+					id: "1D9A2A625F3896AE"
+					observation_type: "block"
+					observe_type: 0
+					timer: 0L
+					to_observe: "bonsaitrees4:bonsaipot"
+					type: "observation"
+				}
+			]
+			x: 6.0d
+			y: 3.5d
+		}
 	]
 }

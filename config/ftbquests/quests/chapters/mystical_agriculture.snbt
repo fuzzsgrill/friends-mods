@@ -1,0 +1,411 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "mystical_agriculture"
+	group: "3FBEA984C9FB0F67"
+	icon: {
+		id: "mysticalagriculture:inferium_essence"
+	}
+	id: "21742517A1D4BFE8"
+	images: [ ]
+	order_index: 7
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "mysticalagriculture:prosperity_shard"
+			}
+			id: "03CA1A450E1D237E"
+			rewards: [
+				{
+					id: "3DDB536B8C704384"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					count: 8L
+					id: "54A5F9B45028A1DE"
+					item: {
+						count: 1
+						id: "mysticalagriculture:prosperity_shard"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: -1.0d
+		}
+		{
+			icon: {
+				id: "mysticalagriculture:inferium_essence"
+			}
+			id: "3FDAC686046EB225"
+			rewards: [
+				{
+					id: "14387E48B84ACBCF"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					count: 16L
+					id: "62B06D8FFD8DC605"
+					item: {
+						count: 1
+						id: "mysticalagriculture:inferium_essence"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 1.0d
+		}
+		{
+			icon: {
+				id: "mysticalagriculture:inferium_seeds"
+			}
+			id: "40595A650D85CD78"
+			rewards: [
+				{
+					count: 16
+					id: "1F788F3A40DE8ED7"
+					item: {
+						count: 1
+						id: "minecraft:bone_meal"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					id: "32051D833AD84182"
+					item: {
+						count: 1
+						id: "mysticalagriculture:inferium_seeds"
+					}
+					type: "item"
+				}
+				{
+					id: "058E48E165FF6000"
+					observation_type: "block"
+					observe_type: 0
+					timer: 0L
+					to_observe: "mysticalagriculture:inferium_crop"
+					type: "observation"
+				}
+			]
+			x: 1.5d
+			y: 1.0d
+		}
+		{
+			icon: {
+				id: "mysticalagriculture:infusion_crystal"
+			}
+			id: "4384CD7E605B7153"
+			rewards: [
+				{
+					id: "151B68AA4669311C"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					id: "601625247F015237"
+					item: {
+						count: 1
+						id: "mysticalagriculture:infusion_crystal"
+					}
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 4L
+					id: "2C64FFA9CD8E1EB6"
+					item: {
+						count: 1
+						id: "mysticalagriculture:prudentium_essence"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: -1.0d
+		}
+		{
+			icon: {
+				id: "mysticalagriculture:infusion_altar"
+			}
+			id: "18C489C15B5208DC"
+			rewards: [
+				{
+					id: "66A9A0FAFB8D6F83"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					id: "0DDE5518BEAE1E16"
+					item: {
+						count: 1
+						id: "mysticalagriculture:infusion_altar"
+					}
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 8L
+					id: "1F4EF7A6846EAA32"
+					item: {
+						count: 1
+						id: "mysticalagriculture:infusion_pedestal"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "mysticalagriculture:coal_seeds"
+			}
+			id: "2E5FD535E16BFEE8"
+			rewards: [
+				{
+					id: "2C7C405FCE3623FD"
+					item: {
+						count: 1
+						id: "mysticalagriculture:prosperity_seed_base"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					id: "2707152790978B14"
+					item: {
+						count: 1
+						id: "mysticalagriculture:coal_seeds"
+					}
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "mysticalagriculture:iron_seeds"
+			}
+			id: "4EA1B8F695456A07"
+			rewards: [
+				{
+					id: "06F90DD14CC83D20"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					id: "6A7E218CBB294AC3"
+					item: {
+						count: 1
+						id: "mysticalagriculture:iron_seeds"
+					}
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 8L
+					id: "5C77F2BDCA6BF99C"
+					item: {
+						count: 1
+						id: "mysticalagriculture:iron_essence"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -1.0d
+		}
+		{
+			icon: {
+				id: "xycraft_machines:extractor"
+			}
+			id: "53EBD8E8C36FC36E"
+			rewards: [
+				{
+					count: 4
+					id: "25BEE88C7B684382"
+					item: {
+						count: 1
+						id: "mysticalagriculture:prosperity_shard"
+					}
+					type: "item"
+				}
+				{
+					id: "1C62D3322BA14062"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					id: "1D0EEA0CD52FD7C9"
+					item: {
+						count: 1
+						id: "xycraft_machines:extractor"
+					}
+					type: "item"
+				}
+				{
+					id: "128BFA5EC94E332C"
+					observation_type: "block"
+					observe_type: 0
+					timer: 0L
+					to_observe: "xycraft_machines:extractor"
+					type: "observation"
+				}
+			]
+			x: 6.0d
+			y: 1.0d
+		}
+		{
+			icon: {
+				id: "mysticalagriculture:supremium_essence"
+			}
+			id: "76681B77431D9C3F"
+			rewards: [
+				{
+					id: "2543467218A1AB41"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					count: 4L
+					id: "218755CA7C238451"
+					item: {
+						count: 1
+						id: "mysticalagriculture:supremium_essence"
+					}
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "mysticalagriculture:diamond_seeds"
+			}
+			id: "2E94AB1EBC5E66CD"
+			rewards: [
+				{
+					count: 4
+					id: "6EF2DA976C48F1E9"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
+					id: "7F3B767FD62C513F"
+					type: "xp"
+					xp: 500
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					id: "02F93915D8AB6C12"
+					observation_type: "block"
+					observe_type: 0
+					timer: 0L
+					to_observe: "mysticalagriculture:inferium_crop"
+					type: "observation"
+				}
+				{
+					id: "52A3B72FB340C734"
+					observation_type: "block"
+					observe_type: 0
+					timer: 0L
+					to_observe: "mysticalagriculture:coal_crop"
+					type: "observation"
+				}
+				{
+					id: "57EA9F89D2E39C5A"
+					observation_type: "block"
+					observe_type: 0
+					timer: 0L
+					to_observe: "mysticalagriculture:iron_crop"
+					type: "observation"
+				}
+				{
+					id: "6EAC4019D083FF51"
+					observation_type: "block"
+					observe_type: 0
+					timer: 0L
+					to_observe: "mysticalagriculture:diamond_crop"
+					type: "observation"
+				}
+			]
+			x: 9.25d
+			y: -1.25d
+		}
+		{
+			icon: {
+				id: "mysticalagriculture:master_infusion_crystal"
+			}
+			id: "79AFC99CFE6AC4CB"
+			rewards: [
+				{
+					count: 4
+					id: "5DE716EA14CDD4FA"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
+					id: "134047AABDE42E42"
+					type: "xp"
+					xp: 500
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					consume_items: false
+					id: "66C974059540899C"
+					item: {
+						count: 1
+						id: "mysticalagriculture:master_infusion_crystal"
+					}
+					type: "item"
+				}
+			]
+			x: 9.25d
+			y: 1.25d
+		}
+	]
+}

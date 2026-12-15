@@ -324,5 +324,164 @@
 			x: 6.5d
 			y: 0.0d
 		}
+		{
+			icon: {
+				id: "minecraft:beef"
+			}
+			id: "682BC54BADE054B9"
+			rewards: [
+				{
+					count: 8
+					id: "4E3AC7E8373A173C"
+					item: {
+						count: 1
+						id: "minecraft:beef"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "200B633B2DB40949"
+					observation_type: "entity_type"
+					observe_type: 5
+					timer: 0L
+					to_observe: "bear_necessities:baby_grizzly_bear"
+					type: "observation"
+				}
+			]
+			x: 0.0d
+			y: 3.75d
+		}
+		{
+			icon: {
+				id: "bear_necessities:leather_bear_armor"
+			}
+			id: "5D16D1CF0EEA46DF"
+			rewards: [
+				{
+					id: "1222DCA1B067866C"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					id: "5C7D76FD9C5E2E1D"
+					item: {
+						count: 1
+						id: "bear_necessities:leather_bear_armor"
+					}
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "644D4035E45C1EBF"
+					item: {
+						count: 1
+						id: "minecraft:saddle"
+					}
+					type: "item"
+				}
+				{
+					id: "473EEFD7E5C80C9A"
+					observation_type: "entity_type"
+					observe_type: 5
+					timer: 0L
+					to_observe: "bear_necessities:grizzly_bear"
+					type: "observation"
+				}
+			]
+			x: 1.5d
+			y: 3.75d
+		}
+		{
+			icon: {
+				id: "minecraft:cod"
+			}
+			id: "382EB6A0CA0F686A"
+			rewards: [
+				{
+					count: 8
+					id: "2192ED591DAF95BB"
+					item: {
+						count: 1
+						id: "minecraft:cod"
+					}
+					type: "item"
+				}
+				{
+					id: "2692948293298009"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					id: "77BF11442EA68A5A"
+					observation_type: "entity_type"
+					observe_type: 5
+					timer: 0L
+					to_observe: "minecraft:polar_bear"
+					type: "observation"
+				}
+			]
+			x: 3.0d
+			y: 3.75d
+		}
+		{
+			icon: {
+				id: "bear_necessities:bear_armor_helmet"
+			}
+			id: "15A3E2509D65C342"
+			rewards: [
+				{
+					id: "12E737C4D59E4771"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					id: "209FF0568F62AD8C"
+					item: {
+						count: 1
+						id: "bear_necessities:bear_armor_helmet"
+					}
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "5756CDC316341910"
+					item: {
+						count: 1
+						id: "bear_necessities:bear_armor_chestplate"
+					}
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "2CFAB211BCC51E64"
+					item: {
+						count: 1
+						id: "bear_necessities:bear_armor_leggings"
+					}
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "39E6DD328C62C727"
+					item: {
+						count: 1
+						id: "bear_necessities:bear_armor_boots"
+					}
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 3.75d
+		}
 	]
 }

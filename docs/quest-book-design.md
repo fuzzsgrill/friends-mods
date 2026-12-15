@@ -41,3 +41,18 @@ FTB Quests 2101.1.41 re-saves (`tools/quests/roundtrip.py`, 0 differences):
   dropped silently.
 - Observation tasks use `observation_type: "block" | "block_tag"` (plus the older `observe_type`).
 - Biome tasks store just `biome: "<namespace>:<id>"` (a leading `#` would mean a biome tag). `check.py` validates biome IDs against `data/*/worldgen/biome/` in the jars.
+
+## Update for the newer mods (2026-12-15, approved)
+
+**Why:** the mods added since 1.6 had no quests. **Approach:** extend the book. Rejected: one "New Mods" chapter (mixes
+beginner and late-game quests) and a rewrite (three teams already have progress, which is stored by quest ID).
+
+- Existing quest slugs and tasks are never changed or removed; only text may be corrected.
+- New chapters: Mystical Agriculture (with XyCraft's Extractor) and Just Dire Things.
+- Added to existing chapters: `/back`, shaders and pausing farms (Welcome); crook, hammer, sluice, cobblestone generator,
+  bonsai (Getting Started); drawers (Storage); bears (Nature); three group goals (Friendly Rivalry).
+- New task type: look at a creature (`observe_entity`). FTB Quests can't detect taming one particular animal.
+
+Facts checked on a test server, since the mods don't explain them: adult grizzlies can't be tamed or bred; wild ones
+have a 30% chance of a cub, which tames with raw beef and keeps its owner when it grows up. Goo takes 2 minutes at tier 1
+and sleeps after each use.

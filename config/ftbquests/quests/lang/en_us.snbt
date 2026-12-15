@@ -1,6 +1,7 @@
 {
 	chapter.14FDE2A3DAA9A745.title: "Getting Started"
 	chapter.203F81DA76BBAE80.title: "Building"
+	chapter.21742517A1D4BFE8.title: "Mystical Agriculture"
 	chapter.35ADE582F84FF99E.title: "Mekanism"
 	chapter.4561A0E1EB6B80D0.title: "Friendly Rivalry"
 	chapter.45839B15E5E9C196.title: "Power"
@@ -8,6 +9,7 @@
 	chapter.52F0FA3434F1ED4D.title: "Welcome"
 	chapter.6029FF385E809A5F.title: "Storage \\& Logistics"
 	chapter.60DEA82FD7FFB20E.title: "Create"
+	chapter.654AC9D169D09A2F.title: "Just Dire Things"
 	chapter.7FAFE57CF196C0EB.title: "Engineering"
 	chapter_group.3FBEA984C9FB0F67.title: "Departments"
 	chapter_group.580789D674D3858A.title: "Start Here"
@@ -24,6 +26,15 @@
 		"Mekanism Tools adds gear in Mekanism's metals. Make a refined obsidian pickaxe."
 	]
 	quest.023A22FBBAE415E9.title: "Tooled Up"
+	quest.03CA1A450E1D237E.quest_desc: [
+		"Mystical Agriculture lets you grow iron, diamonds and most other resources as crops."
+		"It starts with Prosperity Shards, from Prosperity Ore below Y 24. The ore is only in places nobody had visited before the mod was added, so explore somewhere new."
+	]
+	quest.03CA1A450E1D237E.title: "Prosperity"
+	quest.03D65CFEBA030F42.quest_desc: [
+		"The same goo turns coal blocks into Primal Coal, which burns much longer. Higher goo tiers make even better coal."
+	]
+	quest.03D65CFEBA030F42.title: "Primal Coal"
 	quest.03FD67375B6FA7A0.quest_desc: [
 		"Mekanism's Wind Generator makes more power the higher you build it."
 	]
@@ -37,6 +48,10 @@
 		"Browse them in JEI by typing the mod name (for example @macaw). Start with a better front door."
 	]
 	quest.04E849A82DF5E2D7.title: "Front Door"
+	quest.057D3A711086F94B.quest_desc: [
+		"The Blazejet Wand blasts you the way you're facing. You take no fall damage while it's in your hand, so don't put it away in mid-air."
+	]
+	quest.057D3A711086F94B.title: "Lift Off"
 	quest.05E458CB4776D510.quest_desc: [
 		"Stand where you want your home and type /sethome. Type /home to go back from anywhere, even another dimension."
 		"You get one home; setting it again moves it."
@@ -47,14 +62,33 @@
 		"Start with a Sakura Grove: pink trees, hard to miss."
 	]
 	quest.06B0D4D0FC706467.title: "A Bigger World"
+	quest.0729C31CE41B9463.quest_desc: [
+		"Farms and machines pause when nobody is within about 110 blocks of them. That keeps the server fast."
+		"Nothing is lost: they carry on when someone comes back. Build the farms you use most near where you spend your time."
+	]
+	quest.0729C31CE41B9463.title: "Stay Close"
+	quest.07DF3B9A70D063B0.quest_desc: [
+		"One block for a whole wall of drawers. Place a Storage Controller and connect nearby drawers to it with the Linking Tool."
+		"Bring 16 four-slot oak drawers and the tool, then look at your controller."
+	]
+	quest.07DF3B9A70D063B0.title: "Drawer Wall"
 	quest.08A9913AF1C139BF.quest_desc: [
 		"Refined obsidian is Mekanism's high-end metal."
 	]
 	quest.08A9913AF1C139BF.title: "Refined Obsidian"
+	quest.090631ED2A1A7CB6.quest_desc: [
+		"Simple blocks that do one job each: the Block Breaker breaks what's in front of it and the Block Placer places. Together they make a small automatic farm or miner."
+	]
+	quest.090631ED2A1A7CB6.title: "Little Machines"
 	quest.0A3B1BC4A47FDDC1.quest_desc: [
 		"Powah's Reactor is a multiblock built from 36 reactor blocks; place one and it shows where the rest go. It burns uraninite and slows down as it heats up, so keep it cool."
 	]
 	quest.0A3B1BC4A47FDDC1.title: "Reactor"
+	quest.0B22AC6248ECCDDD.quest_desc: [
+		"Upgrades go inside a drawer. Copper, Gold, Diamond and Netherite each make it hold more."
+		"Careful with the Void Upgrade: it destroys whatever doesn't fit."
+	]
+	quest.0B22AC6248ECCDDD.title: "More Room"
 	quest.0D07E8C9B7D418D6.quest_desc: [
 		"A Sophisticated Backpack is extra inventory you carry. Upgrades turn it into a magnet, an auto-pickup filter, a portable crafting table and more."
 	]
@@ -63,6 +97,10 @@
 		"Top-tier item storage: a 64k storage disk."
 	]
 	quest.0D512C5F394A70F5.title: "Big Disk"
+	quest.0EB9FC433177E9D7.quest_desc: [
+		"Bear onesies for the whole crew: four full sets. Group photo required."
+	]
+	quest.0EB9FC433177E9D7.title: "Hibernation Club"
 	quest.0EEA556F96F6059B.quest_desc: [
 		"Drones do what the Programmer tells them. Programs are built from puzzle pieces: go here, dig this, drop it there."
 	]
@@ -76,6 +114,10 @@
 		"Without a party, your progress is your own."
 	]
 	quest.10C75E054170BD91.title: "Call Your Crew"
+	quest.11A0A78AA30A62E9.quest_desc: [
+		"VoidShimmer Goo needs dragon's breath and end stone, and turns diamond blocks into Celestigem. Feed it ender pearls or chorus fruit."
+	]
+	quest.11A0A78AA30A62E9.title: "Celestigem"
 	quest.143B7D3A08400A05.quest_desc: [
 		"A Magnet Upgrade pulls drops into the bag; a Pickup Upgrade filters what it keeps."
 	]
@@ -96,16 +138,24 @@
 		"The Pressure Chamber is a hollow multiblock of walls and glass, fed air through a valve. Items dropped inside are pressed into new ones. Iron becomes compressed iron at 2 bar."
 	]
 	quest.158F032C1DBDAC0E.title: "Pressure Chamber"
+	quest.15A3E2509D65C342.quest_desc: [
+		"If you can't beat them, join them. Make the whole bear outfit out of brown wool."
+	]
+	quest.15A3E2509D65C342.title: "Bear Onesie"
 	quest.169E91860C8629AA.quest_desc: [
 		"An Item Trash Can deletes whatever goes in it. Pipe junk into it, or use its filter to delete only what you don't want."
 	]
 	quest.169E91860C8629AA.title: "Take Out the Trash"
+	quest.18C489C15B5208DC.quest_desc: [
+		"Seeds are made at an Infusion Altar with 8 Infusion Pedestals around it. Place the altar and it shows you where the pedestals go."
+	]
+	quest.18C489C15B5208DC.title: "The Altar"
 	quest.1909C15BB41933D9.quest_desc: [
 		"Top-tier Powah: a Nitro Energy Cell. Every tier before it had to be built to get here."
 	]
 	quest.1909C15BB41933D9.title: "Nitro"
 	quest.1A7DA8DD0C9D25E9.quest_desc: [
-		"Crops and saplings grow faster if you stand next to them and crouch up and down quickly. Yes, really: twerk your farm along."
+		"Crops and saplings grow faster if you stand next to them and crouch up and down quickly. Yes, really: twerk your farm along. It doesn't work on Inferium crops."
 	]
 	quest.1A7DA8DD0C9D25E9.title: "Shake It"
 	quest.1CE3140E150AF51A.quest_desc: [
@@ -124,6 +174,11 @@
 		"A full Nitro-tier Powah reactor: all 36 blocks."
 	]
 	quest.1DEF09160FC0AD0D.title: "Nitro Reactor"
+	quest.1E7E7AA1F6C93E51.quest_desc: [
+		"Speed up crops and machines. Shadowpulse Goo turns Budding Amethyst into Budding Time, which has to spend time in the Overworld, the Nether and the End before it grows Time Crystals."
+		"The wand runs on FE and Time Fluid."
+	]
+	quest.1E7E7AA1F6C93E51.title: "Time Wand"
 	quest.20F4CC1B8622B5BF.quest_desc: [
 		"An Industrial Turbine turns steam into a lot of power. Build its casing, rotors and coil."
 	]
@@ -180,9 +235,23 @@
 	]
 	quest.2A7D0F5029DA8A6E.title: "Timber"
 	quest.2B0F3C288EB087BD.quest_desc: [
-		"If you die, your gear goes into a grave where you fell, and you get an Obituary item with the coordinates. Go back and open the grave to get it all back."
+		"If you die, your gear goes into a grave where you fell, and you get an Obituary item with the coordinates. Type /back to go to your newest grave, then open it to get everything back."
 	]
 	quest.2B0F3C288EB087BD.title: "Insurance"
+	quest.2B27AB25C3E63593.quest_desc: [
+		"A drawer holds a lot of one kind of item and shows it on the front. Great for cobblestone, seeds and sluice output."
+		"There are drawers for 2 and 4 kinds too. Every wood has its own, but quests check the oak ones."
+	]
+	quest.2B27AB25C3E63593.title: "First Drawer"
+	quest.2B8457B2143FD6EF.quest_desc: [
+		"Died? Type /back to go straight to your newest grave, even in another dimension. It only works while the grave is still there."
+		"Only you (or a server admin) can open your grave."
+	]
+	quest.2B8457B2143FD6EF.title: "Back to Your Grave"
+	quest.2C6C01C20DC31E6B.quest_desc: [
+		"Yes, that kind. Make one out of Blazegold and an Eye of Ender. Left-click shoots a blue portal and right-click an orange one; walk into one to come out of the other."
+	]
+	quest.2C6C01C20DC31E6B.title: "Portal Gun"
 	quest.2D531DF27339F66F.quest_desc: [
 		"Prove a running 4x line: bring 64 iron shards. Only the Chemical Injection Chamber makes them."
 	]
@@ -191,10 +260,23 @@
 		"Mekanism's Fission Reactor makes huge heat for steam. It can melt down, so read up before you turn it on, and keep it fed with coolant."
 	]
 	quest.2DBF18656E459777.title: "Fission"
+	quest.2E5FD535E16BFEE8.quest_desc: [
+		"Put a Prosperity Seed Base on the altar, and 4 coal and 4 Prudentium Essence on the pedestals, taking turns. Then give the altar a redstone signal, like a lever."
+		"Other seeds work the same way. Look them up in JEI: each one needs its own tier of essence."
+	]
+	quest.2E5FD535E16BFEE8.title: "Grow Some Coal"
+	quest.2E94AB1EBC5E66CD.quest_desc: [
+		"A farm that feeds your whole base. Plant inferium, coal, iron and diamond, and look at each one."
+	]
+	quest.2E94AB1EBC5E66CD.title: "Resource Farm"
 	quest.2FADD4BA5761F0FE.quest_desc: [
 		"Macaw's Furniture: chairs you can sit on, tables, desks and more."
 	]
 	quest.2FADD4BA5761F0FE.title: "Furnish It"
+	quest.2FEC56B0477204FE.quest_desc: [
+		"Grow your diamonds: eight diamond seeds and a planted crop to look at."
+	]
+	quest.2FEC56B0477204FE.title: "Diamond Garden"
 	quest.31289F80A2D5E455.quest_desc: [
 		"A Thermo Generator makes power from something hot underneath it, like lava or magma. It also needs a coolant such as water."
 	]
@@ -207,11 +289,21 @@
 		"A Deployer uses whatever it holds, like a player would. It's the key to sequenced assembly."
 	]
 	quest.3459626342680376.title: "Deployer"
+	quest.34D9A89165EDA606.quest_desc: [
+		"A sluice washes ores out of gravel, sand and dust, so you can get metals without mining. Put in a mesh and water, then the blocks."
+		"Gravel gives coal, copper, iron and zinc. Sand gives redstone, gold, tin, osmium and lead. Dust gives lapis and quartz, and diamonds with a Gold Mesh or better."
+		"Any wood works, but this quest checks the oak one."
+	]
+	quest.34D9A89165EDA606.title: "Sluice"
 	quest.35DF12D9EB1BDA8E.quest_desc: [
 		"Refined Storage puts all your items in one searchable network instead of a wall of chests."
 		"Its parts start with processors (cook the raw ones) and quartz-enriched iron."
 	]
 	quest.35DF12D9EB1BDA8E.title: "Processors"
+	quest.382EB6A0CA0F686A.quest_desc: [
+		"Polar bears live in the snow and can be tamed too. Feed one fish until it likes you, then saddle it. It may take a few."
+	]
+	quest.382EB6A0CA0F686A.title: "Polar Express"
 	quest.38562B6DFE5DD7E8.quest_desc: [
 		"The Fusion Reactor Controller: the heart of Mekanism's end-game power."
 	]
@@ -262,18 +354,50 @@
 		"Finish Unassembled PCBs with transistors and capacitors into Printed Circuit Boards. Drones and advanced machines need them. Make four."
 	]
 	quest.3FD54E26EECC6BA6.title: "Circuit Boards"
+	quest.3FDAC686046EB225.quest_desc: [
+		"Inferium Essence is what everything here is made from. Mine Inferium Ore to get your first batch, then grow it."
+	]
+	quest.3FDAC686046EB225.title: "Inferium"
 	quest.405667239F732917.quest_desc: [
 		"A Wireless Transmitter on the network and a Wireless Grid in your hand reach your storage from anywhere in range. Range Upgrades extend it."
 	]
 	quest.405667239F732917.title: "Wireless"
+	quest.40595A650D85CD78.quest_desc: [
+		"Surround wheat seeds with 8 Inferium Essence to make Inferium Seeds, then plant them like wheat."
+		"Crouching next to them doesn't speed them up. Growth Accelerators under the farmland do."
+	]
+	quest.40595A650D85CD78.title: "Inferium Farm"
 	quest.420D60276432CFAF.quest_desc: [
 		"Most tech mods run on FE (energy). A Furnator burns fuel into FE, and an Energy Cell stores it so your machines don't stall."
 	]
 	quest.420D60276432CFAF.title: "First Power"
+	quest.42ED4E7502836AA1.quest_desc: [
+		"Put an iron block against goo that's awake. After about two minutes it becomes Raw Ferricore Ore. Mine that and smelt it."
+		"Goo changes every block that fits around it, then goes back to sleep. Surround it before you feed it."
+	]
+	quest.42ED4E7502836AA1.title: "Ferricore"
+	quest.436DA51D67862996.quest_desc: [
+		"A hammer crushes blocks one step down: cobblestone to gravel, gravel to sand, sand to dust. All three go in a sluice."
+	]
+	quest.436DA51D67862996.title: "Smash It"
+	quest.4384CD7E605B7153.quest_desc: [
+		"Put an Infusion Crystal in the middle of a crafting grid with 4 essence around it to make 1 essence of the next tier. The crystal isn't used up, but it wears out."
+		"The tiers are Inferium, Prudentium, Tertium, Imperium and Supremium."
+	]
+	quest.4384CD7E605B7153.title: "Better Essence"
+	quest.43CD6126C46E1B27.quest_desc: [
+		"Upgrade to Blazebloom Goo with things from the Nether. It turns gold blocks into Blazegold. Feed it nether wart or blaze powder."
+	]
+	quest.43CD6126C46E1B27.title: "Blazegold"
 	quest.4452FAB2934A0B79.quest_desc: [
 		"Away from home? A Sleeping Bag lets you skip the night without moving your spawn point. Place one (any colour) and look at it."
 	]
 	quest.4452FAB2934A0B79.title: "Camp Out"
+	quest.46ACF650695F9B73.quest_desc: [
+		"Want nicer graphics? Press O to pick a shader pack and K to turn shaders on or off. They are off until you pick one."
+		"If the game gets slow, press K first, then set Render Distance to 8 in Video Settings."
+	]
+	quest.46ACF650695F9B73.title: "Looking Good"
 	quest.4931680A386A74D1.quest_desc: [
 		"4x: the Chemical Injection Chamber, fed hydrogen chloride, makes shards."
 	]
@@ -295,6 +419,10 @@
 		"Start simple: a Solar Generator makes a trickle of FE all day, for free."
 	]
 	quest.4E670017EBF13EE9.title: "Free Sunshine"
+	quest.4EA1B8F695456A07.quest_desc: [
+		"Iron needs Tertium Essence, one tier up. Once it's growing, 8 Iron Essence craft into 6 iron ingots."
+	]
+	quest.4EA1B8F695456A07.title: "Iron Harvest"
 	quest.4EA85610F583A7DF.quest_desc: [
 		"Autocrafting: write a recipe onto a Pattern in the Pattern Grid and put it in an Autocrafter."
 	]
@@ -324,10 +452,20 @@
 		"The Create department goes much further."
 	]
 	quest.517BE3C215C4553C.title: "First Spin"
+	quest.53EBD8E8C36FC36E.quest_desc: [
+		"Prosperity Shards have no crop, but XyCraft's Extractor can make them forever. Mine a Prosperity Ore block with Silk Touch and place it with water touching it."
+		"Put the Extractor against the ore and a chest behind the Extractor. It makes 1 shard a minute and never uses up the ore."
+		"Its aluminum and kivi are below Y 60, also only in new land. Look at your Extractor to finish."
+	]
+	quest.53EBD8E8C36FC36E.title: "Endless Shards"
 	quest.5487031A1BE9D227.quest_desc: [
 		"The long one: Minecraft's own Adventuring Time advancement, every vanilla Overworld biome. Each player earns this one alone."
 	]
 	quest.5487031A1BE9D227.title: "Adventuring Time"
+	quest.54B78A368EB356D6.quest_desc: [
+		"The Simple Coal Generator burns any furnace fuel into FE. Feed it Primal Coal for more power."
+	]
+	quest.54B78A368EB356D6.title: "Coal Power"
 	quest.55369AC7AB237A6B.quest_desc: [
 		"Electron tubes go into most brass-tier machines."
 	]
@@ -357,6 +495,10 @@
 		"A full set of Pneumatic Armor, charged with air. Upgrades add jet boots, night vision, block tracking and more."
 	]
 	quest.58A885D0D593798C.title: "Suit Up"
+	quest.58CDFCD95E1B8DD0.quest_desc: [
+		"A Compacting Drawer turns nuggets, ingots and blocks into each other for you. Put in one kind and take out another."
+	]
+	quest.58CDFCD95E1B8DD0.title: "Squash It"
 	quest.5916EBB89A16BA8D.quest_desc: [
 		"Compressed iron is PneumaticCraft's basic metal. Blow up iron ingots with TNT for your first batch (some are lost), then press it properly in a Pressure Chamber."
 	]
@@ -365,6 +507,11 @@
 		"Powah's progression runs through the Energizing Orb. Place Energizing Rods near it and send power into the rods. The orb itself needs no power."
 	]
 	quest.59292C6D6F31A2EA.title: "Energizing"
+	quest.5A1F34D0B73C1FA3.quest_desc: [
+		"Just Dire Things turns ordinary blocks into better ones with goo, for strong tools and tidy little machines."
+		"Craft Primogel Goo, place it and feed it sugar or rotten flesh to wake it up."
+	]
+	quest.5A1F34D0B73C1FA3.title: "Goo"
 	quest.5A991076CCD76404.quest_desc: [
 		"The Amadron Tablet trades with an online shop. Drones pick up your payment and drop off your order."
 	]
@@ -382,10 +529,18 @@
 		"A full MekaSuit."
 	]
 	quest.5BBD2E26D9758614.title: "Iron Friend"
+	quest.5C84E2FBFFCC57E5.quest_desc: [
+		"The Paradox Machine, the end of the road in Just Dire Things. It takes Eclipse Alloy, Time Crystals and a bucket of Time Fluid."
+	]
+	quest.5C84E2FBFFCC57E5.title: "Paradox"
 	quest.5C95C593CE83B6B5.quest_desc: [
 		"Dynamic Trees drop seeds for their own kind. Collect seeds from four different trees and start a tree farm."
 	]
 	quest.5C95C593CE83B6B5.title: "Branch Out"
+	quest.5D16D1CF0EEA46DF.quest_desc: [
+		"Once your cub has grown up, right-click it with a saddle or bear armor to open its gear screen. Bear armor upgrades from leather all the way to netherite."
+	]
+	quest.5D16D1CF0EEA46DF.title: "Battle Bear"
 	quest.5D80E06ACFFEC13D.quest_desc: [
 		"Something too loud? Extreme Sound Muffler can turn down or mute any single sound. Open it from the button in your inventory, then pick sounds you heard recently."
 		"It only changes what you hear, not anyone else."
@@ -395,6 +550,10 @@
 		"Naturalist adds wildlife all over the world. Make a Capture Net and catch a butterfly with it."
 	]
 	quest.5F1E8E3335D57F82.title: "Bug Catcher"
+	quest.61A5D4FADA68EC32.quest_desc: [
+		"The last goo, Shadowpulse, is made with things from the Deep Dark and turns netherite blocks into Eclipse Alloy. Feed it sculk."
+	]
+	quest.61A5D4FADA68EC32.title: "Eclipse Alloy"
 	quest.62F1D5EAD60176D5.quest_desc: [
 		"Storage parts go into disks. Step up from 1k to 4k and 16k."
 	]
@@ -415,6 +574,16 @@
 		"The Digital Miner mines what you filter for, in a big radius around it, while you do something else."
 	]
 	quest.65A8628B93FFD5DE.title: "Digital Miner"
+	quest.65D2E51EB6945D99.quest_desc: [
+		"Break leaves or short grass with a Stone Crook for extra string, and oak saplings or apples from leaves and seeds from grass."
+		"String makes the mesh for your first sluice."
+	]
+	quest.65D2E51EB6945D99.title: "By Hook"
+	quest.682BC54BADE054B9.quest_desc: [
+		"Grizzly bears live in plain Forests. Some have a cub with them. Give the cub raw beef to tame it, and watch out for the adults."
+		"Adults can't be tamed, but a tamed cub grows up and stays yours. Find a cub and look at it."
+	]
+	quest.682BC54BADE054B9.title: "Bear Cub"
 	quest.683063CA379EECB0.quest_desc: [
 		"A Mechanical Mixer above a Basin mixes recipes. Check JEI: some need heat under the basin."
 	]
@@ -425,9 +594,18 @@
 	quest.68D700554ABDC94B.title: "Dance Party"
 	quest.6BC906E9B78E095A.quest_desc: [
 		"This book is optional. Play however you like: quests check what you have when you open them, so things you did on your own still count."
-		"Start Here covers the basics. Departments go deeper into each big mod, starting easy and ending with a real build."
+		"Start Here covers the basics. Departments go deeper into each big mod, starting easy and ending with a real build. Friendly Rivalry has big goals for the whole group."
 	]
 	quest.6BC906E9B78E095A.title: "Read Me First"
+	quest.6CD8F35700FDD511.quest_desc: [
+		"A Stone Cobble Generator makes about one cobblestone a second, with no power. Put a chest on top and it fills it."
+		"Iron, gold, diamond and netherite ones are much faster. Hammer the cobblestone and you never run out of things to sluice."
+	]
+	quest.6CD8F35700FDD511.title: "Endless Cobble"
+	quest.6D676A24B14EFD70.quest_desc: [
+		"Ferricore tools and armor can have abilities added. Most start from a Blank Upgrade (press U on it in JEI) and go on at a Smithing Table. Sneak and right-click with a tool to change its settings."
+	]
+	quest.6D676A24B14EFD70.title: "Better Tools"
 	quest.6D9B18997C8CFF65.quest_desc: [
 		"Create's logistics: a Packager boxes items into packages, Frogports send them along chain conveyors, and a Stock Ticker lets you order from your whole storage."
 	]
@@ -470,6 +648,14 @@
 		"Deep underground, YUNG's Cave Biomes adds the Lost Caves: sandstone caverns with their own plants and creatures. Find them and bring back a prickly peach."
 	]
 	quest.754EBB5AEA0A9743.title: "Lost Caves"
+	quest.76681B77431D9C3F.quest_desc: [
+		"The top of the ladder. One Supremium Essence is worth 256 Inferium, so you'll want a big farm. Diamond and netherite seeds need it."
+	]
+	quest.76681B77431D9C3F.title: "Supremium"
+	quest.79AFC99CFE6AC4CB.quest_desc: [
+		"A Master Infusion Crystal never wears out. Craft it once and you're set."
+	]
+	quest.79AFC99CFE6AC4CB.title: "Never Breaks"
 	quest.79C918CC0518E988.quest_desc: [
 		"A full four-layer beacon pyramid. Mine it, mill it, or automate it."
 	]
@@ -486,6 +672,11 @@
 		"5x: dissolve ore into slurry, wash it, then crystallize it."
 	]
 	quest.7C341A3F99C6DA6C.title: "5x"
+	quest.7CF56DB40CE56A60.quest_desc: [
+		"Grow trees in a pot. Right-click a Bonsai Pot with dirt, then a sapling, then open it and put an axe in the tool slot."
+		"Put a hopper underneath to collect the wood. No axe, no harvest: the tree just stands there."
+	]
+	quest.7CF56DB40CE56A60.title: "Bonsai"
 	quest.7DF56A04B9D1247E.quest_desc: [
 		"Macaw's Bridges: rope bridges, log bridges and stone ones. They connect neatly when you place them in a line."
 	]

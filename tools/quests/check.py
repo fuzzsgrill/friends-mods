@@ -126,6 +126,12 @@ def load_biomes(jar_paths) -> set:
     return biomes
 
 
+def load_entities(jar_paths) -> set:
+    """Entity IDs, from each mod's entity.<namespace>.<name> language keys."""
+    keys = (k.split(".") for k in _lang_keys(jar_paths) if k.startswith("entity."))
+    return {f"{k[1]}:{k[2]}" for k in keys if len(k) == 3}
+
+
 def load_uncraftable_namespaces(jar_paths, known_items, datapacks=()) -> set:
     """Namespaces with items but no mention in any recipe anywhere (creative-only content)."""
     import re
@@ -185,7 +191,7 @@ CRAFTED_ONLY_NAMESPACES = set()
 
 
 def check(chapters, known_items, known_blocks=None, uncraftable_namespaces=None, known_block_tags=None,
-          crafted_only=None, known_biomes=None) -> list:
+          crafted_only=None, known_biomes=None, known_entities=None) -> list:
     errors = []
     for ch in chapters:
         slugs = [q.slug for q in ch.quests]
@@ -196,6 +202,8 @@ def check(chapters, known_items, known_blocks=None, uncraftable_namespaces=None,
         for q in ch.quests:
             where = f"{ch.slug}/{q.slug}"
             for item_id, role in _ids_in(q):
+                if role == "observe" and known_blocks is not None:
+                    continue  # checked as a block below; some blocks, like crops, have no item
                 if item_id not in known_items:
                     errors.append(f"{where}: unknown item {item_id} ({role})")
             for item_id, role in _ids_in(q):
@@ -214,6 +222,10 @@ def check(chapters, known_items, known_blocks=None, uncraftable_namespaces=None,
                 for t in q.tasks:
                     if t.type == "observation" and "block" in t.fields and t.fields["block"] not in known_blocks:
                         errors.append(f"{where}: observe target {t.fields['block']} is not a placeable block")
+            if known_entities is not None:
+                for t in q.tasks:
+                    if t.type == "observation" and "entity" in t.fields and t.fields["entity"] not in known_entities:
+                        errors.append(f"{where}: creature {t.fields['entity']} does not exist")
             if known_biomes is not None:
                 for t in q.tasks:
                     if t.type == "biome" and t.fields["biome"] not in known_biomes:
@@ -243,7 +255,8 @@ def main(argv):
     tags = load_block_tags(jars, PACK_DATAPACKS)
     chapters = load_chapters()
     made = _recipe_results(jars, PACK_DATAPACKS)
-    errors = check(chapters, known, blocks, uncraftable, tags, (CRAFTED_ONLY_NAMESPACES, made), load_biomes(jars))
+    errors = check(chapters, known, blocks, uncraftable, tags, (CRAFTED_ONLY_NAMESPACES, made), load_biomes(jars),
+                   load_entities(jars))
     for e in errors:
         print("ERROR", e)
     print(f"checked {len(chapters)} chapters, {sum(len(c.quests) for c in chapters)} quests "

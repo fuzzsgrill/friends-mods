@@ -2,6 +2,7 @@ from model import Chapter, Quest, give, item, observe, xp
 
 RS = "refinedstorage:"
 SB = "sophisticatedbackpacks:"
+FS = "functionalstorage:"
 
 CHAPTER = Chapter(
     slug="storage", title="Storage & Logistics", group="departments", icon=RS + "controller", order=3,
@@ -75,6 +76,37 @@ CHAPTER = Chapter(
             shape="gear", size=1.5,
             description=["Top-tier item storage: a 64k storage disk."],
             tasks=[item(RS + "64k_storage_disk")], rewards=[give("minecraft:diamond", 4), xp(500)],
+        ),
+        # Drawers.
+        Quest(
+            slug="drawer", title="First Drawer", icon=FS + "oak_1", x=0.0, y=4.5,
+            description=[
+                "A drawer holds a lot of one kind of item and shows it on the front. Great for cobblestone, seeds and sluice output.",
+                "There are drawers for 2 and 4 kinds too. Every wood has its own, but quests check the oak ones.",
+            ],
+            tasks=[item(FS + "oak_1")], rewards=[xp(50)],
+        ),
+        Quest(
+            slug="drawer_upgrades", title="More Room", icon=FS + "gold_upgrade", x=1.5, y=4.5, depends=["drawer"],
+            description=[
+                "Upgrades go inside a drawer. Copper, Gold, Diamond and Netherite each make it hold more.",
+                "Careful with the Void Upgrade: it destroys whatever doesn't fit.",
+            ],
+            tasks=[item(FS + "copper_upgrade"), item(FS + "gold_upgrade")], rewards=[xp(100)],
+        ),
+        Quest(
+            slug="compacting_drawer", title="Squash It", icon=FS + "compacting_drawer", x=3.0, y=4.5, depends=["drawer"],
+            description=["A Compacting Drawer turns nuggets, ingots and blocks into each other for you. Put in one kind and take out another."],
+            tasks=[item(FS + "compacting_drawer")], rewards=[xp(100)],
+        ),
+        Quest(
+            slug="drawer_wall", title="Drawer Wall", icon=FS + "storage_controller", x=4.5, y=4.5, depends=["drawer"],
+            description=[
+                "One block for a whole wall of drawers. Place a Storage Controller and connect nearby drawers to it with the Linking Tool.",
+                "Bring 16 four-slot oak drawers and the tool, then look at your controller.",
+            ],
+            tasks=[item(FS + "oak_4", 16), item(FS + "linking_tool"), observe(FS + "storage_controller")],
+            rewards=[xp(300)],
         ),
     ],
 )

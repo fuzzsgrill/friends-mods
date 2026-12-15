@@ -1,0 +1,419 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "just_dire_things"
+	group: "3FBEA984C9FB0F67"
+	icon: {
+		id: "justdirethings:gooblock_tier1"
+	}
+	id: "654AC9D169D09A2F"
+	images: [ ]
+	order_index: 8
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "justdirethings:gooblock_tier1"
+			}
+			id: "5A1F34D0B73C1FA3"
+			rewards: [
+				{
+					count: 8
+					id: "42F2C602AB144E0F"
+					item: {
+						count: 1
+						id: "minecraft:sugar"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					id: "3F442C5C1D7965FC"
+					item: {
+						count: 1
+						id: "justdirethings:gooblock_tier1"
+					}
+					type: "item"
+				}
+				{
+					id: "2304D9F7CEBDA01E"
+					observation_type: "block"
+					observe_type: 0
+					timer: 0L
+					to_observe: "justdirethings:gooblock_tier1"
+					type: "observation"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "justdirethings:ferricore_ingot"
+			}
+			id: "42ED4E7502836AA1"
+			rewards: [
+				{
+					id: "0BBDBAEB656EDF88"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					count: 4L
+					id: "2B57B66EBB13850E"
+					item: {
+						count: 1
+						id: "justdirethings:ferricore_ingot"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: -1.0d
+		}
+		{
+			icon: {
+				id: "justdirethings:coal_t1"
+			}
+			id: "03D65CFEBA030F42"
+			rewards: [
+				{
+					id: "12F10C6E9ABC7E9C"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					count: 4L
+					id: "21EAA1A2D1A1C1F8"
+					item: {
+						count: 1
+						id: "justdirethings:coal_t1"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 1.0d
+		}
+		{
+			icon: {
+				id: "justdirethings:ferricore_pickaxe"
+			}
+			id: "6D676A24B14EFD70"
+			rewards: [
+				{
+					id: "36525D1ADA127E8C"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					id: "01C052948231B2D1"
+					item: {
+						count: 1
+						id: "justdirethings:ferricore_pickaxe"
+					}
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "23EAF2F25DF5A283"
+					item: {
+						count: 1
+						id: "justdirethings:upgrade_blank"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: -1.0d
+		}
+		{
+			icon: {
+				id: "justdirethings:blockbreakert1"
+			}
+			id: "090631ED2A1A7CB6"
+			rewards: [
+				{
+					id: "6FA7DC7D088E2972"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					id: "30C39F2F3D1CB5E6"
+					item: {
+						count: 1
+						id: "justdirethings:blockbreakert1"
+					}
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "448D37F8065820D9"
+					item: {
+						count: 1
+						id: "justdirethings:blockplacert1"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "justdirethings:generatort1"
+			}
+			id: "54B78A368EB356D6"
+			rewards: [
+				{
+					id: "6BB646580FAD91D1"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					id: "6AD84FE3823BE045"
+					item: {
+						count: 1
+						id: "justdirethings:generatort1"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 1.0d
+		}
+		{
+			icon: {
+				id: "justdirethings:blazegold_ingot"
+			}
+			id: "43CD6126C46E1B27"
+			rewards: [
+				{
+					id: "6598EAA284317822"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					id: "4DD36B8C720159EB"
+					item: {
+						count: 1
+						id: "justdirethings:gooblock_tier2"
+					}
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 4L
+					id: "4C44DE6458209014"
+					item: {
+						count: 1
+						id: "justdirethings:blazegold_ingot"
+					}
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "justdirethings:blazejet_wand"
+			}
+			id: "057D3A711086F94B"
+			rewards: [
+				{
+					id: "312B71D52B4A706A"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					id: "1213967EE159A807"
+					item: {
+						count: 1
+						id: "justdirethings:blazejet_wand"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -1.0d
+		}
+		{
+			icon: {
+				id: "justdirethings:portalgun"
+			}
+			id: "2C6C01C20DC31E6B"
+			rewards: [
+				{
+					id: "439F8127B82B0A2B"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					id: "00FD2525608EC113"
+					item: {
+						count: 1
+						id: "justdirethings:portalgun"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 1.0d
+		}
+		{
+			icon: {
+				id: "justdirethings:celestigem"
+			}
+			id: "11A0A78AA30A62E9"
+			rewards: [
+				{
+					id: "35E20037BC657BED"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					id: "0DCB8DAF64A480F5"
+					item: {
+						count: 1
+						id: "justdirethings:gooblock_tier3"
+					}
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 4L
+					id: "525D824EF49D0CD9"
+					item: {
+						count: 1
+						id: "justdirethings:celestigem"
+					}
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "justdirethings:eclipsealloy_ingot"
+			}
+			id: "61A5D4FADA68EC32"
+			rewards: [
+				{
+					count: 4
+					id: "71E1E47508DF2ADD"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
+					id: "28B2CEE1F4304E6D"
+					type: "xp"
+					xp: 500
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					consume_items: false
+					id: "240C1DB3555AF696"
+					item: {
+						count: 1
+						id: "justdirethings:gooblock_tier4"
+					}
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "739A04F8024F75A0"
+					item: {
+						count: 1
+						id: "justdirethings:eclipsealloy_ingot"
+					}
+					type: "item"
+				}
+			]
+			x: 9.25d
+			y: -1.25d
+		}
+		{
+			icon: {
+				id: "justdirethings:time_wand"
+			}
+			id: "1E7E7AA1F6C93E51"
+			rewards: [
+				{
+					count: 4
+					id: "233820C98B41DB61"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
+					id: "7233494AEDC39DCC"
+					type: "xp"
+					xp: 500
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					consume_items: false
+					id: "64FC7E6A42701D1C"
+					item: {
+						count: 1
+						id: "justdirethings:time_crystal"
+					}
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "66AB7F2E1E94AB07"
+					item: {
+						count: 1
+						id: "justdirethings:time_wand"
+					}
+					type: "item"
+				}
+			]
+			x: 9.25d
+			y: 1.25d
+		}
+	]
+}

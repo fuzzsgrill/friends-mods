@@ -6,7 +6,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
-from model import CHALLENGE_GROUP, Chapter, Quest, biome, checkmark, item, observe, observe_tag, stable_id  # noqa: E402
+from model import CHALLENGE_GROUP, Chapter, Quest, biome, checkmark, item, observe, observe_entity, observe_tag, stable_id  # noqa: E402
 from build import build, load_chapters  # noqa: E402
 from check import check  # noqa: E402
 from roundtrip import diff, parse  # noqa: E402
@@ -79,6 +79,22 @@ class FormatTests(unittest.TestCase):
         data = parse(built(chapter(quests=[quest(tasks=[observe_tag("minecraft:logs")])]))[0])
         t = data["quests"][0]["tasks"][0]
         self.assertEqual((t["observation_type"], t["to_observe"]), ("block_tag", "minecraft:logs"))
+
+    def test_observe_entity(self):
+        data = parse(built(chapter(quests=[quest(tasks=[observe_entity("minecraft:polar_bear")])]))[0])
+        t = data["quests"][0]["tasks"][0]
+        self.assertEqual((t["observation_type"], t["observe_type"], t["to_observe"]),
+                         ("entity_type", 5, "minecraft:polar_bear"))
+
+    def test_observed_block_needs_no_item(self):
+        ch = chapter(quests=[quest(tasks=[observe("minecraft:wheat")])])
+        self.assertEqual(check([ch], {"minecraft:book"}, known_blocks={"minecraft:wheat"}), [])
+        self.assertEqual(len(check([ch], {"minecraft:book"}, known_blocks=set())), 1)
+
+    def test_unknown_entity_reported(self):
+        ch = chapter(quests=[quest(tasks=[observe_entity("minecraft:unicorn")])])
+        errors = check([ch], {"minecraft:book"}, known_entities={"minecraft:polar_bear"})
+        self.assertEqual(errors, ["test/q1: creature minecraft:unicorn does not exist"])
 
     def test_ampersand_escaped_in_text(self):
         # FTB Quests reads & as a formatting code; a literal & must be written \& (\\& inside SNBT).

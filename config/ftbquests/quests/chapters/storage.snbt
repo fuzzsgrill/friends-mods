@@ -465,5 +465,145 @@
 			x: 7.5d
 			y: -1.5d
 		}
+		{
+			icon: {
+				id: "functionalstorage:oak_1"
+			}
+			id: "2B27AB25C3E63593"
+			rewards: [
+				{
+					id: "59F294C9205141B1"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					id: "408F43BF08B919B6"
+					item: {
+						count: 1
+						id: "functionalstorage:oak_1"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 4.5d
+		}
+		{
+			dependencies: [
+				"2B27AB25C3E63593"
+			]
+			icon: {
+				id: "functionalstorage:gold_upgrade"
+			}
+			id: "0B22AC6248ECCDDD"
+			rewards: [
+				{
+					id: "67641D6D91B81668"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					id: "072160733302F99C"
+					item: {
+						count: 1
+						id: "functionalstorage:copper_upgrade"
+					}
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "361A2534FF23F7A9"
+					item: {
+						count: 1
+						id: "functionalstorage:gold_upgrade"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 4.5d
+		}
+		{
+			dependencies: [
+				"2B27AB25C3E63593"
+			]
+			icon: {
+				id: "functionalstorage:compacting_drawer"
+			}
+			id: "58CDFCD95E1B8DD0"
+			rewards: [
+				{
+					id: "1DD4AC0E2EF2C0F5"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					id: "58F932A2EB1CD38C"
+					item: {
+						count: 1
+						id: "functionalstorage:compacting_drawer"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 4.5d
+		}
+		{
+			dependencies: [
+				"2B27AB25C3E63593"
+			]
+			icon: {
+				id: "functionalstorage:storage_controller"
+			}
+			id: "07DF3B9A70D063B0"
+			rewards: [
+				{
+					id: "1950FBCE42949AB3"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					count: 16L
+					id: "590C7B148ECF2571"
+					item: {
+						count: 1
+						id: "functionalstorage:oak_4"
+					}
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "7447F0BFBA03AB6C"
+					item: {
+						count: 1
+						id: "functionalstorage:linking_tool"
+					}
+					type: "item"
+				}
+				{
+					id: "43BA965EB6E9F4ED"
+					observation_type: "block"
+					observe_type: 0
+					timer: 0L
+					to_observe: "functionalstorage:storage_controller"
+					type: "observation"
+				}
+			]
+			x: 4.5d
+			y: 4.5d
+		}
 	]
 }

@@ -1,4 +1,4 @@
-from model import Chapter, Quest, checkmark, give, item, observe_tag, xp
+from model import Chapter, Quest, checkmark, give, item, observe, observe_tag, xp
 
 CHAPTER = Chapter(
     slug="getting_started", title="Getting Started", group="start_here",
@@ -29,7 +29,7 @@ CHAPTER = Chapter(
         Quest(
             slug="insurance", title="Insurance", icon="minecraft:skeleton_skull", x=1.5, y=1.5,
             description=[
-                "If you die, your gear goes into a grave where you fell, and you get an Obituary item with the coordinates. Go back and open the grave to get it all back.",
+                "If you die, your gear goes into a grave where you fell, and you get an Obituary item with the coordinates. Type /back to go to your newest grave, then open it to get everything back.",
             ],
             tasks=[checkmark()], rewards=[xp(50)],
         ),
@@ -51,7 +51,7 @@ CHAPTER = Chapter(
         Quest(
             slug="shake_it", title="Shake It", icon="minecraft:wheat_seeds", x=4.5, y=0.0,
             description=[
-                "Crops and saplings grow faster if you stand next to them and crouch up and down quickly. Yes, really: twerk your farm along.",
+                "Crops and saplings grow faster if you stand next to them and crouch up and down quickly. Yes, really: twerk your farm along. It doesn't work on Inferium crops.",
             ],
             tasks=[checkmark()], rewards=[xp(50)],
         ),
@@ -76,6 +76,45 @@ CHAPTER = Chapter(
                 "Most tech mods run on FE (energy). A Furnator burns fuel into FE, and an Energy Cell stores it so your machines don't stall.",
             ],
             tasks=[item("powah:furnator_starter"), item("powah:energy_cell_starter")], rewards=[xp(100)],
+        ),
+        # Easy early materials.
+        Quest(
+            slug="crook", title="By Hook", icon="ftbstuff:stone_crook", x=0.0, y=3.5,
+            description=[
+                "Break leaves or short grass with a Stone Crook for extra string, and oak saplings or apples from leaves and seeds from grass.",
+                "String makes the mesh for your first sluice.",
+            ],
+            tasks=[item("ftbstuff:stone_crook")], rewards=[give("minecraft:string", 4)],
+        ),
+        Quest(
+            slug="hammer", title="Smash It", icon="ftbstuff:stone_hammer", x=1.5, y=3.5,
+            description=["A hammer crushes blocks one step down: cobblestone to gravel, gravel to sand, sand to dust. All three go in a sluice."],
+            tasks=[item("ftbstuff:stone_hammer"), item("ftbstuff:dust", 8)], rewards=[xp(50)],
+        ),
+        Quest(
+            slug="sluice", title="Sluice", icon="ftbstuff:oak_sluice", x=3.0, y=3.5,
+            description=[
+                "A sluice washes ores out of gravel, sand and dust, so you can get metals without mining. Put in a mesh and water, then the blocks.",
+                "Gravel gives coal, copper, iron and zinc. Sand gives redstone, gold, tin, osmium and lead. Dust gives lapis and quartz, and diamonds with a Gold Mesh or better.",
+                "Any wood works, but this quest checks the oak one.",
+            ],
+            tasks=[item("ftbstuff:oak_sluice"), item("ftbstuff:cloth_mesh")], rewards=[give("minecraft:gravel", 32)],
+        ),
+        Quest(
+            slug="cobble_generator", title="Endless Cobble", icon="ftbstuff:stone_cobblestone_generator", x=4.5, y=3.5,
+            description=[
+                "A Stone Cobble Generator makes about one cobblestone a second, with no power. Put a chest on top and it fills it.",
+                "Iron, gold, diamond and netherite ones are much faster. Hammer the cobblestone and you never run out of things to sluice.",
+            ],
+            tasks=[item("ftbstuff:stone_cobblestone_generator")], rewards=[xp(100)],
+        ),
+        Quest(
+            slug="bonsai", title="Bonsai", icon="bonsaitrees4:bonsaipot", x=6.0, y=3.5,
+            description=[
+                "Grow trees in a pot. Right-click a Bonsai Pot with dirt, then a sapling, then open it and put an axe in the tool slot.",
+                "Put a hopper underneath to collect the wood. No axe, no harvest: the tree just stands there.",
+            ],
+            tasks=[item("bonsaitrees4:bonsaipot"), observe("bonsaitrees4:bonsaipot")], rewards=[give("minecraft:oak_sapling", 2)],
         ),
     ],
 )

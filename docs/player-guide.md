@@ -95,7 +95,7 @@ More than 8 GB doesn't help this pack.
 ## 5. Launch and join
 
 1. Select the instance and click **Launch**.
-2. The first time, a small **packwiz installer** window appears and downloads about 55
+2. The first time, a small **packwiz installer** window appears and downloads about 80
    mods. Give it a few minutes. Minecraft then starts. The first start is slow too;
    that's normal.
 3. Click **Multiplayer** → **Add Server**:
@@ -119,7 +119,8 @@ Minecraft and launch again from Prism.
 
 Open the **quest book** first: click the quest icon in the top-left of your inventory
 screen. Its **Start Here** chapter walks through everything below in-game. The quests
-are optional; things you've already done still count.
+are optional; things you've already done still count. Each big mod has its own chapter too, such as
+**Mystical Agriculture** and **Just Dire Things**.
 
 | What | How |
 |---|---|

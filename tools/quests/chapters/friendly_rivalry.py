@@ -119,5 +119,25 @@ CHAPTER = Chapter(
             tasks=[advancement("minecraft:adventure/adventuring_time")],
             rewards=[give("minecraft:elytra"), xp(1500)],
         ),
+        # Newer mods, one at the end of each row.
+        Quest(
+            slug="hibernation_club", title="Hibernation Club", icon="bear_necessities:bear_armor_chestplate", x=7.5, y=0.0,
+            description=["Bear onesies for the whole crew: four full sets. Group photo required."],
+            tasks=[item("bear_necessities:bear_armor_" + part, 4) for part in ("helmet", "chestplate", "leggings", "boots")],
+            rewards=[give("naturalist:plush_bear"), xp(200)],
+        ),
+        Quest(
+            slug="diamond_garden", title="Diamond Garden", icon="mysticalagriculture:diamond_seeds", x=7.5, y=2.0,
+            description=["Grow your diamonds: eight diamond seeds and a planted crop to look at."],
+            tasks=[item("mysticalagriculture:diamond_seeds", 8), observe("mysticalagriculture:diamond_crop")],
+            rewards=[give("minecraft:firework_rocket", 32), xp(500)],
+        ),
+        Quest(
+            slug="paradox", title="Paradox", icon="justdirethings:paradoxmachine", x=8.75, y=4.0,
+            shape="gear", size=1.5,
+            description=["The Paradox Machine, the end of the road in Just Dire Things. It takes Eclipse Alloy, Time Crystals and a bucket of Time Fluid."],
+            tasks=[item("justdirethings:paradoxmachine")],
+            rewards=[give("naturalist:plush_bear"), xp(1000)],
+        ),
     ],
 )

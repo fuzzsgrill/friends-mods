@@ -1,7 +1,8 @@
-from model import Chapter, Quest, biome, give, item, xp
+from model import Chapter, Quest, biome, give, item, observe_entity, xp
 
 BWG = "biomeswevegone:"
 YCB = "yungscavebiomes:"
+BEAR = "bear_necessities:"
 
 CHAPTER = Chapter(
     slug="nature", title="Nature & Exploration", group="departments", icon="minecraft:filled_map", order=6,
@@ -57,6 +58,33 @@ CHAPTER = Chapter(
             tasks=[biome(BWG + "shattered_glacier"), biome(BWG + "mojave_desert"), biome(BWG + "jacaranda_jungle"),
                    biome(BWG + "bayou"), biome(BWG + "howling_peaks"), biome(BWG + "black_forest")],
             rewards=[give("minecraft:diamond", 4), xp(500)],
+        ),
+        # Bears.
+        Quest(
+            slug="bear_cub", title="Bear Cub", icon="minecraft:beef", x=0.0, y=3.75,
+            description=[
+                "Grizzly bears live in plain Forests. Some have a cub with them. Give the cub raw beef to tame it, and watch out for the adults.",
+                "Adults can't be tamed, but a tamed cub grows up and stays yours. Find a cub and look at it.",
+            ],
+            tasks=[observe_entity(BEAR + "baby_grizzly_bear")], rewards=[give("minecraft:beef", 8)],
+        ),
+        Quest(
+            slug="battle_bear", title="Battle Bear", icon=BEAR + "leather_bear_armor", x=1.5, y=3.75,
+            description=["Once your cub has grown up, right-click it with a saddle or bear armor to open its gear screen. Bear armor upgrades from leather all the way to netherite."],
+            tasks=[item(BEAR + "leather_bear_armor"), item("minecraft:saddle"), observe_entity(BEAR + "grizzly_bear")],
+            rewards=[xp(200)],
+        ),
+        Quest(
+            slug="polar_express", title="Polar Express", icon="minecraft:cod", x=3.0, y=3.75,
+            description=["Polar bears live in the snow and can be tamed too. Feed one fish until it likes you, then saddle it. It may take a few."],
+            tasks=[observe_entity("minecraft:polar_bear")], rewards=[give("minecraft:cod", 8), xp(100)],
+        ),
+        Quest(
+            slug="bear_onesie", title="Bear Onesie", icon=BEAR + "bear_armor_helmet", x=4.5, y=3.75,
+            description=["If you can't beat them, join them. Make the whole bear outfit out of brown wool."],
+            tasks=[item(BEAR + "bear_armor_helmet"), item(BEAR + "bear_armor_chestplate"), item(BEAR + "bear_armor_leggings"),
+                   item(BEAR + "bear_armor_boots")],
+            rewards=[xp(150)],
         ),
     ],
 )

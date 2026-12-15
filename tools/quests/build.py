@@ -83,10 +83,12 @@ def _task(ch, q, i, t):
             d["count"] = Long(t.fields["count"])
         d["consume_items"] = False
     elif t.type == "observation":
-        is_tag = "tag" in t.fields
-        d["observation_type"] = "block_tag" if is_tag else "block"
-        d["observe_type"] = 1 if is_tag else 0  # older key, still written by FTB
-        d["to_observe"] = t.fields["tag"] if is_tag else t.fields["block"]
+        # The number is the older key, still written by FTB: the type's position in its ObserveType list.
+        field, name, number = next(k for k in (("block", "block", 0), ("tag", "block_tag", 1),
+                                               ("entity", "entity_type", 5)) if k[0] in t.fields)
+        d["observation_type"] = name
+        d["observe_type"] = number
+        d["to_observe"] = t.fields[field]
         d["timer"] = Long(0)
     elif t.type == "dimension":
         d["dimension"] = t.fields["dimension"]
