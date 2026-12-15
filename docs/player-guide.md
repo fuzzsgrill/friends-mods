@@ -169,6 +169,19 @@ the recipe viewer for the exact chances.
 
 ---
 
+## Farming Prosperity Shards
+
+Mystical Agriculture has no prosperity crop, but XyCraft's **Extractor** can make the shards:
+
+1. Mine a **Prosperity Ore** block with Silk Touch (below Y 24).
+2. Craft an **Extractor**. Its aluminum and kivi come from ores below Y 60.
+3. Place the ore with water touching it, the Extractor against the ore, and a chest behind the Extractor.
+
+It makes 1 shard a minute and never uses up the ore. All of these ores are only in land nobody had visited
+before they were added, so explore somewhere new.
+
+---
+
 ## Shaders
 
 Shaders are optional and need a decent graphics card. Press **O** in-game, click a pack, then **Apply**.
@@ -180,6 +193,15 @@ Shaders are optional and need a decent graphics card. Press **O** in-game, click
 | **BSL** | Softer, more cinematic look |
 
 Create machines can run slower with shaders on. If the game stutters, press **K** to turn them off.
+
+---
+
+## If the game lags
+
+1. Press **K** to turn shaders off.
+2. Set **Render Distance** to 8 in Video Settings.
+
+Farms and machines pause when nobody is within about 110 blocks of them. That keeps the server fast.
 
 ---
 

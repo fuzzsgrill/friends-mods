@@ -61,6 +61,11 @@ Pack tweaks:
 - `kubejs/server_scripts/back_command.js`: `/back` to your newest remaining grave, using the gravestone mod's death records.
 - `kubejs/server_scripts/fix_invisible_pets.js`: workaround for a Minecraft 1.21.1 bug where pets turn invisible after
   teleporting to a far-away owner.
+- `kubejs/server_scripts/extractor_recipes.js`: lets XyCraft's Extractor make Prosperity Shards from Prosperity Ore.
+- Don't add the "Dynamic Lights" datapack mod back: it used about 20% of the server's tick time. LambDynamicLights
+  does the same thing on the player's PC. Sodium Dynamic Lights is not used because it needs Sodium Options API,
+  which Reese's Sodium Options lists as incompatible.
+- The server runs with `SIMULATION_DISTANCE: "7"` (set in `docker-compose.yml` on the server).
 - `config/twerkcropgrowth-common.toml`: the mod picks random blocks around you before checking for plants, so its
   defaults took ~200 crouches for one wheat plant. Raised to about 35.
 - `config/naturalist-server.toml`: Naturalist's bears are off; bears come from Bear Necessities and RideablePolarBears.

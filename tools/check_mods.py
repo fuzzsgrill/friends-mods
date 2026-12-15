@@ -7,6 +7,7 @@ read item IDs from the same folder. Client-only mods are checked too, because pl
 install them. Prints MISSING / CONFLICT lines and exits 1 if there are any.
 """
 import io
+import json
 import sys
 import tomllib
 import urllib.request
@@ -53,11 +54,16 @@ def mods_toml(zf):
 
 
 def walk(zf):
-    """This jar and every jar nested in META-INF/jarjar/, recursively."""
+    """This jar and every jar nested in it, recursively. NeoForge loads the paths that
+    META-INF/jarjar/metadata.json lists, which can be outside META-INF/jarjar/."""
     yield zf
-    for name in zf.namelist():
-        if name.startswith("META-INF/jarjar/") and name.endswith(".jar"):
-            yield from walk(zipfile.ZipFile(io.BytesIO(zf.read(name))))
+    names = set(zf.namelist())
+    nested = {n for n in names if n.startswith("META-INF/jarjar/") and n.endswith(".jar")}
+    if "META-INF/jarjar/metadata.json" in names:
+        listed = json.loads(zf.read("META-INF/jarjar/metadata.json"))["jars"]
+        nested |= {j["path"] for j in listed if j.get("path") in names}
+    for name in sorted(nested):
+        yield from walk(zipfile.ZipFile(io.BytesIO(zf.read(name))))
 
 
 def main(argv):
