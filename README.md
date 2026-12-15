@@ -103,3 +103,24 @@ should report 0 differences.
 
 Quests edited in-game on the server are overwritten by packwiz on the next restart
 unless the change is copied back into `tools/quests/chapters/`.
+
+## Server backups
+
+`tools/server/backup.sh` is installed on the server as `~/backup.sh`. Cron runs it every hour; it does nothing if
+nobody has played since the last backup. Backups of `world` and `config` go to `~/backups/auto/`: the newest 12, plus
+the last one of each day for 14 days. The log is `~/backups/auto/backup.log`. Run `~/backup.sh force` for one right now.
+
+To restore, on the server:
+
+```
+cd ~ && docker compose stop
+mv data/world data/world.old
+tar -xzf backups/auto/auto-DATE.tgz -C data world
+docker compose up -d
+```
+
+Delete `data/world.old` once the restored world looks right. The backups are on the same disk as the server, so they
+do not protect against that disk failing.
+
+Bonsai Trees 4 logs 336 `DataMapLoader` errors at every start, about trees from mods this pack does not have. They are
+harmless; ignore them when checking the log for real errors.

@@ -182,6 +182,35 @@ before they were added, so explore somewhere new.
 
 ---
 
+## Cobblestone generators
+
+Craft a **Stone Cobble Generator**: cobblestone in the corners and sides, with a water bucket, glass and a lava
+bucket across the middle (JEI shows it). Place it with a chest on top and it fills the chest by itself, no power
+needed.
+
+| Generator | Cobblestone |
+|---|---|
+| Stone | about 1 a second |
+| Iron | about 8 a second |
+| Gold | about 16 a second |
+| Diamond, Netherite | faster still |
+
+---
+
+## Bonsai pots
+
+Grow trees in a pot and get the wood without chopping:
+
+1. Craft a **Bonsai Pot** from 5 bricks, in a U shape.
+2. Right-click it with **dirt**, then with a **sapling**.
+3. Open the pot and put an **axe** in the tool slot. Without one the tree grows but is never cut.
+4. Put a **hopper** underneath, leading to a chest.
+
+An oak is cut about every 10 seconds. The axe slowly wears out. A redstone signal stops the pot. Trees from
+Oh The Biomes We've Gone work too.
+
+---
+
 ## Shaders
 
 Shaders are optional and need a decent graphics card. Press **O** in-game, click a pack, then **Apply**.
