@@ -66,6 +66,8 @@ Pack tweaks:
   does the same thing on the player's PC. Sodium Dynamic Lights is not used because it needs Sodium Options API,
   which Reese's Sodium Options lists as incompatible.
 - The server runs with `SIMULATION_DISTANCE: "7"` (set in `docker-compose.yml` on the server).
+- Gravestone x Curios API Compat (with BaguetteLib, both server only) puts Curios items, such as a worn backpack, back
+  in their slots when a grave is broken. Without it they land in the normal inventory.
 - `config/twerkcropgrowth-common.toml`: the mod picks random blocks around you before checking for plants, so its
   defaults took ~200 crouches for one wheat plant. Raised to about 35.
 - `config/naturalist-server.toml`: Naturalist's bears are off; bears come from Bear Necessities and RideablePolarBears.

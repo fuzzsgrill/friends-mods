@@ -212,6 +212,20 @@ Oh The Biomes We've Gone work too.
 
 ---
 
+## Handy blocks and slots
+
+| What | How |
+|---|---|
+| **Mega Torch** | Stops hostile mobs spawning within 64 blocks in every direction. Mobs already there, and mob spawners, are not affected. Grizzly bears count as hostile |
+| **Elevator** | Put two of the same colour straight above each other. **Jump** to go up, **sneak** to go down. 8 wool around an ender pearl |
+| **Crafting table on a stick** | A crafting table beside or above a stick. Use it in your hand, or put it in its Curios slot and press **V** |
+| **Portable or wireless grid** (Refined Storage) | Has its own two Curios slots |
+| **Deep Learner** (Hostile Neural Networks) | Holds your Data Models and trains them while you kill mobs. Has its own Curios slot |
+
+If a key does nothing, look for a clash in **Options → Controls → Key Binds**.
+
+---
+
 ## Shaders
 
 Shaders are optional and need a decent graphics card. Press **O** in-game, click a pack, then **Apply**.
