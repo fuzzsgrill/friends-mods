@@ -880,5 +880,40 @@
 			x: 8.75d
 			y: 4.0d
 		}
+		{
+			icon: {
+				id: "hostilenetworks:data_center"
+			}
+			id: "614FFB318B8F1ED9"
+			rewards: [
+				{
+					id: "1729D82F5EAA5D30"
+					item: {
+						count: 1
+						id: "naturalist:plush_bear"
+					}
+					type: "item"
+				}
+				{
+					id: "4E86631AED8234F1"
+					type: "xp"
+					xp: 1000
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					id: "28344A606237EDCC"
+					observation_type: "block"
+					observe_type: 0
+					timer: 0L
+					to_observe: "hostilenetworks:data_center"
+					type: "observation"
+				}
+			]
+			x: 10.5d
+			y: 4.0d
+		}
 	]
 }

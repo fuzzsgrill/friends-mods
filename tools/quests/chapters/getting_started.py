@@ -22,7 +22,7 @@ CHAPTER = Chapter(
             slug="wear_it", title="Wear It", icon="minecraft:leather_chestplate", x=3.0, y=-1.5,
             description=[
                 "Curios adds accessory slots (back, belt, rings, charms and more). Open them with the Curios button in your inventory.",
-                "Your backpack fits the back slot, which frees up your chest slot for armour.",
+                "Your backpack fits the back slot, which frees up your chest slot for armour. If you die, it goes back there when you open your grave.",
             ],
             tasks=[checkmark()], rewards=[xp(50)],
         ),
@@ -115,6 +115,22 @@ CHAPTER = Chapter(
                 "Put a hopper underneath to collect the wood. No axe, no harvest: the tree just stands there.",
             ],
             tasks=[item("bonsaitrees4:bonsaipot"), observe("bonsaitrees4:bonsaipot")], rewards=[give("minecraft:oak_sapling", 2)],
+        ),
+        Quest(
+            slug="pocket_crafting", title="Pocket Crafting", icon="crafting_on_a_stick:crafting_table", x=7.5, y=3.5,
+            description=[
+                "Put a crafting table on a stick and craft anywhere. Use it in your hand, or put it in its Curios slot and press V.",
+                "Anvils, stonecutters and other workbenches go on a stick too.",
+            ],
+            tasks=[item("crafting_on_a_stick:crafting_table")], rewards=[xp(50)],
+        ),
+        Quest(
+            slug="mega_torch", title="No Monsters Allowed", icon="torchmaster:megatorch", x=9.0, y=3.5,
+            description=[
+                "A Mega Torch stops hostile mobs from spawning within 64 blocks in every direction. Put one in the middle of your base.",
+                "It doesn't remove mobs that are already there, and mob spawners still work. It blocks grizzly bears too, so keep it away from bear country.",
+            ],
+            tasks=[item("torchmaster:megatorch"), observe("torchmaster:megatorch")], rewards=[xp(150)],
         ),
     ],
 )

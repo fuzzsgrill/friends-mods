@@ -139,5 +139,12 @@ CHAPTER = Chapter(
             tasks=[item("justdirethings:paradoxmachine")],
             rewards=[give("naturalist:plush_bear"), xp(1000)],
         ),
+        Quest(
+            slug="data_center", title="Data Center", icon="hostilenetworks:data_center", x=10.5, y=4.0,
+            shape="gear", size=1.5,
+            description=["The biggest machine in Hostile Neural Networks: a 7x7x7 room that runs up to 25 models at once. They all have to be Self Aware. Look at yours."],
+            tasks=[observe("hostilenetworks:data_center")],
+            rewards=[give("naturalist:plush_bear"), xp(1000)],
+        ),
     ],
 )

@@ -55,5 +55,13 @@ CHAPTER = Chapter(
                    item("mcwbridges:oak_log_bridge_middle", 4), item("mcwpaths:andesite_flagstone_path", 16)],
             rewards=[give("minecraft:diamond", 2), xp(300)],
         ),
+        Quest(
+            slug="elevator", title="Going Up?", icon="elevatorid:elevator_white", x=4.5, y=-1.5,
+            description=[
+                "Put two Elevators of the same colour straight above each other. Jump to go up a floor, sneak to go down.",
+                "Any colour works, but this quest checks white ones. Dye them after.",
+            ],
+            tasks=[item("elevatorid:elevator_white", 2)], rewards=[xp(100)],
+        ),
     ],
 )

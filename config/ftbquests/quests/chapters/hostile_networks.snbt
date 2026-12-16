@@ -1,0 +1,245 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "hostile_networks"
+	group: "3FBEA984C9FB0F67"
+	icon: {
+		id: "hostilenetworks:deep_learner"
+	}
+	id: "13AB4DD1C0AFAB56"
+	images: [ ]
+	order_index: 9
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "hostilenetworks:deep_learner"
+			}
+			id: "0D405E3D6875D2BB"
+			rewards: [
+				{
+					id: "450BBC8434405512"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					id: "52521CD0FDD35CB5"
+					item: {
+						count: 1
+						id: "hostilenetworks:deep_learner"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "hostilenetworks:blank_data_model"
+			}
+			id: "42035A0D14399457"
+			rewards: [
+				{
+					id: "7C9C34A78CDD4C3D"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					id: "0EAD98535F0E97DE"
+					item: {
+						count: 1
+						id: "hostilenetworks:data_model"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "hostilenetworks:prediction_matrix"
+			}
+			id: "1ED0AF105217A22E"
+			rewards: [
+				{
+					count: 16
+					id: "264BDE581F00AB84"
+					item: {
+						count: 1
+						id: "minecraft:clay_ball"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					count: 16L
+					id: "65E6EB5968756987"
+					item: {
+						count: 1
+						id: "hostilenetworks:prediction_matrix"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: -1.0d
+		}
+		{
+			icon: {
+				id: "hostilenetworks:sim_chamber"
+			}
+			id: "0E212CC67CC03BAD"
+			rewards: [
+				{
+					id: "42BFF49E8801588F"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					id: "483581F1E3F9F68E"
+					item: {
+						count: 1
+						id: "hostilenetworks:sim_chamber"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 1.0d
+		}
+		{
+			icon: {
+				id: "hostilenetworks:overworld_prediction"
+			}
+			id: "615834482CE00B79"
+			rewards: [
+				{
+					count: 8
+					id: "4B4190A8A20D7730"
+					item: {
+						count: 1
+						id: "hostilenetworks:prediction_matrix"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					count: 8L
+					id: "556DE93D5D43756A"
+					item: {
+						count: 1
+						id: "hostilenetworks:overworld_prediction"
+					}
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "hostilenetworks:loot_fabricator"
+			}
+			id: "47854489C0F742D9"
+			rewards: [
+				{
+					id: "356B9BFB5928703B"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					id: "00ADC1B0BFE85311"
+					item: {
+						count: 1
+						id: "hostilenetworks:loot_fabricator"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "minecraft:zombie_head"
+			}
+			id: "0FAA942AEB8EDBAC"
+			rewards: [
+				{
+					count: 4
+					id: "3DCAC5DB2F26E586"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
+					id: "685D9A50ACE16E62"
+					type: "xp"
+					xp: 500
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					id: "69A018870312BBC4"
+					observation_type: "block"
+					observe_type: 0
+					timer: 0L
+					to_observe: "hostilenetworks:sim_chamber"
+					type: "observation"
+				}
+				{
+					id: "1C5188805ADD3CF0"
+					observation_type: "block"
+					observe_type: 0
+					timer: 0L
+					to_observe: "hostilenetworks:loot_fabricator"
+					type: "observation"
+				}
+				{
+					consume_items: false
+					count: 32L
+					id: "0A5B824A2F90B3EE"
+					item: {
+						count: 1
+						id: "hostilenetworks:overworld_prediction"
+					}
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 32L
+					id: "6A13406561BEED4A"
+					item: {
+						count: 1
+						id: "hostilenetworks:nether_prediction"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 0.0d
+		}
+	]
+}

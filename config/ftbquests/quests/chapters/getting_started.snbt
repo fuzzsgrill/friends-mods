@@ -458,5 +458,65 @@
 			x: 6.0d
 			y: 3.5d
 		}
+		{
+			icon: {
+				id: "crafting_on_a_stick:crafting_table"
+			}
+			id: "76417F8A04AE3DC8"
+			rewards: [
+				{
+					id: "1046DFA5598B258C"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					id: "0C2BAD0231C66354"
+					item: {
+						count: 1
+						id: "crafting_on_a_stick:crafting_table"
+					}
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 3.5d
+		}
+		{
+			icon: {
+				id: "torchmaster:megatorch"
+			}
+			id: "6417BDA774D5FFDF"
+			rewards: [
+				{
+					id: "677A8AC17351F61D"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					id: "4C5588941F2B0904"
+					item: {
+						count: 1
+						id: "torchmaster:megatorch"
+					}
+					type: "item"
+				}
+				{
+					id: "1D8C229BC0F006A6"
+					observation_type: "block"
+					observe_type: 0
+					timer: 0L
+					to_observe: "torchmaster:megatorch"
+					type: "observation"
+				}
+			]
+			x: 9.0d
+			y: 3.5d
+		}
 	]
 }

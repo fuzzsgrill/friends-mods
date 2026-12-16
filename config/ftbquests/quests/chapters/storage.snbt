@@ -605,5 +605,31 @@
 			x: 4.5d
 			y: 4.5d
 		}
+		{
+			icon: {
+				id: "refinedstorage:portable_grid"
+			}
+			id: "76F12B6496DA35EE"
+			rewards: [
+				{
+					id: "376E17EF31D59C90"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					id: "5015377254FCB9C1"
+					item: {
+						count: 1
+						id: "refinedstorage:portable_grid"
+					}
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 1.5d
+		}
 	]
 }

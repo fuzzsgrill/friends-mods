@@ -350,5 +350,32 @@
 			x: 6.0d
 			y: 0.0d
 		}
+		{
+			icon: {
+				id: "elevatorid:elevator_white"
+			}
+			id: "7B24CD3FCD2D4BFB"
+			rewards: [
+				{
+					id: "0CC9C3D9E0151A27"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					count: 2L
+					id: "602437FF3E81668B"
+					item: {
+						count: 1
+						id: "elevatorid:elevator_white"
+					}
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: -1.5d
+		}
 	]
 }

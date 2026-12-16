@@ -56,3 +56,8 @@ beginner and late-game quests) and a rewrite (three teams already have progress,
 Facts checked on a test server, since the mods don't explain them: adult grizzlies can't be tamed or bred; wild ones
 have a 30% chance of a cub, which tames with raw beef and keeps its owner when it grows up. Goo takes 2 minutes at tier 1
 and sleeps after each use.
+
+## Update for 1.14.0's mods, pack 1.15.0 (2026-12-16)
+
+New chapter: Hostile Neural Networks. Added elsewhere: crafting table on a stick and Mega Torch (Getting Started),
+elevator (Building), portable grid (Storage), Data Center (Friendly Rivalry). Existing quests are unchanged.

@@ -108,5 +108,13 @@ CHAPTER = Chapter(
             tasks=[item(FS + "oak_4", 16), item(FS + "linking_tool"), observe(FS + "storage_controller")],
             rewards=[xp(300)],
         ),
+        Quest(
+            slug="portable_grid", title="Pocket Storage", icon=RS + "portable_grid", x=4.5, y=1.5,
+            description=[
+                "A Portable Grid is a small storage system you carry. Put a storage disk in it and charge it.",
+                "It fits in the Refined Storage slots in your Curios screen, and so does a Wireless Grid.",
+            ],
+            tasks=[item(RS + "portable_grid")], rewards=[xp(150)],
+        ),
     ],
 )

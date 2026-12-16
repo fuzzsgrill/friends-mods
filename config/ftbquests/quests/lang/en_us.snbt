@@ -1,4 +1,5 @@
 {
+	chapter.13AB4DD1C0AFAB56.title: "Hostile Neural Networks"
 	chapter.14FDE2A3DAA9A745.title: "Getting Started"
 	chapter.203F81DA76BBAE80.title: "Building"
 	chapter.21742517A1D4BFE8.title: "Mystical Agriculture"
@@ -93,10 +94,20 @@
 		"A Sophisticated Backpack is extra inventory you carry. Upgrades turn it into a magnet, an auto-pickup filter, a portable crafting table and more."
 	]
 	quest.0D07E8C9B7D418D6.title: "Pack Your Bag"
+	quest.0D405E3D6875D2BB.quest_desc: [
+		"Teach a computer to fight monsters, then let it make their drops for you. No mob farm needed."
+		"The Deep Learner holds your Data Models and trains them while you fight. Carry it, or put it in its Curios slot."
+	]
+	quest.0D405E3D6875D2BB.title: "Deep Learner"
 	quest.0D512C5F394A70F5.quest_desc: [
 		"Top-tier item storage: a 64k storage disk."
 	]
 	quest.0D512C5F394A70F5.title: "Big Disk"
+	quest.0E212CC67CC03BAD.quest_desc: [
+		"Give a Simulation Chamber FE, a Basic or better model and Prediction Matrices, and it runs the fights for you."
+		"In Training mode the model gets smarter but makes nothing. In Inference mode it makes predictions."
+	]
+	quest.0E212CC67CC03BAD.title: "Simulation Chamber"
 	quest.0EB9FC433177E9D7.quest_desc: [
 		"Bear onesies for the whole crew: four full sets. Group photo required."
 	]
@@ -109,6 +120,10 @@
 		"A finished home: bring a door, windows, a roof with its top, furniture, a kitchen, a bridge to the door and a path to it. Then invite your friends over."
 	]
 	quest.0F045874F7655C96.title: "Open House"
+	quest.0FAA942AEB8EDBAC.quest_desc: [
+		"Drops on tap, not a monster in sight. Look at your Simulation Chamber and your Loot Fabricator, and bring predictions from the Overworld and the Nether."
+	]
+	quest.0FAA942AEB8EDBAC.title: "Monster Factory"
 	quest.10C75E054170BD91.quest_desc: [
 		"Playing together? Form a party to share quest progress: /ftbteams party create <name>, then /ftbteams party invite <player>."
 		"Without a party, your progress is your own."
@@ -179,6 +194,11 @@
 		"The wand runs on FE and Time Fluid."
 	]
 	quest.1E7E7AA1F6C93E51.title: "Time Wand"
+	quest.1ED0AF105217A22E.quest_desc: [
+		"Put the model in your Deep Learner and kill 6 of that mob. That takes it from Faulty to Basic, good enough for the machines."
+		"While you're at it, craft Prediction Matrices. Every simulation uses one."
+	]
+	quest.1ED0AF105217A22E.title: "Training Day"
 	quest.20F4CC1B8622B5BF.quest_desc: [
 		"An Industrial Turbine turns steam into a lot of power. Build its casing, rotors and coil."
 	]
@@ -367,6 +387,11 @@
 		"Crouching next to them doesn't speed them up. Growth Accelerators under the farmland do."
 	]
 	quest.40595A650D85CD78.title: "Inferium Farm"
+	quest.42035A0D14399457.quest_desc: [
+		"Craft a Model Framework and right-click a mob with it. It becomes a Data Model for that mob."
+		"Zombies are a good first pick: their drops include iron, carrots and potatoes. Most normal Minecraft mobs work, and any of them counts here."
+	]
+	quest.42035A0D14399457.title: "Pick a Monster"
 	quest.420D60276432CFAF.quest_desc: [
 		"Most tech mods run on FE (energy). A Furnator burns fuel into FE, and an Energy Cell stores it so your machines don't stall."
 	]
@@ -398,6 +423,10 @@
 		"If the game gets slow, press K first, then set Render Distance to 8 in Video Settings."
 	]
 	quest.46ACF650695F9B73.title: "Looking Good"
+	quest.47854489C0F742D9.quest_desc: [
+		"The Loot Fabricator turns mob predictions into real drops, and you choose which one. It needs FE, and a netherite ingot to craft."
+	]
+	quest.47854489C0F742D9.title: "Loot Fabricator"
 	quest.4931680A386A74D1.quest_desc: [
 		"4x: the Chemical Injection Chamber, fed hydrogen chloride, makes shards."
 	]
@@ -550,6 +579,15 @@
 		"Naturalist adds wildlife all over the world. Make a Capture Net and catch a butterfly with it."
 	]
 	quest.5F1E8E3335D57F82.title: "Bug Catcher"
+	quest.614FFB318B8F1ED9.quest_desc: [
+		"The biggest machine in Hostile Neural Networks: a 7x7x7 room that runs up to 25 models at once. They all have to be Self Aware. Look at yours."
+	]
+	quest.614FFB318B8F1ED9.title: "Data Center"
+	quest.615834482CE00B79.quest_desc: [
+		"Every simulation gives a Generalized Prediction, which crafts into simple materials from that dimension."
+		"Sometimes you also get a prediction for the mob itself. A better trained model gets them more often."
+	]
+	quest.615834482CE00B79.title: "I Predict..."
 	quest.61A5D4FADA68EC32.quest_desc: [
 		"The last goo, Shadowpulse, is made with things from the Deep Dark and turns netherite blocks into Eclipse Alloy. Feed it sculk."
 	]
@@ -558,6 +596,11 @@
 		"Storage parts go into disks. Step up from 1k to 4k and 16k."
 	]
 	quest.62F1D5EAD60176D5.title: "Disks"
+	quest.6417BDA774D5FFDF.quest_desc: [
+		"A Mega Torch stops hostile mobs from spawning within 64 blocks in every direction. Put one in the middle of your base."
+		"It doesn't remove mobs that are already there, and mob spawners still work. It blocks grizzly bears too, so keep it away from bear country."
+	]
+	quest.6417BDA774D5FFDF.title: "No Monsters Allowed"
 	quest.649A56D7F48DE886.quest_desc: [
 		"Heat a Thermopneumatic Processing Plant above 100 °C and feed it LPG and coal to make molten plastic. Cool that with a Heat Frame to get plastic sheets."
 	]
@@ -612,7 +655,7 @@
 	quest.6D9B18997C8CFF65.title: "Special Delivery"
 	quest.6DC0941682D3C9BE.quest_desc: [
 		"Curios adds accessory slots (back, belt, rings, charms and more). Open them with the Curios button in your inventory."
-		"Your backpack fits the back slot, which frees up your chest slot for armour."
+		"Your backpack fits the back slot, which frees up your chest slot for armour. If you die, it goes back there when you open your grave."
 	]
 	quest.6DC0941682D3C9BE.title: "Wear It"
 	quest.6E2012336A6943D8.quest_desc: [
@@ -648,10 +691,20 @@
 		"Deep underground, YUNG's Cave Biomes adds the Lost Caves: sandstone caverns with their own plants and creatures. Find them and bring back a prickly peach."
 	]
 	quest.754EBB5AEA0A9743.title: "Lost Caves"
+	quest.76417F8A04AE3DC8.quest_desc: [
+		"Put a crafting table on a stick and craft anywhere. Use it in your hand, or put it in its Curios slot and press V."
+		"Anvils, stonecutters and other workbenches go on a stick too."
+	]
+	quest.76417F8A04AE3DC8.title: "Pocket Crafting"
 	quest.76681B77431D9C3F.quest_desc: [
 		"The top of the ladder. One Supremium Essence is worth 256 Inferium, so you'll want a big farm. Diamond and netherite seeds need it."
 	]
 	quest.76681B77431D9C3F.title: "Supremium"
+	quest.76F12B6496DA35EE.quest_desc: [
+		"A Portable Grid is a small storage system you carry. Put a storage disk in it and charge it."
+		"It fits in the Refined Storage slots in your Curios screen, and so does a Wireless Grid."
+	]
+	quest.76F12B6496DA35EE.title: "Pocket Storage"
 	quest.79AFC99CFE6AC4CB.quest_desc: [
 		"A Master Infusion Crystal never wears out. Craft it once and you're set."
 	]
@@ -664,6 +717,11 @@
 		"The Gas-Burning Generator turns burnable gases like ethylene or hydrogen into steady power."
 	]
 	quest.7A3F4E2FC5F807B5.title: "Gas Burner"
+	quest.7B24CD3FCD2D4BFB.quest_desc: [
+		"Put two Elevators of the same colour straight above each other. Jump to go up a floor, sneak to go down."
+		"Any colour works, but this quest checks white ones. Dye them after."
+	]
+	quest.7B24CD3FCD2D4BFB.title: "Going Up?"
 	quest.7B51DE67B21C475A.quest_desc: [
 		"Find a Redwood Thicket, with some of the biggest trees in the game."
 	]
