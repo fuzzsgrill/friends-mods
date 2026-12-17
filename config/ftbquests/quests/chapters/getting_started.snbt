@@ -518,5 +518,43 @@
 			x: 9.0d
 			y: 3.5d
 		}
+		{
+			icon: {
+				id: "botanypots:terracotta_hopper_botany_pot"
+			}
+			id: "397321C2CC83E483"
+			rewards: [
+				{
+					count: 8
+					id: "3B209FD29ED6FFE1"
+					item: {
+						count: 1
+						id: "minecraft:bone_meal"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					id: "266401B7843AC609"
+					item: {
+						count: 1
+						id: "botanypots:terracotta_hopper_botany_pot"
+					}
+					type: "item"
+				}
+				{
+					id: "324517DC1730F0FB"
+					observation_type: "block"
+					observe_type: 0
+					timer: 0L
+					to_observe: "botanypots:terracotta_hopper_botany_pot"
+					type: "observation"
+				}
+			]
+			x: 10.5d
+			y: 3.5d
+		}
 	]
 }

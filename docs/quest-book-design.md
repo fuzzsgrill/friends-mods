@@ -61,3 +61,8 @@ and sleeps after each use.
 
 New chapter: Hostile Neural Networks. Added elsewhere: crafting table on a stick and Mega Torch (Getting Started),
 elevator (Building), portable grid (Storage), Data Center (Friendly Rivalry). Existing quests are unchanged.
+
+## Update for Chipped, Botany Pots and Immersive Engineering, pack 1.17.0 (2026-12-17)
+
+New chapter: Immersive Engineering. Added elsewhere: hopper botany pot (Getting Started), essence in pots (Mystical
+Agriculture), three Chipped quests (Building). Existing quests are unchanged.

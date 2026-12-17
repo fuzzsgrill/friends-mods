@@ -63,5 +63,20 @@ CHAPTER = Chapter(
             ],
             tasks=[item("elevatorid:elevator_white", 2)], rewards=[xp(100)],
         ),
+        Quest(
+            slug="chipped_stone", title="Chip Away", icon="chipped:mason_table", x=1.5, y=3.0,
+            description=["Chipped adds thousands of looks for ordinary blocks. Put stone, cobblestone or deepslate in a Mason Table and pick the one you like."],
+            tasks=[item("chipped:mason_table")], rewards=[give("minecraft:stone", 64)],
+        ),
+        Quest(
+            slug="chipped_wood", title="Knock on Wood", icon="chipped:carpenters_table", x=3.0, y=3.0,
+            description=["The Carpenters Table does the same for wood. Glass, wool, plants, metal blocks and lanterns have benches of their own."],
+            tasks=[item("chipped:carpenters_table")], rewards=[give("minecraft:oak_planks", 64)],
+        ),
+        Quest(
+            slug="chipped_tools", title="Pocket Chisel", icon="chipped:chisel", x=4.5, y=3.0,
+            description=["Combine a Mason Table with an iron ingot and you get a Chisel: the same bench, carried in your hand."],
+            tasks=[item("chipped:chisel")], rewards=[xp(100)],
+        ),
     ],
 )

@@ -81,5 +81,13 @@ CHAPTER = Chapter(
             description=["A Master Infusion Crystal never wears out. Craft it once and you're set."],
             tasks=[item(MA + "master_infusion_crystal")], rewards=[give("minecraft:diamond", 4), xp(500)],
         ),
+        Quest(
+            slug="potted_essence", title="Potted Essence", icon=MA + "inferium_farmland", x=3.0, y=2.0,
+            description=[
+                "Mystical Agriculture seeds grow in Botany Pots too, if the soil is right: use essence farmland of the seed's own tier or better.",
+                "Use an essence on farmland to change it. You need Silk Touch to pick the farmland up.",
+            ],
+            tasks=[item(MA + "inferium_farmland"), item("botanypots:terracotta_hopper_botany_pot")], rewards=[give(MA + "inferium_essence", 16)],
+        ),
     ],
 )

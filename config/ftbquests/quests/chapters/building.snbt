@@ -377,5 +377,91 @@
 			x: 4.5d
 			y: -1.5d
 		}
+		{
+			icon: {
+				id: "chipped:mason_table"
+			}
+			id: "72630A9AFAEB4857"
+			rewards: [
+				{
+					count: 64
+					id: "55E02453D40D8043"
+					item: {
+						count: 1
+						id: "minecraft:stone"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					id: "44895B5B05788894"
+					item: {
+						count: 1
+						id: "chipped:mason_table"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 3.0d
+		}
+		{
+			icon: {
+				id: "chipped:carpenters_table"
+			}
+			id: "1A21EEBD659D18CF"
+			rewards: [
+				{
+					count: 64
+					id: "5797E6FE4E1CA77B"
+					item: {
+						count: 1
+						id: "minecraft:oak_planks"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					id: "16AEF3E4AB8A2777"
+					item: {
+						count: 1
+						id: "chipped:carpenters_table"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 3.0d
+		}
+		{
+			icon: {
+				id: "chipped:chisel"
+			}
+			id: "4083378A65092A84"
+			rewards: [
+				{
+					id: "01B91A9138F2A953"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					id: "7398FC65BF962D57"
+					item: {
+						count: 1
+						id: "chipped:chisel"
+					}
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 3.0d
+		}
 	]
 }

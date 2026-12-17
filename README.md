@@ -68,6 +68,9 @@ Pack tweaks:
 - The server runs with `SIMULATION_DISTANCE: "7"` (set in `docker-compose.yml` on the server).
 - Gravestone x Curios API Compat (with BaguetteLib, both server only) puts Curios items, such as a worn backpack, back
   in their slots when a grave is broken. Without it they land in the normal inventory.
+- `config/almostunified/unification/materials.json`: Almost Unified (with AU: Immersive Engineering) makes duplicate metals
+  from different mods one item. `mod_priorities` decides which mod's version wins; changing the order can break quests
+  that ask for a metal. Leave `world_gen_unification` off: it removed XyCraft's stone aluminum ore and kept duplicates.
 - `config/twerkcropgrowth-common.toml`: the mod picks random blocks around you before checking for plants, so its
   defaults took ~200 crouches for one wheat plant. Raised to about 35.
 - `config/naturalist-server.toml`: Naturalist's bears are off; bears come from Bear Necessities and RideablePolarBears.

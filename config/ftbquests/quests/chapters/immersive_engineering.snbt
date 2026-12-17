@@ -1,0 +1,347 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "immersive_engineering"
+	group: "3FBEA984C9FB0F67"
+	icon: {
+		id: "immersiveengineering:hammer"
+	}
+	id: "3CF25D4862A87800"
+	images: [ ]
+	order_index: 10
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "immersiveengineering:manual"
+			}
+			id: "4B63953B8D17C515"
+			rewards: [
+				{
+					id: "20899FC1BC881605"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					id: "4D241166D8CDC34A"
+					item: {
+						count: 1
+						id: "immersiveengineering:manual"
+					}
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "12D72D63052C8D68"
+					item: {
+						count: 1
+						id: "immersiveengineering:hammer"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "immersiveengineering:raw_silver"
+			}
+			id: "234543B48370B260"
+			rewards: [
+				{
+					id: "2DD0CEFD1EF18B08"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					count: 8L
+					id: "575B32FA7EB21B4E"
+					item: {
+						count: 1
+						id: "immersiveengineering:raw_silver"
+					}
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 8L
+					id: "2072F9C35A794015"
+					item: {
+						count: 1
+						id: "immersiveengineering:raw_nickel"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			icon: {
+				id: "immersiveengineering:cokebrick"
+			}
+			id: "4B6D2664CA32ECBE"
+			rewards: [
+				{
+					count: 32
+					id: "080BA528AAB3703F"
+					item: {
+						count: 1
+						id: "minecraft:coal"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "5DCB03F91C87F9FE"
+					observation_type: "block"
+					observe_type: 0
+					timer: 0L
+					to_observe: "immersiveengineering:coke_oven"
+					type: "observation"
+				}
+			]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "immersiveengineering:treated_wood_horizontal"
+			}
+			id: "1F3471093334C764"
+			rewards: [
+				{
+					id: "4C3D5C8143112FC6"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					count: 16L
+					id: "40AEE61C5146E432"
+					item: {
+						count: 1
+						id: "immersiveengineering:treated_wood_horizontal"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: -1.0d
+		}
+		{
+			icon: {
+				id: "mekanism:ingot_steel"
+			}
+			id: "500EFA0624C24488"
+			rewards: [
+				{
+					count: 16
+					id: "2D3E549163E542C7"
+					item: {
+						count: 1
+						id: "immersiveengineering:coal_coke"
+					}
+					type: "item"
+				}
+				{
+					id: "55A7A8E4B55BD9E7"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					id: "3D34C530B6A12BEA"
+					observation_type: "block"
+					observe_type: 0
+					timer: 0L
+					to_observe: "immersiveengineering:blast_furnace"
+					type: "observation"
+				}
+				{
+					consume_items: false
+					count: 8L
+					id: "63FB212D85321418"
+					item: {
+						count: 1
+						id: "mekanism:ingot_steel"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 1.0d
+		}
+		{
+			icon: {
+				id: "immersiveengineering:windmill"
+			}
+			id: "2818AF011F67DF1C"
+			rewards: [
+				{
+					id: "01D07C29F6ED5F8E"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					id: "52417B14FC3673EF"
+					observation_type: "block"
+					observe_type: 0
+					timer: 0L
+					to_observe: "immersiveengineering:windmill"
+					type: "observation"
+				}
+				{
+					id: "0C6CE15BD08CFC6C"
+					observation_type: "block"
+					observe_type: 0
+					timer: 0L
+					to_observe: "immersiveengineering:dynamo"
+					type: "observation"
+				}
+			]
+			x: 4.5d
+			y: -1.0d
+		}
+		{
+			icon: {
+				id: "immersiveengineering:wirecoil_copper"
+			}
+			id: "163FC03AA20673DA"
+			rewards: [
+				{
+					count: 4
+					id: "73E2284165FDF323"
+					item: {
+						count: 1
+						id: "immersiveengineering:wirecoil_copper"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					count: 2L
+					id: "316B95E079A4957D"
+					item: {
+						count: 1
+						id: "immersiveengineering:connector_lv"
+					}
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 4L
+					id: "7B6AC3EF1E54B9E9"
+					item: {
+						count: 1
+						id: "immersiveengineering:wirecoil_copper"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -1.0d
+		}
+		{
+			icon: {
+				id: "immersiveengineering:metal_press"
+			}
+			id: "228A6531C53FE88D"
+			rewards: [
+				{
+					id: "3FC6C7D38697857E"
+					type: "xp"
+					xp: 250
+				}
+			]
+			tasks: [
+				{
+					id: "11C0D1C37A9D8B4B"
+					observation_type: "block"
+					observe_type: 0
+					timer: 0L
+					to_observe: "immersiveengineering:metal_press"
+					type: "observation"
+				}
+			]
+			x: 4.5d
+			y: 1.0d
+		}
+		{
+			icon: {
+				id: "immersiveengineering:crusher"
+			}
+			id: "3BA1EEFFFAE10818"
+			rewards: [
+				{
+					id: "402FA95258114ADB"
+					type: "xp"
+					xp: 300
+				}
+			]
+			tasks: [
+				{
+					id: "6BC37B8163A202B8"
+					observation_type: "block"
+					observe_type: 0
+					timer: 0L
+					to_observe: "immersiveengineering:crusher"
+					type: "observation"
+				}
+			]
+			x: 6.0d
+			y: 1.0d
+		}
+		{
+			icon: {
+				id: "immersiveengineering:arc_furnace"
+			}
+			id: "258129F83C6A3DD2"
+			rewards: [
+				{
+					count: 4
+					id: "7D605458E6EC40A4"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
+					id: "1BFC9A557B56E1AD"
+					type: "xp"
+					xp: 500
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					id: "4673B1D4EDAD67CF"
+					observation_type: "block"
+					observe_type: 0
+					timer: 0L
+					to_observe: "immersiveengineering:arc_furnace"
+					type: "observation"
+				}
+			]
+			x: 8.0d
+			y: 0.0d
+		}
+	]
+}

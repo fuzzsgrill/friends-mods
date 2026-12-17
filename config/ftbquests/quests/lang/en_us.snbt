@@ -4,6 +4,7 @@
 	chapter.203F81DA76BBAE80.title: "Building"
 	chapter.21742517A1D4BFE8.title: "Mystical Agriculture"
 	chapter.35ADE582F84FF99E.title: "Mekanism"
+	chapter.3CF25D4862A87800.title: "Immersive Engineering"
 	chapter.4561A0E1EB6B80D0.title: "Friendly Rivalry"
 	chapter.45839B15E5E9C196.title: "Power"
 	chapter.520C1C9487CC441D.title: "Nature \\& Exploration"
@@ -157,6 +158,11 @@
 		"If you can't beat them, join them. Make the whole bear outfit out of brown wool."
 	]
 	quest.15A3E2509D65C342.title: "Bear Onesie"
+	quest.163FC03AA20673DA.quest_desc: [
+		"Power here travels through real wires. Put a connector on each machine, then use a wire coil on one connector and then the other."
+		"Don't touch a bare wire while it's carrying power. It hurts."
+	]
+	quest.163FC03AA20673DA.title: "Hanging Wires"
 	quest.169E91860C8629AA.quest_desc: [
 		"An Item Trash Can deletes whatever goes in it. Pipe junk into it, or use its filter to delete only what you don't want."
 	]
@@ -169,6 +175,10 @@
 		"Top-tier Powah: a Nitro Energy Cell. Every tier before it had to be built to get here."
 	]
 	quest.1909C15BB41933D9.title: "Nitro"
+	quest.1A21EEBD659D18CF.quest_desc: [
+		"The Carpenters Table does the same for wood. Glass, wool, plants, metal blocks and lanterns have benches of their own."
+	]
+	quest.1A21EEBD659D18CF.title: "Knock on Wood"
 	quest.1A7DA8DD0C9D25E9.quest_desc: [
 		"Crops and saplings grow faster if you stand next to them and crouch up and down quickly. Yes, really: twerk your farm along. It doesn't work on Inferium crops."
 	]
@@ -199,6 +209,16 @@
 		"While you're at it, craft Prediction Matrices. Every simulation uses one."
 	]
 	quest.1ED0AF105217A22E.title: "Training Day"
+	quest.1F2BAF48122048EA.quest_desc: [
+		"Mystical Agriculture seeds grow in Botany Pots too, if the soil is right: use essence farmland of the seed's own tier or better."
+		"Use an essence on farmland to change it. You need Silk Touch to pick the farmland up."
+	]
+	quest.1F2BAF48122048EA.title: "Potted Essence"
+	quest.1F3471093334C764.quest_desc: [
+		"Put an empty bucket in the Coke Oven to collect Creosote Oil. Then craft 8 planks around the full bucket."
+		"Lots of parts need this wood."
+	]
+	quest.1F3471093334C764.title: "Treated Wood"
 	quest.20F4CC1B8622B5BF.quest_desc: [
 		"An Industrial Turbine turns steam into a lot of power. Build its casing, rotors and coil."
 	]
@@ -215,6 +235,10 @@
 		"Capture a blaze with an Empty Blaze Burner, put it under the basin, and feed it fuel to heat recipes."
 	]
 	quest.2266A2DBBF583D24.title: "Heat"
+	quest.228A6531C53FE88D.quest_desc: [
+		"The Metal Press stamps ingots into plates, rods and wires. The manual has its layout. Make it a mold at an Engineer's Workbench."
+	]
+	quest.228A6531C53FE88D.title: "Under Pressure"
 	quest.22FAA8DE0C94A293.quest_desc: [
 		"PneumaticCraft runs on compressed air. An Air Compressor burns fuel to pressurize air, and Pressure Tubes carry it to machines."
 		"Watch the pressure: past a machine's limit, it explodes. A Manometer reads it."
@@ -224,6 +248,10 @@
 		"Item Vaults merge into one big storage block that funnels and arms can use."
 	]
 	quest.232E48095AF3D830.title: "Vault"
+	quest.234543B48370B260.quest_desc: [
+		"Two new metals. Their ores are only in places nobody had visited before the mod was added, so explore somewhere new."
+	]
+	quest.234543B48370B260.title: "Silver and Nickel"
 	quest.236BFC72824DE52C.quest_desc: [
 		"Two Crushing Wheels side by side, spinning into each other, crush raw ore into crushed ore. Smelt or wash that for more metal than raw ore gives."
 	]
@@ -233,6 +261,10 @@
 		"First up, a potluck. Cook something from every corner of the world, both kinds of duck included, and bring a cake."
 	]
 	quest.245EDE441027AE30.title: "Potluck"
+	quest.258129F83C6A3DD2.quest_desc: [
+		"The Arc Furnace is the giant of the workshop. It smelts whole batches at once, with lightning. Build one and look at it."
+	]
+	quest.258129F83C6A3DD2.title: "Heavy Industry"
 	quest.262BD100D844DEC9.quest_desc: [
 		"Create: Interiors adds chairs and cushions you can sit on, and they keep working on moving Create contraptions. Give your train real seats."
 	]
@@ -245,6 +277,10 @@
 		"Mechanical Crafters chain together for recipes bigger than a crafting table."
 	]
 	quest.27F8B46D63F574E5.title: "Big Crafts"
+	quest.2818AF011F67DF1C.quest_desc: [
+		"Put a Windmill on a Kinetic Dynamo, up high with open space around it, and it makes power for free."
+	]
+	quest.2818AF011F67DF1C.title: "Wind Power"
 	quest.2934C0D36E0A51DE.quest_desc: [
 		"3x: the Purification Chamber makes clumps. Feed it oxygen, which an Electrolytic Separator splits from water."
 	]
@@ -328,6 +364,11 @@
 		"The Fusion Reactor Controller: the heart of Mekanism's end-game power."
 	]
 	quest.38562B6DFE5DD7E8.title: "Fusion"
+	quest.397321C2CC83E483.quest_desc: [
+		"A Botany Pot grows a crop in one block. Put in soil, then a seed."
+		"Add a hopper to make a Hopper Botany Pot, which harvests itself and drops into a chest or hopper below. Any colour works, but this quest checks the plain one."
+	]
+	quest.397321C2CC83E483.title: "Pot Luck"
 	quest.39E90B83FC491DB7.quest_desc: [
 		"Universal Cables carry power, Mechanical Pipes carry fluids, and Logistical Transporters carry items. Use a Configurator to set which side of a machine does what."
 	]
@@ -340,6 +381,10 @@
 		"Control circuits go into almost every Mekanism machine. Infuse osmium with redstone to make them."
 	]
 	quest.3AF4FB08ED961805.title: "Circuits"
+	quest.3BA1EEFFFAE10818.quest_desc: [
+		"The Crusher grinds ore into dust, so you get more metal from each one. It grinds anything else that falls in too, including you."
+	]
+	quest.3BA1EEFFFAE10818.title: "Mind Your Fingers"
 	quest.3BD9DADA38617E5A.quest_desc: [
 		"Steam Engines on a heated Fluid Tank of water are Create's big power. More heat and a bigger tank run more engines."
 	]
@@ -387,6 +432,10 @@
 		"Crouching next to them doesn't speed them up. Growth Accelerators under the farmland do."
 	]
 	quest.40595A650D85CD78.title: "Inferium Farm"
+	quest.4083378A65092A84.quest_desc: [
+		"Combine a Mason Table with an iron ingot and you get a Chisel: the same bench, carried in your hand."
+	]
+	quest.4083378A65092A84.title: "Pocket Chisel"
 	quest.42035A0D14399457.quest_desc: [
 		"Craft a Model Framework and right-click a mob with it. It becomes a Data Model for that mob."
 		"Zombies are a good first pick: their drops include iron, carrots and potatoes. Most normal Minecraft mobs work, and any of them counts here."
@@ -431,6 +480,16 @@
 		"4x: the Chemical Injection Chamber, fed hydrogen chloride, makes shards."
 	]
 	quest.4931680A386A74D1.title: "4x"
+	quest.4B63953B8D17C515.quest_desc: [
+		"Immersive Engineering is about big machines you build block by block. The Engineer's Manual (a book and a lever) shows how to build every one."
+		"You also need an Engineer's Hammer. Hitting a finished structure with it turns it into a machine."
+	]
+	quest.4B63953B8D17C515.title: "Read the Manual"
+	quest.4B6D2664CA32ECBE.quest_desc: [
+		"Stack 27 Coke Bricks into a solid 3x3x3 cube and hit the middle of one side with the hammer."
+		"It slowly turns coal into Coal Coke and fills up with Creosote Oil. Build two or three, because it takes its time."
+	]
+	quest.4B6D2664CA32ECBE.title: "Coke Oven"
 	quest.4C469393BBA8466B.quest_desc: [
 		"An Ultimate Enriching Factory: the top factory tier, nine operations at once. Every tier before it has to be built first."
 	]
@@ -468,6 +527,11 @@
 		"Twelve of Oh The Biomes We've Gone's rarer biomes. Split the map and race each other."
 	]
 	quest.500D6351087468DF.title: "Biome Hunters"
+	quest.500EFA0624C24488.quest_desc: [
+		"Build the Crude Blast Furnace the same way: 27 Blast Bricks in a 3x3x3 cube, then the hammer."
+		"Iron goes in with Coal Coke or charcoal as fuel, and steel comes out. Clear out the slag or it stops. It's the same steel Mekanism makes, so you can use it for both."
+	]
+	quest.500EFA0624C24488.title: "Simple Steel"
 	quest.50828E15A85389CF.quest_desc: [
 		"Four PneumaticCraft drones. Give them jobs."
 	]
@@ -679,6 +743,10 @@
 		"Precision Mechanisms only come out of sequenced assembly: a line of deployers adding parts to one piece, step after step. Automate it and make 16."
 	]
 	quest.71D34E571196FE3F.title: "Precision"
+	quest.72630A9AFAEB4857.quest_desc: [
+		"Chipped adds thousands of looks for ordinary blocks. Put stone, cobblestone or deepslate in a Mason Table and pick the one you like."
+	]
+	quest.72630A9AFAEB4857.title: "Chip Away"
 	quest.7363EA98882E9077.quest_desc: [
 		"Iron Furnaces' Million Furnace. Pool every furnace upgrade you've got."
 	]

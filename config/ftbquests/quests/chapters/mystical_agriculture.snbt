@@ -407,5 +407,44 @@
 			x: 9.25d
 			y: 1.25d
 		}
+		{
+			icon: {
+				id: "mysticalagriculture:inferium_farmland"
+			}
+			id: "1F2BAF48122048EA"
+			rewards: [
+				{
+					count: 16
+					id: "5914DB322CF28863"
+					item: {
+						count: 1
+						id: "mysticalagriculture:inferium_essence"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					id: "434AA2C1F1554074"
+					item: {
+						count: 1
+						id: "mysticalagriculture:inferium_farmland"
+					}
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "76FE7B47CBE3D0F5"
+					item: {
+						count: 1
+						id: "botanypots:terracotta_hopper_botany_pot"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 2.0d
+		}
 	]
 }

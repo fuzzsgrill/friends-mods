@@ -132,5 +132,13 @@ CHAPTER = Chapter(
             ],
             tasks=[item("torchmaster:megatorch"), observe("torchmaster:megatorch")], rewards=[xp(150)],
         ),
+        Quest(
+            slug="botany_pot", title="Pot Luck", icon="botanypots:terracotta_hopper_botany_pot", x=10.5, y=3.5,
+            description=[
+                "A Botany Pot grows a crop in one block. Put in soil, then a seed.",
+                "Add a hopper to make a Hopper Botany Pot, which harvests itself and drops into a chest or hopper below. Any colour works, but this quest checks the plain one.",
+            ],
+            tasks=[item("botanypots:terracotta_hopper_botany_pot"), observe("botanypots:terracotta_hopper_botany_pot")], rewards=[give("minecraft:bone_meal", 8)],
+        ),
     ],
 )

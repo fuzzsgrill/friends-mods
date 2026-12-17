@@ -221,9 +221,10 @@ Oh The Biomes We've Gone work too.
 | **Crafting table on a stick** | A crafting table beside or above a stick. Use it in your hand, or put it in its Curios slot and press **V** |
 | **Portable or wireless grid** (Refined Storage) | Has its own two Curios slots |
 | **Deep Learner** (Hostile Neural Networks) | Holds your Data Models and trains them while you kill mobs. Has its own Curios slot |
-| **Botany Pot** | Grows a crop in one block. Put in soil, then a seed. A **Hopper Botany Pot** harvests itself and drops into a chest or hopper below. Mystical Agriculture seeds don't grow in these |
+| **Botany Pot** | Grows a crop in one block. Put in soil, then a seed. A **Hopper Botany Pot** harvests itself and drops into a chest or hopper below. Mystical Agriculture seeds need essence farmland of their own tier or better as the soil |
 | **Chipped** benches | Thousands of looks for ordinary blocks. Each bench handles one kind: Mason Table for stone, Carpenters Table for wood, Glassblower for glass |
 | **Immersive Engineering** | Start with the Engineer's Manual: a book and a lever. Its silver and nickel ores are only in land nobody had visited before 17 December 2026 |
+| **Duplicate ores** | Some metals have two kinds of ore, like lead, uranium and aluminum. Mine either: they drop the same thing, and every recipe treats them the same |
 
 If a key does nothing, look for a clash in **Options → Controls → Key Binds**.
 

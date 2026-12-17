@@ -1,12 +1,16 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/almostunified/unification/materials.json"
+hash = "86bc471cc6bbb63c762c4e595068d0e8b24e41c1581ee1e48e657d074010824f"
+
+[[files]]
 file = "config/ftbquests/quests/chapter_groups.snbt"
 hash = "05b1604e519b0237af98d09003e4c751a3c316a5883f4abdb967417ca75714e6"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/building.snbt"
-hash = "aea794503cf63eede08620d763b9a85596846a3f6c237500543a9a913c0f6d5a"
+hash = "4946bddcd37c0e33c6169b4c08e395a6d455a81f9888fbd8d0df48b659d1908b"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/create.snbt"
@@ -22,11 +26,15 @@ hash = "ee3d4babad956210a8a78af1f8df568a88a5720a3cf2aca186095275175e5084"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/getting_started.snbt"
-hash = "d70bf7f8b81225a6ef5fbdb53b83c65d04d992a64e62be6f2c645c41c7601926"
+hash = "9f0a077ad2391ddcda3d2bb8ec95786dbf6e5a3d8afdb76c0d74e21ee8949882"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/hostile_networks.snbt"
 hash = "538695a0a5f3025a39fc49b6ac1c16520b25e4693c2c830fbe9e8550b16bbe73"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/immersive_engineering.snbt"
+hash = "cf11673f14c9f38bc79d3b608541f691934f607c8b0ee05d2e811cfdf5e161bc"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/just_dire_things.snbt"
@@ -38,7 +46,7 @@ hash = "758135ed698c88b62d2da350431816b012c8406c4f950afa5610664f2eede838"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/mystical_agriculture.snbt"
-hash = "373567fada51db8431446035aaeeb427cbe31c6eef410c3c52c8333b67f26ce5"
+hash = "ccb596b1c984f08a15e965e06335d9db6d0180cc04f499812a6211b1b832d540"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/nature.snbt"
@@ -62,7 +70,7 @@ hash = "903db747e1b9fd04821aaa64e3b823beebc6015a51d437f287fd1646b2ba45b9"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "2a9bfafc46f09d8af12f107007f5f5f5039571adf50fb459aa826904cca7ddb0"
+hash = "8a84c613a2c9d5606c62bd0e734c8c156bcba94f441ba7521df6cff4c2346d5a"
 
 [[files]]
 file = "config/gravestone-server.toml"
@@ -99,6 +107,16 @@ hash = "072adb36220d0ab89b27f6e44e66422178e5fb2b3157ddafb4cb0e2966a105ca"
 [[files]]
 file = "kubejs/server_scripts/protect_graves.js"
 hash = "6b8b94c2c0e457f0bdaf928f423df95ea93ee93cde94d17a7ef158f199a4fc65"
+
+[[files]]
+file = "mods/almost-unified-ie.pw.toml"
+hash = "a8e59ef8e09365c7feaebf2de286c93f0dbb490ccc9193e6ccaf37ac257f9019"
+metafile = true
+
+[[files]]
+file = "mods/almostunified.pw.toml"
+hash = "3805fe2877cffdae5e7bf74d85069a2535daa39a0f3ed766755be49294a07680"
+metafile = true
 
 [[files]]
 file = "mods/architectury-api.pw.toml"
@@ -143,6 +161,11 @@ metafile = true
 [[files]]
 file = "mods/bookshelf-lib.pw.toml"
 hash = "68d6016fa3707c434b3aca5db041c7518c70feb53d0183faa2502cc6efd4c827"
+metafile = true
+
+[[files]]
+file = "mods/botany-pots-mystical-agriculture-compat.pw.toml"
+hash = "5c2fa4f520f5c30212e22ef41fdd7d562363a3c17e16214c42faec6662db5bf8"
 metafile = true
 
 [[files]]
