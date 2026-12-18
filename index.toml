@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "config/almostunified/unification/materials.json"
-hash = "86bc471cc6bbb63c762c4e595068d0e8b24e41c1581ee1e48e657d074010824f"
+hash = "d6991ba3571c9e27a12314621e06363af0031e9c466c841e3fec437c4cead37b"
 
 [[files]]
 file = "config/ftbquests/quests/chapter_groups.snbt"
@@ -86,7 +86,7 @@ hash = "9b2e0a6ba380a7e1211991552798c29cfc461fca0e388b26f75516529fd2d345"
 
 [[files]]
 file = "config/retrogen.json"
-hash = "02df5f14fe1e402a562416673bed71af0fbdc783f0a0e0355cd0075cfd84b117"
+hash = "20667eb4f371c359560c413dfb6d5ab77cb021d42b682e8b922e4ad16ac14642"
 
 [[files]]
 file = "config/twerkcropgrowth-common.toml"
@@ -128,7 +128,7 @@ metafile = true
 
 [[files]]
 file = "mods/architectury-api.pw.toml"
-hash = "9412ae80a3b8633c4b8507402610c4d8ad3e27809a27a9a76263d16fa7347b2e"
+hash = "21347d7f9c96cebacb7238dbef2670e2906a11572606016c8184e9485947dacc"
 metafile = true
 
 [[files]]
@@ -254,6 +254,11 @@ metafile = true
 [[files]]
 file = "mods/elevatormod.pw.toml"
 hash = "58a52192b85fb49a4b772cd54677f84515a2dfc26a14d54eb880ed01f1186c5a"
+metafile = true
+
+[[files]]
+file = "mods/enderio.pw.toml"
+hash = "551e5c4888a54642a35a9d76f4e947a93c24f99f5022343d98a95e9a1fbe2573"
 metafile = true
 
 [[files]]
@@ -488,6 +493,11 @@ metafile = true
 [[files]]
 file = "mods/oh-the-trees-youll-grow.pw.toml"
 hash = "7c189fd86f510fc5697335a4a5f4b4bf8b1b7c301924477035795a5d139b64a0"
+metafile = true
+
+[[files]]
+file = "mods/oritech.pw.toml"
+hash = "d3cd293f0937b39348afb64fd978d9f5f9953ddd41bb65b740478976a09b142d"
 metafile = true
 
 [[files]]

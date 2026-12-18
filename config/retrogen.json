@@ -10,12 +10,27 @@
   "maxTerrainSampleSpread": 32,
   "maxInhabitedTimeTicks": 72000,
   "automaticNamespaces": [],
-  "excludedNamespaces": ["minecraft", "retrogen"],
+  "excludedNamespaces": [
+    "minecraft",
+    "retrogen"
+  ],
   "includePlacedFeatures": [
-    "xycraft_world:ore_aluminum", "xycraft_world:ore_kivi",
-    "xycraft_world:ore_xy_blue", "xycraft_world:ore_xy_dark", "xycraft_world:ore_xy_green", "xycraft_world:ore_xy_light", "xycraft_world:ore_xy_red",
-    "mysticalagriculture:inferium_ore", "mysticalagriculture:prosperity_ore", "mysticalagriculture:soulstone",
-    "immersiveengineering:silver", "immersiveengineering:nickel", "immersiveengineering:deep_nickel"
+    "xycraft_world:ore_aluminum",
+    "xycraft_world:ore_kivi",
+    "xycraft_world:ore_xy_blue",
+    "xycraft_world:ore_xy_dark",
+    "xycraft_world:ore_xy_green",
+    "xycraft_world:ore_xy_light",
+    "xycraft_world:ore_xy_red",
+    "mysticalagriculture:inferium_ore",
+    "mysticalagriculture:prosperity_ore",
+    "mysticalagriculture:soulstone",
+    "immersiveengineering:silver",
+    "immersiveengineering:nickel",
+    "immersiveengineering:deep_nickel",
+    "oritech:ore_nickel",
+    "oritech:ore_platinum",
+    "oritech:ore_platinum_end"
   ],
   "excludePlacedFeatures": [],
   "includeStructures": [],

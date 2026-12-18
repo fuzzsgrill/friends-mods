@@ -231,6 +231,8 @@ Oh The Biomes We've Gone work too.
 | **Chests in Refined Storage** | Put an **External Storage** on a chest (or a barrel, drawer, Iron Chests chest or Sophisticated Storage chest) and connect it to the network with cable. The items stay in the real chest, so you can still open it, and the grid sees and uses them too. Its menu lets a chest take only certain items and have higher priority than disks, so the network fills your chests first |
 | **Bigger chests** | **Iron Chests:** iron, gold, diamond and more, each bigger than the last; upgrade a placed chest with an upgrade item. **Sophisticated Storage:** chests and barrels with a sort button and upgrade slots, like the backpacks |
 | **Modular Routers** | One small block that moves items, fluids and power, depending on the modules you put in it: pull from a chest, send to another, break or place blocks, and more. Upgrades make it faster |
+| **Ender IO** | Machines powered by FE. The **Alloy Smelter** makes alloys like Electrical Steel and Energetic Alloy (it also works as a furnace). Conduits carry items, fluids and power in one block |
+| **Oritech** | A big tech mod with animated machines: pulverizer, foundry (alloys), laser drills, and more. It adds nickel and platinum ore; platinum only comes from Oritech, and old areas get it through Retrogen |
 
 If a key does nothing, look for a clash in **Options → Controls → Key Binds**.
 

@@ -72,7 +72,7 @@ Pack tweaks:
 - `config/almostunified/unification/materials.json`: Almost Unified (with AU: Immersive Engineering) makes duplicate metals
   from different mods one item. `mod_priorities` decides which mod's version wins; changing the order can break quests
   that ask for a metal. Leave `world_gen_unification` off: it removed XyCraft's stone aluminum ore and kept duplicates.
-- Retrogen (server only) adds ores from mods added after the world was made to old chunks as they load
+- Retrogen (server only) adds ores from mods added after the world was made to old chunks as they load (XyCraft, Mystical Agriculture, Immersive Engineering and Oritech ores, listed in `config/retrogen.json`)
   (`config/retrogen.json`). It is limited to the listed XyCraft, Mystical Agriculture and Immersive Engineering ore
   features; with no list it would add every mod's ores again. Chunks with over 60 minutes of player time (bases) are
   skipped. Tested on a copy of the world: only natural stone, deepslate, andesite, granite, diorite and tuff changed.

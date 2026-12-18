@@ -7,7 +7,9 @@
     "xycraft_world",
     "xycraft_machines",
     "immersiveengineering",
-    "pneumaticcraft"
+    "pneumaticcraft",
+    "oritech",
+    "enderio"
   ],
   "priority_overrides": {},
   "stone_variants": [
