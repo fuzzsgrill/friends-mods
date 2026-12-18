@@ -1,11 +1,11 @@
 name = "Mods for Friends"
-version = "1.19.0"
+version = "1.19.1"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "36f1dcf3a315fdaf07848e4210b405b86dd60806b2004d3588d36b84d77ad201"
+hash = "0b02092f34357903e72a01a5955df7071809024d2e0f6b94aecbdaccb7ccaf69"
 
 [versions]
 minecraft = "1.21.1"

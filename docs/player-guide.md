@@ -230,6 +230,7 @@ Oh The Biomes We've Gone work too.
 | **Cooking for Blockheads** | A Cooking Table shows every dish you can make from what's in nearby kitchen blocks and fridges |
 | **Chests in Refined Storage** | Put an **External Storage** on a chest (or a barrel, drawer, Iron Chests chest or Sophisticated Storage chest) and connect it to the network with cable. The items stay in the real chest, so you can still open it, and the grid sees and uses them too. Its menu lets a chest take only certain items and have higher priority than disks, so the network fills your chests first |
 | **Bigger chests** | **Iron Chests:** iron, gold, diamond and more, each bigger than the last; upgrade a placed chest with an upgrade item. **Sophisticated Storage:** chests and barrels with a sort button and upgrade slots, like the backpacks |
+| **Modular Routers** | One small block that moves items, fluids and power, depending on the modules you put in it: pull from a chest, send to another, break or place blocks, and more. Upgrades make it faster |
 
 If a key does nothing, look for a clash in **Options → Controls → Key Binds**.
 
