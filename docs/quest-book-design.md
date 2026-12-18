@@ -71,3 +71,5 @@ Agriculture), three Chipped quests (Building). Existing quests are unchanged.
 
 New chapter: Kitchen (Farmer's Delight, Cooking for Blockheads, Refined Delight). Added elsewhere: Flux Networks (Power),
 External Storage, Iron Chests and Sophisticated Storage (Storage). Existing quests are unchanged.
+
+Pack 1.19.2: four Modular Routers quests added to Storage.

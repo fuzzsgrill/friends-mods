@@ -1,6 +1,7 @@
 from model import Chapter, Quest, give, item, observe, xp
 
 RS = "refinedstorage:"
+MR = "modularrouters:"
 SB = "sophisticatedbackpacks:"
 FS = "functionalstorage:"
 
@@ -139,6 +140,32 @@ CHAPTER = Chapter(
                 "Tier upgrades make a placed one bigger, and upgrades like Magnet, Compacting and Smelting work just like in a backpack.",
             ],
             tasks=[item("sophisticatedstorage:chest"), item("sophisticatedstorage:upgrade_base")], rewards=[xp(150)],
+        ),
+        Quest(
+            slug="modular_router", title="Modular Routers", icon=MR + "modular_router", x=0.0, y=8.5,
+            description=[
+                "A Modular Router is a small block that does whatever job its modules tell it to: move items, place or break blocks, suck up drops and more.",
+                "Modules start as Blank Modules, made from paper, gold nuggets and redstone.",
+            ],
+            tasks=[item(MR + "modular_router"), item(MR + "blank_module", 4)], rewards=[xp(100)],
+        ),
+        Quest(
+            slug="router_moving", title="Pull and Send", icon=MR + "sender_module_1", x=1.5, y=8.5,
+            description=[
+                "A Puller Module takes items out of the container next to the router. A Sender Module pushes them into a container a few blocks away.",
+                "Put both in one router and you've got a pipe with no pipes. Each module's menu sets the direction and a filter.",
+            ],
+            tasks=[item(MR + "puller_module_1"), item(MR + "sender_module_1")], rewards=[xp(150)],
+        ),
+        Quest(
+            slug="router_upgrades", title="Faster Routers", icon=MR + "speed_upgrade", x=3.0, y=8.5,
+            description=["Upgrades go in the router's own upgrade slots. Speed Upgrades make it work more often, and Stack Upgrades move more items each time."],
+            tasks=[item(MR + "speed_upgrade"), item(MR + "stack_upgrade")], rewards=[xp(150)],
+        ),
+        Quest(
+            slug="router_blocks", title="Place and Break", icon=MR + "breaker_module", x=4.5, y=8.5,
+            description=["A Placer Module places blocks from the router, and a Breaker Module breaks the block in front of it. Together they make a simple block farm, like a cobblestone generator that fills a chest."],
+            tasks=[item(MR + "placer_module"), item(MR + "breaker_module")], rewards=[xp(200)],
         ),
     ],
 )

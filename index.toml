@@ -62,7 +62,7 @@ hash = "4bac6cc5c032137c5a8810707e29952def72d57c125b609a13f433b80f86e6c8"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/storage.snbt"
-hash = "40819749316967aae730dfc3b13da2abf04495264e0d86b8c04a199da64b89f5"
+hash = "6ad41594c9f839565bd36d14d61db95020a7dfd200f75dab0cf34428cdd010eb"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/welcome.snbt"
@@ -74,7 +74,7 @@ hash = "903db747e1b9fd04821aaa64e3b823beebc6015a51d437f287fd1646b2ba45b9"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "587e7a504bb5e7d7e88cce8d86ce06f00e3cdd442c6ffd289a42d9423278318e"
+hash = "066ea9e98954337567d0148c98052e4d155dd51dc02c1cd46e4b8075e871e2c3"
 
 [[files]]
 file = "config/gravestone-server.toml"

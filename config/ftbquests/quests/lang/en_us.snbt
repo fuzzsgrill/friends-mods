@@ -205,6 +205,10 @@
 		"A Factory runs several operations side by side. A Tier Installer upgrades a machine into a factory in place."
 	]
 	quest.1CE3140E150AF51A.title: "Factories"
+	quest.1D24BF608C8829C8.quest_desc: [
+		"A Placer Module places blocks from the router, and a Breaker Module breaks the block in front of it. Together they make a simple block farm, like a cobblestone generator that fills a chest."
+	]
+	quest.1D24BF608C8829C8.title: "Place and Break"
 	quest.1D5B72D5F3201C42.quest_desc: [
 		"The Frosted Caves are icy caverns underground. Find them and bring back a frost lily."
 	]
@@ -308,6 +312,10 @@
 		"Fallen trees drop seeds. Plant one to grow a new tree."
 	]
 	quest.2A7D0F5029DA8A6E.title: "Timber"
+	quest.2AE4311A9A9732EF.quest_desc: [
+		"Upgrades go in the router's own upgrade slots. Speed Upgrades make it work more often, and Stack Upgrades move more items each time."
+	]
+	quest.2AE4311A9A9732EF.title: "Faster Routers"
 	quest.2B0F3C288EB087BD.quest_desc: [
 		"If you die, your gear goes into a grave where you fell, and you get an Obituary item with the coordinates. Type /back to go to your newest grave, then open it to get everything back."
 	]
@@ -382,6 +390,11 @@
 		"The Fusion Reactor Controller: the heart of Mekanism's end-game power."
 	]
 	quest.38562B6DFE5DD7E8.title: "Fusion"
+	quest.3920D9C1AB22195A.quest_desc: [
+		"A Modular Router is a small block that does whatever job its modules tell it to: move items, place or break blocks, suck up drops and more."
+		"Modules start as Blank Modules, made from paper, gold nuggets and redstone."
+	]
+	quest.3920D9C1AB22195A.title: "Modular Routers"
 	quest.397321C2CC83E483.quest_desc: [
 		"A Botany Pot grows a crop in one block. Put in soil, then a seed."
 		"Add a hopper to make a Hopper Botany Pot, which harvests itself and drops into a chest or hopper below. Any colour works, but this quest checks the plain one."
@@ -513,6 +526,11 @@
 		"It still needs heat underneath and a little power for network access."
 	]
 	quest.494EA62956346237.title: "Pot on the Network"
+	quest.49E3E235B1A3BCDF.quest_desc: [
+		"A Puller Module takes items out of the container next to the router. A Sender Module pushes them into a container a few blocks away."
+		"Put both in one router and you've got a pipe with no pipes. Each module's menu sets the direction and a filter."
+	]
+	quest.49E3E235B1A3BCDF.title: "Pull and Send"
 	quest.4B63953B8D17C515.quest_desc: [
 		"Immersive Engineering is about big machines you build block by block. The Engineer's Manual (a book and a lever) shows how to build every one."
 		"You also need an Engineer's Hammer. Hitting a finished structure with it turns it into a machine."

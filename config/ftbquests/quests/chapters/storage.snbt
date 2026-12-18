@@ -717,5 +717,146 @@
 			x: 3.0d
 			y: 6.5d
 		}
+		{
+			icon: {
+				id: "modularrouters:modular_router"
+			}
+			id: "3920D9C1AB22195A"
+			rewards: [
+				{
+					id: "504AC8E534B69088"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					id: "53E3D3422B71306E"
+					item: {
+						count: 1
+						id: "modularrouters:modular_router"
+					}
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 4L
+					id: "0F7271A82FF76F00"
+					item: {
+						count: 1
+						id: "modularrouters:blank_module"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 8.5d
+		}
+		{
+			icon: {
+				id: "modularrouters:sender_module_1"
+			}
+			id: "49E3E235B1A3BCDF"
+			rewards: [
+				{
+					id: "2EB06A63562EABF5"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					id: "57E339536D7E3DA6"
+					item: {
+						count: 1
+						id: "modularrouters:puller_module_1"
+					}
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "4EF0729BF7AFD78F"
+					item: {
+						count: 1
+						id: "modularrouters:sender_module_1"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 8.5d
+		}
+		{
+			icon: {
+				id: "modularrouters:speed_upgrade"
+			}
+			id: "2AE4311A9A9732EF"
+			rewards: [
+				{
+					id: "62B4EC77450CA0B1"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					id: "04D8E8DA14FF7B9F"
+					item: {
+						count: 1
+						id: "modularrouters:speed_upgrade"
+					}
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "02D13AAF2EB9526E"
+					item: {
+						count: 1
+						id: "modularrouters:stack_upgrade"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 8.5d
+		}
+		{
+			icon: {
+				id: "modularrouters:breaker_module"
+			}
+			id: "1D24BF608C8829C8"
+			rewards: [
+				{
+					id: "16BBE45CA325AFAB"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					id: "16AC9929F79869E6"
+					item: {
+						count: 1
+						id: "modularrouters:placer_module"
+					}
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "480D5C8D69619AA3"
+					item: {
+						count: 1
+						id: "modularrouters:breaker_module"
+					}
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 8.5d
+		}
 	]
 }
