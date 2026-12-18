@@ -73,3 +73,5 @@ New chapter: Kitchen (Farmer's Delight, Cooking for Blockheads, Refined Delight)
 External Storage, Iron Chests and Sophisticated Storage (Storage). Existing quests are unchanged.
 
 Pack 1.19.2: four Modular Routers quests added to Storage.
+
+Pack 1.20.1: new Ender IO (10 quests) and Oritech (9 quests) chapters.

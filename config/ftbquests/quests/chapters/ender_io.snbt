@@ -1,0 +1,371 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "ender_io"
+	group: "3FBEA984C9FB0F67"
+	icon: {
+		id: "enderio:alloy_smelter"
+	}
+	id: "7EA97A97F22056AE"
+	images: [ ]
+	order_index: 12
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "enderio:grains_of_infinity"
+			}
+			id: "76436F31871D67F2"
+			rewards: [
+				{
+					id: "6A827604D41FB2FF"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					count: 8L
+					id: "3403F77E0F819AE1"
+					item: {
+						count: 1
+						id: "enderio:grains_of_infinity"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "enderio:void_chassis"
+			}
+			id: "2EF8526F28E37951"
+			rewards: [
+				{
+					id: "5D266C6EF8E6180C"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					id: "2476FD571D165406"
+					item: {
+						count: 1
+						id: "enderio:void_chassis"
+					}
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "790613CAD3DFDFFA"
+					item: {
+						count: 1
+						id: "enderio:iron_gear"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "enderio:stirling_generator"
+			}
+			id: "50E12F93B34F2C10"
+			rewards: [
+				{
+					count: 4
+					id: "7372D2425DC01118"
+					item: {
+						count: 1
+						id: "minecraft:coal_block"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					id: "5D4DB44D17915A5C"
+					item: {
+						count: 1
+						id: "enderio:stirling_generator"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: -1.25d
+		}
+		{
+			icon: {
+				id: "enderio:alloy_smelter"
+			}
+			id: "46340C922D0A5027"
+			rewards: [
+				{
+					id: "5DA4A8B674F4B21E"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					id: "0A9B0E4059DD0BA3"
+					item: {
+						count: 1
+						id: "enderio:alloy_smelter"
+					}
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 8L
+					id: "2856319E2F5370C9"
+					item: {
+						count: 1
+						id: "enderio:conductive_alloy_ingot"
+					}
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 4L
+					id: "5B19BA1BAD3DBF99"
+					item: {
+						count: 1
+						id: "enderio:redstone_alloy_ingot"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "enderio:energetic_alloy_ingot"
+			}
+			id: "26FE6C4EA072CCF8"
+			rewards: [
+				{
+					id: "3192B6A222E70E8B"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					count: 4L
+					id: "6015B6E95D800CC6"
+					item: {
+						count: 1
+						id: "enderio:energetic_alloy_ingot"
+					}
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 4L
+					id: "34470A24BBCC85F9"
+					item: {
+						count: 1
+						id: "enderio:dark_steel_ingot"
+					}
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "enderio:vibrant_alloy_ingot"
+			}
+			id: "49399C6FC391F51D"
+			rewards: [
+				{
+					count: 4
+					id: "7711978D7C6FBF43"
+					item: {
+						count: 1
+						id: "minecraft:ender_pearl"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					count: 4L
+					id: "27F36A8CBBF03148"
+					item: {
+						count: 1
+						id: "enderio:vibrant_alloy_ingot"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "enderio:sag_mill"
+			}
+			id: "064DA7DD30317E64"
+			rewards: [
+				{
+					id: "6BB37D83216A9609"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					id: "46C527EE8EB47781"
+					item: {
+						count: 1
+						id: "enderio:sag_mill"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 1.25d
+		}
+		{
+			icon: {
+				id: "enderio:basic_capacitor"
+			}
+			id: "7A8AC75FD08AF52D"
+			rewards: [
+				{
+					id: "6A92A12384F3CF6E"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					id: "1DB0249DA61CA094"
+					item: {
+						count: 1
+						id: "enderio:basic_capacitor"
+					}
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "11E2333DE97C2236"
+					item: {
+						count: 1
+						id: "enderio:basic_capacitor_bank"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 1.25d
+		}
+		{
+			icon: {
+				id: "enderio:conduit_binder"
+			}
+			id: "7CC1D4C4C81C0979"
+			rewards: [
+				{
+					id: "0D38F70B37D6772D"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					count: 8L
+					id: "50AA48BDEF5D9AA3"
+					item: {
+						count: 1
+						id: "enderio:conduit_binder"
+					}
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "65E6B48739E344B6"
+					item: {
+						count: 1
+						id: "enderio:yeta_wrench"
+					}
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 1.25d
+		}
+		{
+			icon: {
+				id: "enderio:staff_of_travelling"
+			}
+			id: "562A432185943332"
+			rewards: [
+				{
+					count: 4
+					id: "73796C8F4F1502EA"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
+					id: "030344E603EA58E0"
+					type: "xp"
+					xp: 500
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					consume_items: false
+					id: "412D27F037B4B835"
+					item: {
+						count: 1
+						id: "enderio:staff_of_travelling"
+					}
+					type: "item"
+				}
+				{
+					id: "18623D78921D0CD7"
+					observation_type: "block"
+					observe_type: 0
+					timer: 0L
+					to_observe: "enderio:alloy_smelter"
+					type: "observation"
+				}
+				{
+					id: "261E1B67B8EB6AAC"
+					observation_type: "block"
+					observe_type: 0
+					timer: 0L
+					to_observe: "enderio:sag_mill"
+					type: "observation"
+				}
+			]
+			x: 7.75d
+			y: 0.0d
+		}
+	]
+}

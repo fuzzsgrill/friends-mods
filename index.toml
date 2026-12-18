@@ -21,6 +21,10 @@ file = "config/ftbquests/quests/chapters/create.snbt"
 hash = "dbb52effb5622b1790e65dc2142285f3960c0ec91f9e412862792e7c759e97ef"
 
 [[files]]
+file = "config/ftbquests/quests/chapters/ender_io.snbt"
+hash = "6c0cf56de18a1f05190f6d97d32b9ba9bfcecb532cc2c7bf4648b1cc8eb0b46b"
+
+[[files]]
 file = "config/ftbquests/quests/chapters/engineering.snbt"
 hash = "d52f34edcf29b926a2f9ef3c0928328cc26cbc62ee8b1c4068b85aec198d2a20"
 
@@ -57,6 +61,10 @@ file = "config/ftbquests/quests/chapters/nature.snbt"
 hash = "48cafb2dbbc99be864ea6cedb385bfb8d0a2c82c64305315d4465903cbe564ff"
 
 [[files]]
+file = "config/ftbquests/quests/chapters/oritech.snbt"
+hash = "eed1398e4a2003c40a223157c75030c4598aceb697b0428170c51c90eb82bbc4"
+
+[[files]]
 file = "config/ftbquests/quests/chapters/power.snbt"
 hash = "4bac6cc5c032137c5a8810707e29952def72d57c125b609a13f433b80f86e6c8"
 
@@ -74,7 +82,7 @@ hash = "903db747e1b9fd04821aaa64e3b823beebc6015a51d437f287fd1646b2ba45b9"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "066ea9e98954337567d0148c98052e4d155dd51dc02c1cd46e4b8075e871e2c3"
+hash = "31679c53e6ca5dcae5eb14ef7d6f070bc7f4c983612cf6102ead9bf35ea48b2e"
 
 [[files]]
 file = "config/gravestone-server.toml"

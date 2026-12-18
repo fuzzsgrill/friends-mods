@@ -3,6 +3,7 @@
 	chapter.14FDE2A3DAA9A745.title: "Getting Started"
 	chapter.203F81DA76BBAE80.title: "Building"
 	chapter.21742517A1D4BFE8.title: "Mystical Agriculture"
+	chapter.28D5A3AA520310DA.title: "Oritech"
 	chapter.35ADE582F84FF99E.title: "Mekanism"
 	chapter.3CF25D4862A87800.title: "Immersive Engineering"
 	chapter.4561A0E1EB6B80D0.title: "Friendly Rivalry"
@@ -13,6 +14,7 @@
 	chapter.6029FF385E809A5F.title: "Storage \\& Logistics"
 	chapter.60DEA82FD7FFB20E.title: "Create"
 	chapter.654AC9D169D09A2F.title: "Just Dire Things"
+	chapter.7EA97A97F22056AE.title: "Ender IO"
 	chapter.7FAFE57CF196C0EB.title: "Engineering"
 	chapter_group.3FBEA984C9FB0F67.title: "Departments"
 	chapter_group.580789D674D3858A.title: "Start Here"
@@ -64,6 +66,10 @@
 		"You get one home; setting it again moves it."
 	]
 	quest.05E458CB4776D510.title: "Home Sweet Home"
+	quest.064DA7DD30317E64.quest_desc: [
+		"The SAG Mill grinds ores into dust for extra ingots, and makes silicon, coal dust and Grains of Infinity. Grinding balls in its side slot give even more."
+	]
+	quest.064DA7DD30317E64.title: "SAG Mill"
 	quest.06B0D4D0FC706467.quest_desc: [
 		"Oh The Biomes We've Gone adds over 50 new biomes, YUNG's mods rebuild the caves, and Trek adds new structures to find. Pack a bag and go."
 		"Start with a Sakura Grove: pink trees, hard to miss."
@@ -143,6 +149,10 @@
 		"VoidShimmer Goo needs dragon's breath and end stone, and turns diamond blocks into Celestigem. Feed it ender pearls or chorus fruit."
 	]
 	quest.11A0A78AA30A62E9.title: "Celestigem"
+	quest.12A8588218EA23BF.quest_desc: [
+		"Steel and nickel make a Magnetic Coil. Steel can be crafted from iron and coal, or made in any steel machine you already have."
+	]
+	quest.12A8588218EA23BF.title: "Magnetic Coil"
 	quest.143B7D3A08400A05.quest_desc: [
 		"A Magnet Upgrade pulls drops into the bag; a Pickup Upgrade filters what it keeps."
 	]
@@ -283,6 +293,10 @@
 		"First up, a potluck. Cook something from every corner of the world, both kinds of duck included, and bring a cake."
 	]
 	quest.245EDE441027AE30.title: "Potluck"
+	quest.25714FDD7EE9FE3A.quest_desc: [
+		"Nickel item pipes pull from machines and push into the next one. The Oritech wrench turns pipe sides on and off."
+	]
+	quest.25714FDD7EE9FE3A.title: "Item Pipes"
 	quest.258129F83C6A3DD2.quest_desc: [
 		"The Arc Furnace is the giant of the workshop. It smelts whole batches at once, with lightning. Build one and look at it."
 	]
@@ -295,6 +309,11 @@
 		"The top backpack tier."
 	]
 	quest.267E3FB13FB1054A.title: "Netherite Bag"
+	quest.26FE6C4EA072CCF8.quest_desc: [
+		"Energetic Alloy: Conductive Alloy, gold and redstone."
+		"Dark Steel: iron, coal dust and obsidian. It makes strong tools and armour."
+	]
+	quest.26FE6C4EA072CCF8.title: "Better Alloys"
 	quest.27F8B46D63F574E5.quest_desc: [
 		"Mechanical Crafters chain together for recipes bigger than a crafting table."
 	]
@@ -351,6 +370,10 @@
 		"A farm that feeds your whole base. Plant inferium, coal, iron and diamond, and look at each one."
 	]
 	quest.2E94AB1EBC5E66CD.title: "Resource Farm"
+	quest.2EF8526F28E37951.quest_desc: [
+		"The Void Chassis is the body of every machine, and the Infinity Bimetal Gear makes it turn. Both need Grains of Infinity."
+	]
+	quest.2EF8526F28E37951.title: "Machine Parts"
 	quest.2FADD4BA5761F0FE.quest_desc: [
 		"Macaw's Furniture: chairs you can sit on, tables, desks and more."
 	]
@@ -404,6 +427,10 @@
 		"Universal Cables carry power, Mechanical Pipes carry fluids, and Logistical Transporters carry items. Use a Configurator to set which side of a machine does what."
 	]
 	quest.39E90B83FC491DB7.title: "Plumbing"
+	quest.3A1EF0034A73C276.quest_desc: [
+		"Oritech's alloy machine: iron and coal dust become steel, and gold and redstone become electrum. Electrum can also be crafted by hand to get started."
+	]
+	quest.3A1EF0034A73C276.title: "Foundry"
 	quest.3AE3C8E1FF03407D.quest_desc: [
 		"Macaw's Windows come with frames, shutters and curtains."
 	]
@@ -498,6 +525,11 @@
 		"Away from home? A Sleeping Bag lets you skip the night without moving your spawn point. Place one (any colour) and look at it."
 	]
 	quest.4452FAB2934A0B79.title: "Camp Out"
+	quest.46340C922D0A5027.quest_desc: [
+		"The Alloy Smelter melts up to three ingredients into an alloy. It also works as a powered furnace."
+		"Iron and copper make Conductive Alloy, and copper and redstone make Redstone Alloy."
+	]
+	quest.46340C922D0A5027.title: "The Alloy Smelter"
 	quest.46ACF650695F9B73.quest_desc: [
 		"Want nicer graphics? Press O to pick a shader pack and K to turn shaders on or off. They are off until you pick one."
 		"If the game gets slow, press K first, then set Render Distance to 8 in Video Settings."
@@ -521,6 +553,10 @@
 		"4x: the Chemical Injection Chamber, fed hydrogen chloride, makes shards."
 	]
 	quest.4931680A386A74D1.title: "4x"
+	quest.49399C6FC391F51D.quest_desc: [
+		"Energetic Alloy, an ender pearl and glowstone. The best alloy, used in the top-tier machines and the Staff of Travelling."
+	]
+	quest.49399C6FC391F51D.title: "Vibrant Alloy"
 	quest.494EA62956346237.quest_desc: [
 		"The Wireless Cooking Pot pulls ingredients from your Refined Storage network. Sneak + right-click any network block with it to link it, and keep it within range of a Wireless Transmitter."
 		"It still needs heat underneath and a little power for network access."
@@ -591,11 +627,19 @@
 		"Build a Drone: circuit boards, plastic and a pressure system all come together here. Program it and put it to work."
 	]
 	quest.50C159BA144D043E.title: "Drone"
+	quest.50E12F93B34F2C10.quest_desc: [
+		"Ender IO machines run on power. The Stirling Generator burns coal, wood or any furnace fuel to make it. Any other power from the pack works too."
+	]
+	quest.50E12F93B34F2C10.title: "Stirling Generator"
 	quest.517BE3C215C4553C.quest_desc: [
 		"Create machines run on rotation. Put a Water Wheel in flowing water and carry its rotation along Shafts to a machine."
 		"The Create department goes much further."
 	]
 	quest.517BE3C215C4553C.title: "First Spin"
+	quest.52E68D87D7ED712F.quest_desc: [
+		"Motors drive almost every Oritech machine. Each needs coils, nickel and steel."
+	]
+	quest.52E68D87D7ED712F.title: "Motors"
 	quest.535978004F702691.quest_desc: [
 		"A Flux Plug takes power in from whatever it touches, and a Flux Point gives it out, anywhere, even in another dimension."
 		"Open either one, make a network, and put both on the same network. Look at your Flux Point to finish."
@@ -623,6 +667,10 @@
 		"Importers pull items into the network from a chest or machine; Exporters push them out."
 	]
 	quest.55C7FE599C554330.title: "In and Out"
+	quest.562A432185943332.quest_desc: [
+		"Hold the Staff of Travelling and right-click to teleport where you look. Travel Anchors let you jump between them. Look at your Alloy Smelter and SAG Mill too."
+	]
+	quest.562A432185943332.title: "Ender Engineer"
 	quest.5638436090B31DDF.quest_desc: [
 		"A pneumatic Elevator lifts you up its column of frames on compressed air."
 	]
@@ -735,6 +783,10 @@
 		"The last goo, Shadowpulse, is made with things from the Deep Dark and turns netherite blocks into Eclipse Alloy. Feed it sculk."
 	]
 	quest.61A5D4FADA68EC32.title: "Eclipse Alloy"
+	quest.61CDC64962492188.quest_desc: [
+		"Burns furnace fuel to make power for your machines. Use Oritech's own energy pipes or any cable from the pack."
+	]
+	quest.61CDC64962492188.title: "Basic Generator"
 	quest.62F1D5EAD60176D5.quest_desc: [
 		"Storage parts go into disks. Step up from 1k to 4k and 16k."
 	]
@@ -748,6 +800,10 @@
 		"Heat a Thermopneumatic Processing Plant above 100 °C and feed it LPG and coal to make molten plastic. Cool that with a Heat Frame to get plastic sheets."
 	]
 	quest.649A56D7F48DE886.title: "Plastic"
+	quest.64DCF2A888617683.quest_desc: [
+		"A fast electric furnace. Its recipe takes silicon or a platinum ingot."
+	]
+	quest.64DCF2A888617683.title: "Powered Furnace"
 	quest.64ECC7043C829282.quest_desc: [
 		"Diamond backpacks have room for a lot more, and more upgrade slots."
 	]
@@ -796,6 +852,10 @@
 		"Create's logistics: a Packager boxes items into packages, Frogports send them along chain conveyors, and a Stock Ticker lets you order from your whole storage."
 	]
 	quest.6D9B18997C8CFF65.title: "Special Delivery"
+	quest.6DA4BEDF21B37545.quest_desc: [
+		"Power, grinding, alloys and smelting. Look at your generator, Pulverizer, Foundry and Powered Furnace. Next up are Oritech's bigger multiblocks, like the Assembler and the laser drills."
+	]
+	quest.6DA4BEDF21B37545.title: "Oritech Workshop"
 	quest.6DC0941682D3C9BE.quest_desc: [
 		"Curios adds accessory slots (back, belt, rings, charms and more). Open them with the Curios button in your inventory."
 		"Your backpack fits the back slot, which frees up your chest slot for armour. If you die, it goes back there when you open your grave."
@@ -818,6 +878,11 @@
 		"Powah's tiers go starter, basic, hardened, blazing, niotic, spirited, nitro. Reach hardened storage."
 	]
 	quest.708D0C24FCEC6B05.title: "Tier Up"
+	quest.71097C75753664B1.quest_desc: [
+		"Oritech runs on nickel, steel and electrum. Nickel ore from any mod works the same."
+		"Platinum is Oritech's own ore, deep underground in the Overworld and in the End. Old areas get it too, as you walk through them."
+	]
+	quest.71097C75753664B1.title: "Nickel and Platinum"
 	quest.71D34E571196FE3F.quest_desc: [
 		"Precision Mechanisms only come out of sequenced assembly: a line of deployers adding parts to one piece, step after step. Automate it and make 16."
 	]
@@ -853,10 +918,19 @@
 		"Anvils, stonecutters and other workbenches go on a stick too."
 	]
 	quest.76417F8A04AE3DC8.title: "Pocket Crafting"
+	quest.76436F31871D67F2.quest_desc: [
+		"Nearly every Ender IO machine needs Grains of Infinity. Light a fire on top of deepslate in the Overworld: when the fire goes out, the deepslate turns to cobblestone and sometimes drops grains."
+		"A fire on bedrock gives more. Later, a SAG Mill makes them from cobbled deepslate."
+	]
+	quest.76436F31871D67F2.title: "Grains of Infinity"
 	quest.76681B77431D9C3F.quest_desc: [
 		"The top of the ladder. One Supremium Essence is worth 256 Inferium, so you'll want a big farm. Diamond and netherite seeds need it."
 	]
 	quest.76681B77431D9C3F.title: "Supremium"
+	quest.7688BB7BC19C25CE.quest_desc: [
+		"Grinds ore into dust, for more ingots from each ore."
+	]
+	quest.7688BB7BC19C25CE.title: "Pulverizer"
 	quest.76F12B6496DA35EE.quest_desc: [
 		"A Portable Grid is a small storage system you carry. Put a storage disk in it and charge it."
 		"It fits in the Refined Storage slots in your Curios screen, and so does a Wireless Grid."
@@ -878,6 +952,10 @@
 		"The Gas-Burning Generator turns burnable gases like ethylene or hydrogen into steady power."
 	]
 	quest.7A3F4E2FC5F807B5.title: "Gas Burner"
+	quest.7A8AC75FD08AF52D.quest_desc: [
+		"Capacitors upgrade machines: put one in a machine's capacitor slot to make it faster. A Capacitor Bank stores power."
+	]
+	quest.7A8AC75FD08AF52D.title: "Capacitors"
 	quest.7B24CD3FCD2D4BFB.quest_desc: [
 		"Put two Elevators of the same colour straight above each other. Jump to go up a floor, sneak to go down."
 		"Any colour works, but this quest checks white ones. Dye them after."
@@ -891,6 +969,11 @@
 		"5x: dissolve ore into slurry, wash it, then crystallize it."
 	]
 	quest.7C341A3F99C6DA6C.title: "5x"
+	quest.7CC1D4C4C81C0979.quest_desc: [
+		"One conduit block can carry power, items, fluids and redstone side by side. Smelt Conduit Binder Composite to get the binder, then craft conduits with alloys."
+		"The Yeta Wrench sets which way each conduit sends things."
+	]
+	quest.7CC1D4C4C81C0979.title: "Conduits"
 	quest.7CF56DB40CE56A60.quest_desc: [
 		"Grow trees in a pot. Right-click a Bonsai Pot with dirt, then a sapling, then open it and put an axe in the tool slot."
 		"Put a hopper underneath to collect the wood. No axe, no harvest: the tree just stands there."

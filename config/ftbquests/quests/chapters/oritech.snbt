@@ -1,0 +1,310 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "oritech"
+	group: "3FBEA984C9FB0F67"
+	icon: {
+		id: "oritech:pulverizer_block"
+	}
+	id: "28D5A3AA520310DA"
+	images: [ ]
+	order_index: 13
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "oritech:platinum_ingot"
+			}
+			id: "71097C75753664B1"
+			rewards: [
+				{
+					id: "07C479BC9BA307A8"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					count: 4L
+					id: "7894A93A9589E265"
+					item: {
+						count: 1
+						id: "oritech:platinum_ingot"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "oritech:magnetic_coil"
+			}
+			id: "12A8588218EA23BF"
+			rewards: [
+				{
+					id: "4BFDA5F192FC9AA6"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					count: 4L
+					id: "26EEA1DE6D5E2010"
+					item: {
+						count: 1
+						id: "oritech:magnetic_coil"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "oritech:motor"
+			}
+			id: "52E68D87D7ED712F"
+			rewards: [
+				{
+					id: "4AC89F1F77C3C315"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					count: 2L
+					id: "3FC484CA698F22C4"
+					item: {
+						count: 1
+						id: "oritech:motor"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "oritech:basic_generator_block"
+			}
+			id: "61CDC64962492188"
+			rewards: [
+				{
+					count: 4
+					id: "5696AE67BB36B537"
+					item: {
+						count: 1
+						id: "minecraft:coal_block"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					id: "1E68403140C0353E"
+					item: {
+						count: 1
+						id: "oritech:basic_generator_block"
+					}
+					type: "item"
+				}
+				{
+					consume_items: false
+					count: 8L
+					id: "63667CE890CE8D8E"
+					item: {
+						count: 1
+						id: "oritech:energy_pipe"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: -1.25d
+		}
+		{
+			icon: {
+				id: "oritech:pulverizer_block"
+			}
+			id: "7688BB7BC19C25CE"
+			rewards: [
+				{
+					id: "79676B63A60D836A"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					id: "2E434294ECC87052"
+					item: {
+						count: 1
+						id: "oritech:pulverizer_block"
+					}
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: -1.25d
+		}
+		{
+			icon: {
+				id: "oritech:foundry_block"
+			}
+			id: "3A1EF0034A73C276"
+			rewards: [
+				{
+					id: "7735E957DC5572B6"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					id: "34E887C0F98DFFA6"
+					item: {
+						count: 1
+						id: "oritech:foundry_block"
+					}
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "oritech:powered_furnace_block"
+			}
+			id: "64DCF2A888617683"
+			rewards: [
+				{
+					id: "00B114797C4F6A5F"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					id: "243C00948354E718"
+					item: {
+						count: 1
+						id: "oritech:powered_furnace_block"
+					}
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 1.25d
+		}
+		{
+			icon: {
+				id: "oritech:item_pipe"
+			}
+			id: "25714FDD7EE9FE3A"
+			rewards: [
+				{
+					id: "7248659840DC474F"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					count: 8L
+					id: "1815EE21742ACA1C"
+					item: {
+						count: 1
+						id: "oritech:item_pipe"
+					}
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "44D6F885BD89DDAC"
+					item: {
+						count: 1
+						id: "oritech:wrench"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 1.25d
+		}
+		{
+			icon: {
+				id: "oritech:foundry_block"
+			}
+			id: "6DA4BEDF21B37545"
+			rewards: [
+				{
+					count: 4
+					id: "1443A2FC91D3C82C"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
+					id: "434867FC45787C4F"
+					type: "xp"
+					xp: 500
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					id: "4F566CCD0F53D7DB"
+					observation_type: "block"
+					observe_type: 0
+					timer: 0L
+					to_observe: "oritech:basic_generator_block"
+					type: "observation"
+				}
+				{
+					id: "6D82FC3E4229BC98"
+					observation_type: "block"
+					observe_type: 0
+					timer: 0L
+					to_observe: "oritech:pulverizer_block"
+					type: "observation"
+				}
+				{
+					id: "08102225AA43CFFC"
+					observation_type: "block"
+					observe_type: 0
+					timer: 0L
+					to_observe: "oritech:foundry_block"
+					type: "observation"
+				}
+				{
+					id: "1A5D52856B6BFEC5"
+					observation_type: "block"
+					observe_type: 0
+					timer: 0L
+					to_observe: "oritech:powered_furnace_block"
+					type: "observation"
+				}
+			]
+			x: 6.25d
+			y: 0.0d
+		}
+	]
+}
