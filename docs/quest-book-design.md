@@ -66,3 +66,8 @@ elevator (Building), portable grid (Storage), Data Center (Friendly Rivalry). Ex
 
 New chapter: Immersive Engineering. Added elsewhere: hopper botany pot (Getting Started), essence in pots (Mystical
 Agriculture), three Chipped quests (Building). Existing quests are unchanged.
+
+## Update for pack 1.18.x, pack 1.19.0 (2026-12-18)
+
+New chapter: Kitchen (Farmer's Delight, Cooking for Blockheads, Refined Delight). Added elsewhere: Flux Networks (Power),
+External Storage, Iron Chests and Sophisticated Storage (Storage). Existing quests are unchanged.

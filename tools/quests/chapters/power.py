@@ -1,4 +1,4 @@
-from model import Chapter, Quest, give, item, xp
+from model import Chapter, Quest, give, item, observe, xp
 
 P = "powah:"
 MG = "mekanismgenerators:"
@@ -72,6 +72,27 @@ CHAPTER = Chapter(
             shape="gear", size=1.5,
             description=["The Fusion Reactor Controller: the heart of Mekanism's end-game power."],
             tasks=[item(MG + "fusion_reactor_controller")], rewards=[give("minecraft:diamond", 4), xp(500)],
+        ),
+        Quest(
+            slug="flux_dust", title="Flux Dust", icon="fluxnetworks:flux_dust", x=0.0, y=3.25,
+            description=[
+                "Flux Networks sends power without cables. It all starts with Flux Dust.",
+                "Down at bedrock, leave one empty block above the bedrock and put obsidian on top. Drop redstone into the gap, then hit the obsidian. Later, a Flux Block can stand in for the bedrock.",
+            ],
+            tasks=[item("fluxnetworks:flux_dust", 32)], rewards=[xp(150)],
+        ),
+        Quest(
+            slug="flux_network", title="Power Without Wires", icon="fluxnetworks:flux_point", x=1.5, y=3.25,
+            description=[
+                "A Flux Plug takes power in from whatever it touches, and a Flux Point gives it out, anywhere, even in another dimension.",
+                "Open either one, make a network, and put both on the same network. Look at your Flux Point to finish.",
+            ],
+            tasks=[item("fluxnetworks:flux_plug"), observe("fluxnetworks:flux_point")], rewards=[xp(250)],
+        ),
+        Quest(
+            slug="flux_storage", title="Power in the Bank", icon="fluxnetworks:basic_flux_storage", x=3.0, y=3.25,
+            description=["Flux Storage holds spare power for the whole network, so nothing goes to waste overnight."],
+            tasks=[item("fluxnetworks:basic_flux_storage")], rewards=[xp(200)],
         ),
     ],
 )

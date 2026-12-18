@@ -116,5 +116,29 @@ CHAPTER = Chapter(
             ],
             tasks=[item(RS + "portable_grid")], rewards=[xp(150)],
         ),
+        Quest(
+            slug="external_storage", title="Old-School Chests", icon=RS + "external_storage", x=0.0, y=6.5,
+            description=[
+                "Like opening chests? Keep them. Put an External Storage on a chest, barrel or drawer and connect it to the network with cable.",
+                "The items stay in the real chest, so you can still open it, and the grid sees and uses them too. Look at your External Storage to finish.",
+            ],
+            tasks=[observe(RS + "external_storage")], rewards=[xp(150)],
+        ),
+        Quest(
+            slug="iron_chests", title="Bigger Chests", icon="ironchest:diamond_chest", x=1.5, y=6.5,
+            description=[
+                "Iron Chests adds bigger chests: copper, iron, gold, diamond, crystal and obsidian.",
+                "Upgrade items turn a chest you've already placed into the next size up, without emptying it.",
+            ],
+            tasks=[item("ironchest:iron_chest")], rewards=[xp(100)],
+        ),
+        Quest(
+            slug="sophisticated_chest", title="Sophisticated Storage", icon="sophisticatedstorage:chest", x=3.0, y=6.5,
+            description=[
+                "Chests and barrels with a sort button and upgrade slots, like the backpacks.",
+                "Tier upgrades make a placed one bigger, and upgrades like Magnet, Compacting and Smelting work just like in a backpack.",
+            ],
+            tasks=[item("sophisticatedstorage:chest"), item("sophisticatedstorage:upgrade_base")], rewards=[xp(150)],
+        ),
     ],
 )

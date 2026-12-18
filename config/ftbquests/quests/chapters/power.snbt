@@ -410,5 +410,92 @@
 			x: 6.5d
 			y: 1.5d
 		}
+		{
+			icon: {
+				id: "fluxnetworks:flux_dust"
+			}
+			id: "171FD4BF8DF20A88"
+			rewards: [
+				{
+					id: "6569C77CC5391E69"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					count: 32L
+					id: "67EF3B1DA1879212"
+					item: {
+						count: 1
+						id: "fluxnetworks:flux_dust"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 3.25d
+		}
+		{
+			icon: {
+				id: "fluxnetworks:flux_point"
+			}
+			id: "535978004F702691"
+			rewards: [
+				{
+					id: "0ED0BBA5131B6095"
+					type: "xp"
+					xp: 250
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					id: "643224FAD980EA2D"
+					item: {
+						count: 1
+						id: "fluxnetworks:flux_plug"
+					}
+					type: "item"
+				}
+				{
+					id: "2F3AA5CE38EE72D6"
+					observation_type: "block"
+					observe_type: 0
+					timer: 0L
+					to_observe: "fluxnetworks:flux_point"
+					type: "observation"
+				}
+			]
+			x: 1.5d
+			y: 3.25d
+		}
+		{
+			icon: {
+				id: "fluxnetworks:basic_flux_storage"
+			}
+			id: "79A136FBBA3D3067"
+			rewards: [
+				{
+					id: "15994C0435028DA3"
+					type: "xp"
+					xp: 200
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					id: "64D1B12D987BB93C"
+					item: {
+						count: 1
+						id: "fluxnetworks:basic_flux_storage"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 3.25d
+		}
 	]
 }

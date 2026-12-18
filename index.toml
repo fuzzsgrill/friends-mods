@@ -13,6 +13,10 @@ file = "config/ftbquests/quests/chapters/building.snbt"
 hash = "4946bddcd37c0e33c6169b4c08e395a6d455a81f9888fbd8d0df48b659d1908b"
 
 [[files]]
+file = "config/ftbquests/quests/chapters/cooking.snbt"
+hash = "a56ed5de939d10fa93eb3e9f657cad989036d2b6bcd737e66c79e4f572264097"
+
+[[files]]
 file = "config/ftbquests/quests/chapters/create.snbt"
 hash = "dbb52effb5622b1790e65dc2142285f3960c0ec91f9e412862792e7c759e97ef"
 
@@ -54,11 +58,11 @@ hash = "48cafb2dbbc99be864ea6cedb385bfb8d0a2c82c64305315d4465903cbe564ff"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/power.snbt"
-hash = "932be15807aedd5aaa1b47e9a2a0f956ac43658e3b32f44c211661fe2659f963"
+hash = "4bac6cc5c032137c5a8810707e29952def72d57c125b609a13f433b80f86e6c8"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/storage.snbt"
-hash = "f715c3fb0555e140cacdd58fbf6fd80e23d78cd9885d9ae647088e17284c4fc9"
+hash = "40819749316967aae730dfc3b13da2abf04495264e0d86b8c04a199da64b89f5"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/welcome.snbt"
@@ -70,7 +74,7 @@ hash = "903db747e1b9fd04821aaa64e3b823beebc6015a51d437f287fd1646b2ba45b9"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "8a84c613a2c9d5606c62bd0e734c8c156bcba94f441ba7521df6cff4c2346d5a"
+hash = "587e7a504bb5e7d7e88cce8d86ce06f00e3cdd442c6ffd289a42d9423278318e"
 
 [[files]]
 file = "config/gravestone-server.toml"

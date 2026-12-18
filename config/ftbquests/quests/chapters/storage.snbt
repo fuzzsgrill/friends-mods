@@ -631,5 +631,91 @@
 			x: 4.5d
 			y: 1.5d
 		}
+		{
+			icon: {
+				id: "refinedstorage:external_storage"
+			}
+			id: "5664B11A68891104"
+			rewards: [
+				{
+					id: "661EC78DADE03294"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					id: "6E0BA4F6C52D5D75"
+					observation_type: "block"
+					observe_type: 0
+					timer: 0L
+					to_observe: "refinedstorage:external_storage"
+					type: "observation"
+				}
+			]
+			x: 0.0d
+			y: 6.5d
+		}
+		{
+			icon: {
+				id: "ironchest:diamond_chest"
+			}
+			id: "5645E9AD82B08F80"
+			rewards: [
+				{
+					id: "12D7C71A9EC04244"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					id: "4A8C0C17FED0B0DC"
+					item: {
+						count: 1
+						id: "ironchest:iron_chest"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 6.5d
+		}
+		{
+			icon: {
+				id: "sophisticatedstorage:chest"
+			}
+			id: "48F306C119AD6027"
+			rewards: [
+				{
+					id: "55E7DCCAA8375497"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					id: "0446F4979DCF30EC"
+					item: {
+						count: 1
+						id: "sophisticatedstorage:chest"
+					}
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "3AA045A82008348F"
+					item: {
+						count: 1
+						id: "sophisticatedstorage:upgrade_base"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 6.5d
+		}
 	]
 }

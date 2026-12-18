@@ -7,6 +7,7 @@
 	chapter.3CF25D4862A87800.title: "Immersive Engineering"
 	chapter.4561A0E1EB6B80D0.title: "Friendly Rivalry"
 	chapter.45839B15E5E9C196.title: "Power"
+	chapter.4DA1D69F0D2C0BA1.title: "Kitchen"
 	chapter.520C1C9487CC441D.title: "Nature \\& Exploration"
 	chapter.52F0FA3434F1ED4D.title: "Welcome"
 	chapter.6029FF385E809A5F.title: "Storage \\& Logistics"
@@ -45,6 +46,10 @@
 		"A network that crafts for you: look at your Controller and an Autocrafter on it, and bring an Autocrafting Monitor to watch the jobs."
 	]
 	quest.04805A7CA19E57C1.title: "Autocrafting"
+	quest.04E53DE225F4D452.quest_desc: [
+		"Counters, cabinets and fridges hold ingredients. Ovens cook, and a Sink gives endless water. Put them next to each other and the Cooking Table uses all of them."
+	]
+	quest.04E53DE225F4D452.title: "Fitted Kitchen"
 	quest.04E849A82DF5E2D7.quest_desc: [
 		"Macaw's mods add hundreds of building blocks in every wood and stone: doors, windows, roofs, furniture, bridges and paths."
 		"Browse them in JEI by typing the mod name (for example @macaw). Start with a better front door."
@@ -64,6 +69,10 @@
 		"Start with a Sakura Grove: pink trees, hard to miss."
 	]
 	quest.06B0D4D0FC706467.title: "A Bigger World"
+	quest.06C4D7974623F55A.quest_desc: [
+		"Cook eggs in a furnace, smoker or campfire, then put two fried eggs and bread together."
+	]
+	quest.06C4D7974623F55A.title: "Breakfast"
 	quest.0729C31CE41B9463.quest_desc: [
 		"Farms and machines pause when nobody is within about 110 blocks of them. That keeps the server fast."
 		"Nothing is lost: they carry on when someone comes back. Build the farms you use most near where you spend your time."
@@ -158,6 +167,10 @@
 		"If you can't beat them, join them. Make the whole bear outfit out of brown wool."
 	]
 	quest.15A3E2509D65C342.title: "Bear Onesie"
+	quest.1612AE96E12B520B.quest_desc: [
+		"Raw beef, a carrot and a potato in the pot, with bowls in the side slot. Meals fill you up for much longer than plain food."
+	]
+	quest.1612AE96E12B520B.title: "Beef Stew"
 	quest.163FC03AA20673DA.quest_desc: [
 		"Power here travels through real wires. Put a connector on each machine, then use a wire coil on one connector and then the other."
 		"Don't touch a bare wire while it's carrying power. It hurts."
@@ -167,6 +180,11 @@
 		"An Item Trash Can deletes whatever goes in it. Pipe junk into it, or use its filter to delete only what you don't want."
 	]
 	quest.169E91860C8629AA.title: "Take Out the Trash"
+	quest.171FD4BF8DF20A88.quest_desc: [
+		"Flux Networks sends power without cables. It all starts with Flux Dust."
+		"Down at bedrock, leave one empty block above the bedrock and put obsidian on top. Drop redstone into the gap, then hit the obsidian. Later, a Flux Block can stand in for the bedrock."
+	]
+	quest.171FD4BF8DF20A88.title: "Flux Dust"
 	quest.18C489C15B5208DC.quest_desc: [
 		"Seeds are made at an Infusion Altar with 8 Infusion Pedestals around it. Place the altar and it shows you where the pedestals go."
 	]
@@ -476,10 +494,25 @@
 		"The Loot Fabricator turns mob predictions into real drops, and you choose which one. It needs FE, and a netherite ingot to craft."
 	]
 	quest.47854489C0F742D9.title: "Loot Fabricator"
+	quest.484350EAE1A55EF0.quest_desc: [
+		"A Cooking Table shows every dish you can make from what's in its connected kitchen, and makes it in one click."
+		"Its recipe needs the Crafting Book: the cookbook with a crafting table and diamonds."
+	]
+	quest.484350EAE1A55EF0.title: "Cooking Table"
+	quest.48F306C119AD6027.quest_desc: [
+		"Chests and barrels with a sort button and upgrade slots, like the backpacks."
+		"Tier upgrades make a placed one bigger, and upgrades like Magnet, Compacting and Smelting work just like in a backpack."
+	]
+	quest.48F306C119AD6027.title: "Sophisticated Storage"
 	quest.4931680A386A74D1.quest_desc: [
 		"4x: the Chemical Injection Chamber, fed hydrogen chloride, makes shards."
 	]
 	quest.4931680A386A74D1.title: "4x"
+	quest.494EA62956346237.quest_desc: [
+		"The Wireless Cooking Pot pulls ingredients from your Refined Storage network. Sneak + right-click any network block with it to link it, and keep it within range of a Wireless Transmitter."
+		"It still needs heat underneath and a little power for network access."
+	]
+	quest.494EA62956346237.title: "Pot on the Network"
 	quest.4B63953B8D17C515.quest_desc: [
 		"Immersive Engineering is about big machines you build block by block. The Engineer's Manual (a book and a lever) shows how to build every one."
 		"You also need an Engineer's Hammer. Hitting a finished structure with it turns it into a machine."
@@ -545,6 +578,11 @@
 		"The Create department goes much further."
 	]
 	quest.517BE3C215C4553C.title: "First Spin"
+	quest.535978004F702691.quest_desc: [
+		"A Flux Plug takes power in from whatever it touches, and a Flux Point gives it out, anywhere, even in another dimension."
+		"Open either one, make a network, and put both on the same network. Look at your Flux Point to finish."
+	]
+	quest.535978004F702691.title: "Power Without Wires"
 	quest.53EBD8E8C36FC36E.quest_desc: [
 		"Prosperity Shards have no crop, but XyCraft's Extractor can make them forever. Mine a Prosperity Ore block with Silk Touch and place it with water touching it."
 		"Put the Extractor against the ore and a chest behind the Extractor. It makes 1 shard a minute and never uses up the ore."
@@ -571,6 +609,16 @@
 		"A pneumatic Elevator lifts you up its column of frames on compressed air."
 	]
 	quest.5638436090B31DDF.title: "Going Up"
+	quest.5645E9AD82B08F80.quest_desc: [
+		"Iron Chests adds bigger chests: copper, iron, gold, diamond, crystal and obsidian."
+		"Upgrade items turn a chest you've already placed into the next size up, without emptying it."
+	]
+	quest.5645E9AD82B08F80.title: "Bigger Chests"
+	quest.5664B11A68891104.quest_desc: [
+		"Like opening chests? Keep them. Put an External Storage on a chest, barrel or drawer and connect it to the network with cable."
+		"The items stay in the real chest, so you can still open it, and the grid sees and uses them too. Look at your External Storage to finish."
+	]
+	quest.5664B11A68891104.title: "Old-School Chests"
 	quest.56AE4B8460C05622.quest_desc: [
 		"Backpacks upgrade in place, contents and all: craft one into the next tier. Iron is the first big jump."
 	]
@@ -592,6 +640,10 @@
 		"A Compacting Drawer turns nuggets, ingots and blocks into each other for you. Put in one kind and take out another."
 	]
 	quest.58CDFCD95E1B8DD0.title: "Squash It"
+	quest.58F676DD8D640FBF.quest_desc: [
+		"Cooking for Blockheads turns your kitchen into one big crafting table. Start by smelting a book: it becomes a cookbook that lists recipes."
+	]
+	quest.58F676DD8D640FBF.title: "A Cookbook"
 	quest.5916EBB89A16BA8D.quest_desc: [
 		"Compressed iron is PneumaticCraft's basic metal. Blow up iron ingots with TNT for your first batch (some are lost), then press it properly in a Pressure Chamber."
 	]
@@ -605,6 +657,10 @@
 		"Craft Primogel Goo, place it and feed it sugar or rotten flesh to wake it up."
 	]
 	quest.5A1F34D0B73C1FA3.title: "Goo"
+	quest.5A901DA9B7423602.quest_desc: [
+		"A kitchen and a garden to feed it. Look at your Cooking Table and a Cooking Pot, and at each of the new crops growing."
+	]
+	quest.5A901DA9B7423602.title: "Master Chef"
 	quest.5A991076CCD76404.quest_desc: [
 		"The Amadron Tablet trades with an online shop. Drones pick up your payment and drop off your order."
 	]
@@ -630,6 +686,11 @@
 		"Dynamic Trees drop seeds for their own kind. Collect seeds from four different trees and start a tree farm."
 	]
 	quest.5C95C593CE83B6B5.title: "Branch Out"
+	quest.5D074B289401A5D8.quest_desc: [
+		"Cabbage, tomato, onion and rice. They start out as wild plants that only grow in places nobody had visited before Farmer's Delight was added, so explore somewhere new."
+		"Zombies sometimes drop onions, and villages can have seeds in their chests. Rice grows in shallow water."
+	]
+	quest.5D074B289401A5D8.title: "New Crops"
 	quest.5D16D1CF0EEA46DF.quest_desc: [
 		"Once your cub has grown up, right-click it with a saddle or bear armor to open its gear screen. Bear armor upgrades from leather all the way to netherite."
 	]
@@ -743,10 +804,20 @@
 		"Precision Mechanisms only come out of sequenced assembly: a line of deployers adding parts to one piece, step after step. Automate it and make 16."
 	]
 	quest.71D34E571196FE3F.title: "Precision"
+	quest.7232FF0BC565BCDE.quest_desc: [
+		"Farmer's Delight is all about cooking. A knife and a Cutting Board are where it begins."
+		"Put food on the board and use the knife on it to cut it up. Killing animals with a knife gets you extra drops."
+	]
+	quest.7232FF0BC565BCDE.title: "Chop Chop"
 	quest.72630A9AFAEB4857.quest_desc: [
 		"Chipped adds thousands of looks for ordinary blocks. Put stone, cobblestone or deepslate in a Mason Table and pick the one you like."
 	]
 	quest.72630A9AFAEB4857.title: "Chip Away"
+	quest.727E0F1FA976B21F.quest_desc: [
+		"The Cooking Pot makes meals from several ingredients at once. It needs heat underneath: a campfire, a Stove or a fire."
+		"Create: Central Kitchen lets Create's machines fill and run cooking pots too, once you want to automate it."
+	]
+	quest.727E0F1FA976B21F.title: "The Cooking Pot"
 	quest.7363EA98882E9077.quest_desc: [
 		"Iron Furnaces' Million Furnace. Pool every furnace upgrade you've got."
 	]
@@ -773,6 +844,10 @@
 		"It fits in the Refined Storage slots in your Curios screen, and so does a Wireless Grid."
 	]
 	quest.76F12B6496DA35EE.title: "Pocket Storage"
+	quest.79A136FBBA3D3067.quest_desc: [
+		"Flux Storage holds spare power for the whole network, so nothing goes to waste overnight."
+	]
+	quest.79A136FBBA3D3067.title: "Power in the Bank"
 	quest.79AFC99CFE6AC4CB.quest_desc: [
 		"A Master Infusion Crystal never wears out. Craft it once and you're set."
 	]

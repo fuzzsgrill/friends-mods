@@ -1,0 +1,381 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "cooking"
+	group: "3FBEA984C9FB0F67"
+	icon: {
+		id: "farmersdelight:cooking_pot"
+	}
+	id: "4DA1D69F0D2C0BA1"
+	images: [ ]
+	order_index: 11
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "farmersdelight:flint_knife"
+			}
+			id: "7232FF0BC565BCDE"
+			rewards: [
+				{
+					id: "72A9A72FC996D448"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					id: "4DFFA6804123E568"
+					item: {
+						count: 1
+						id: "farmersdelight:flint_knife"
+					}
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "5F38D9F9137D18F9"
+					item: {
+						count: 1
+						id: "farmersdelight:cutting_board"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "farmersdelight:cooking_pot"
+			}
+			id: "727E0F1FA976B21F"
+			rewards: [
+				{
+					count: 8
+					id: "3D43398BA169A973"
+					item: {
+						count: 1
+						id: "minecraft:bowl"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					id: "159CCA24F27E0B88"
+					item: {
+						count: 1
+						id: "farmersdelight:cooking_pot"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "farmersdelight:beef_stew"
+			}
+			id: "1612AE96E12B520B"
+			rewards: [
+				{
+					id: "296FAA26BC19F464"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					count: 4L
+					id: "7D65E6646ED7F063"
+					item: {
+						count: 1
+						id: "farmersdelight:beef_stew"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: -1.0d
+		}
+		{
+			icon: {
+				id: "farmersdelight:egg_sandwich"
+			}
+			id: "06C4D7974623F55A"
+			rewards: [
+				{
+					id: "64E55C4D711FB0D2"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					count: 2L
+					id: "29D6FF27E940B2E3"
+					item: {
+						count: 1
+						id: "farmersdelight:egg_sandwich"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 1.0d
+		}
+		{
+			icon: {
+				id: "farmersdelight:tomato"
+			}
+			id: "5D074B289401A5D8"
+			rewards: [
+				{
+					count: 16
+					id: "1BC15528B8BCA701"
+					item: {
+						count: 1
+						id: "minecraft:bone_meal"
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					id: "2BD557EF067F9E08"
+					item: {
+						count: 1
+						id: "farmersdelight:cabbage"
+					}
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "401710729A357585"
+					item: {
+						count: 1
+						id: "farmersdelight:tomato"
+					}
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "520135FD0F815D98"
+					item: {
+						count: 1
+						id: "farmersdelight:onion"
+					}
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "5355E96FC0E66DB0"
+					item: {
+						count: 1
+						id: "farmersdelight:rice"
+					}
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			icon: {
+				id: "cookingforblockheads:recipe_book"
+			}
+			id: "58F676DD8D640FBF"
+			rewards: [
+				{
+					id: "425DF74698CB6F18"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					id: "3EFF34C6C1DDC8BB"
+					item: {
+						count: 1
+						id: "cookingforblockheads:recipe_book"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 2.5d
+		}
+		{
+			icon: {
+				id: "cookingforblockheads:cooking_table"
+			}
+			id: "484350EAE1A55EF0"
+			rewards: [
+				{
+					id: "1DBBE25D9C0C0CB4"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					id: "06124AB73D8099E8"
+					item: {
+						count: 1
+						id: "cookingforblockheads:cooking_table"
+					}
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 2.5d
+		}
+		{
+			icon: {
+				id: "cookingforblockheads:counter"
+			}
+			id: "04E53DE225F4D452"
+			rewards: [
+				{
+					id: "741DEFFCFF2731D2"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					count: 2L
+					id: "57CE1CF8156A6001"
+					item: {
+						count: 1
+						id: "cookingforblockheads:counter"
+					}
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "03573D1D0E5139FF"
+					item: {
+						count: 1
+						id: "cookingforblockheads:sink"
+					}
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 2.5d
+		}
+		{
+			icon: {
+				id: "refineddelight:wireless_cooking_pot"
+			}
+			id: "494EA62956346237"
+			rewards: [
+				{
+					id: "3FC981010CC48935"
+					type: "xp"
+					xp: 250
+				}
+			]
+			tasks: [
+				{
+					consume_items: false
+					id: "59D4F1F1CA4BF7C8"
+					item: {
+						count: 1
+						id: "refineddelight:wireless_cooking_pot"
+					}
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 2.5d
+		}
+		{
+			icon: {
+				id: "cookingforblockheads:cooking_table"
+			}
+			id: "5A901DA9B7423602"
+			rewards: [
+				{
+					count: 4
+					id: "1DA1FCB28E54D049"
+					item: {
+						count: 1
+						id: "minecraft:diamond"
+					}
+					type: "item"
+				}
+				{
+					id: "3245288DA79A6E25"
+					type: "xp"
+					xp: 500
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					id: "3C59213DD07CEBA4"
+					observation_type: "block"
+					observe_type: 0
+					timer: 0L
+					to_observe: "cookingforblockheads:cooking_table"
+					type: "observation"
+				}
+				{
+					id: "02916C6997199F75"
+					observation_type: "block"
+					observe_type: 0
+					timer: 0L
+					to_observe: "farmersdelight:cooking_pot"
+					type: "observation"
+				}
+				{
+					id: "1EDA70013B605C3E"
+					observation_type: "block"
+					observe_type: 0
+					timer: 0L
+					to_observe: "farmersdelight:cabbages"
+					type: "observation"
+				}
+				{
+					id: "3FD52AD4397E6BAA"
+					observation_type: "block"
+					observe_type: 0
+					timer: 0L
+					to_observe: "farmersdelight:tomatoes"
+					type: "observation"
+				}
+				{
+					id: "2648ACF18BD831E3"
+					observation_type: "block"
+					observe_type: 0
+					timer: 0L
+					to_observe: "farmersdelight:onions"
+					type: "observation"
+				}
+				{
+					id: "0078AA580D51DE75"
+					observation_type: "block"
+					observe_type: 0
+					timer: 0L
+					to_observe: "farmersdelight:rice"
+					type: "observation"
+				}
+			]
+			x: 6.5d
+			y: 1.25d
+		}
+	]
+}
