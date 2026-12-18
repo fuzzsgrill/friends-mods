@@ -65,7 +65,8 @@ Pack tweaks:
 - Don't add the "Dynamic Lights" datapack mod back: it used about 20% of the server's tick time. LambDynamicLights
   does the same thing on the player's PC. Sodium Dynamic Lights is not used because it needs Sodium Options API,
   which Reese's Sodium Options lists as incompatible.
-- The server runs with `SIMULATION_DISTANCE: "7"` (set in `docker-compose.yml` on the server).
+- The server runs with `SIMULATION_DISTANCE: "7"` and `SPAWN_PROTECTION: "0"` (set in `docker-compose.yml` on the
+  server). Spawn protection stopped non-op players building within 16 blocks of spawn, where a base is.
 - Gravestone x Curios API Compat (with BaguetteLib, both server only) puts Curios items, such as a worn backpack, back
   in their slots when a grave is broken. Without it they land in the normal inventory.
 - `config/almostunified/unification/materials.json`: Almost Unified (with AU: Immersive Engineering) makes duplicate metals
