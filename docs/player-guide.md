@@ -225,6 +225,9 @@ Oh The Biomes We've Gone work too.
 | **Chipped** benches | Thousands of looks for ordinary blocks. Each bench handles one kind: Mason Table for stone, Carpenters Table for wood, Glassblower for glass |
 | **Immersive Engineering** | Start with the Engineer's Manual: a book and a lever. Its silver and nickel ores are only in land nobody had visited before 17 December 2026 |
 | **Duplicate ores** | Some metals have two kinds of ore, like lead, uranium and aluminum. Mine either: they drop the same thing, and every recipe treats them the same |
+| **Flux Networks** | Wireless power. A **Flux Plug** takes power in, a **Flux Point** gives it out, anywhere, even in another dimension. Link them to the same network in their menu. Flux Dust comes from redstone, obsidian and bedrock (JEI shows how) |
+| **Farmer's Delight** | Cooking Pot (over a campfire or other heat), Cutting Board and new crops. Create: Central Kitchen lets Create machines do the cooking, and Refined Delight connects it to Refined Storage |
+| **Cooking for Blockheads** | A Cooking Table shows every dish you can make from what's in nearby kitchen blocks and fridges |
 
 If a key does nothing, look for a clash in **Options → Controls → Key Binds**.
 

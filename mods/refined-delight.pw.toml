@@ -1,0 +1,13 @@
+name = "Refined Delight"
+filename = "refineddelight-1.1.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/miDxlw4U/versions/lI2sAXer/refineddelight-1.1.0.jar"
+hash-format = "sha512"
+hash = "63fa4eadaed3f12d7e0d03a5f3d2ee926c06835b00aeb3a82d7df10cef4759ba05ae6a13bae1ef857b9f6a3e54379cff31a5504f66524880bf23ff6603d03106"
+
+[update]
+[update.modrinth]
+mod-id = "miDxlw4U"
+version = "lI2sAXer"
