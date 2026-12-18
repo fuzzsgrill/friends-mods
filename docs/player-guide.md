@@ -228,6 +228,7 @@ Oh The Biomes We've Gone work too.
 | **Flux Networks** | Wireless power. A **Flux Plug** takes power in, a **Flux Point** gives it out, anywhere, even in another dimension. Link them to the same network in their menu. Flux Dust comes from redstone, obsidian and bedrock (JEI shows how) |
 | **Farmer's Delight** | Cooking Pot (over a campfire or other heat), Cutting Board and new crops. Create: Central Kitchen lets Create machines do the cooking, and Refined Delight connects it to Refined Storage |
 | **Cooking for Blockheads** | A Cooking Table shows every dish you can make from what's in nearby kitchen blocks and fridges |
+| **Chests in Refined Storage** | Put an **External Storage** on a chest (or barrel, drawer or backpack-free container) and connect it to the network with cable. The items stay in the real chest, so you can still open it, and the grid sees and uses them too. Its menu lets a chest take only certain items and have higher priority than disks, so the network fills your chests first |
 
 If a key does nothing, look for a clash in **Options → Controls → Key Binds**.
 
