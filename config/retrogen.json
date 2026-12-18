@@ -1,0 +1,23 @@
+{
+  "enabled": true,
+  "generateOres": true,
+  "generateStructures": false,
+  "adaptStructuresToExistingTerrain": false,
+  "maxOperationsPerTick": 2,
+  "maxMillisPerTick": 4,
+  "structureReferenceRadius": 8,
+  "maxTerrainShift": 96,
+  "maxTerrainSampleSpread": 32,
+  "maxInhabitedTimeTicks": 72000,
+  "automaticNamespaces": [],
+  "excludedNamespaces": ["minecraft", "retrogen"],
+  "includePlacedFeatures": [
+    "xycraft_world:ore_aluminum", "xycraft_world:ore_kivi",
+    "xycraft_world:ore_xy_blue", "xycraft_world:ore_xy_dark", "xycraft_world:ore_xy_green", "xycraft_world:ore_xy_light", "xycraft_world:ore_xy_red",
+    "mysticalagriculture:inferium_ore", "mysticalagriculture:prosperity_ore", "mysticalagriculture:soulstone",
+    "immersiveengineering:silver", "immersiveengineering:nickel", "immersiveengineering:deep_nickel"
+  ],
+  "excludePlacedFeatures": [],
+  "includeStructures": [],
+  "excludeStructures": []
+}
