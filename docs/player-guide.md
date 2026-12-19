@@ -236,6 +236,8 @@ Oh The Biomes We've Gone work too.
 | **Lilypad of Fertility** | From Reliquary. Place it on water among your crops and everything nearby grows faster; the closer, the faster, and several lilypads stack. Made from a lily pad and 3 Fertile Essence (rib bone, catalyzing gland, slime pearl and green dye, all mob drops) |
 | **Farming for Blockheads fertilizers** | Red Fertilizer speeds up growth, Green gives more crops, Yellow stops trampling. Use them on farmland. The Market block sells seeds and saplings for emeralds |
 | **Mob Grinding Utils** | Parts for mob farms: Fans push mobs along, Spikes and the Mob Masher kill them, the Absorption Hopper picks up drops and XP, and the XP can be stored as a fluid in a tank |
+| **Right-click harvest** | Right-click a fully grown crop to pick it; it replants itself. From FTB Ultimine |
+| **Ultimine** | Hold the **`** key (top left, under Esc) while mining to break up to 64 matching blocks at once, like a whole ore vein or tree. You need a tool in your hand, and it costs hunger. Hold it while right-clicking crops to harvest a whole field, or with a hoe, axe or shovel to till, strip or make paths in bulk. Sneak while holding it to pick a shape |
 
 If a key does nothing, look for a clash in **Options → Controls → Key Binds**.
 

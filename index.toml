@@ -85,6 +85,10 @@ file = "config/ftbquests/quests/lang/en_us.snbt"
 hash = "f0fedfc80366e4afead225476c5a44aad9d9a65851818584787c01ed162056c0"
 
 [[files]]
+file = "config/ftbultimine-server.snbt"
+hash = "201055ed7ddc7aa20e225404bb6c1405e0e4adc3f23197fc6c2e03b911e1fc18"
+
+[[files]]
 file = "config/gravestone-server.toml"
 hash = "988716181a7da42501e3a2cb300914062658d0b62744b631c852bb0cd9509429"
 
@@ -336,6 +340,11 @@ metafile = true
 [[files]]
 file = "mods/ftb-teams-forge.pw.toml"
 hash = "d1665d3000a0857df2d4ea5d3b3a6c5e2b0a60b0c83f8c0f30f05b5305b1878f"
+metafile = true
+
+[[files]]
+file = "mods/ftb-ultimine-forge.pw.toml"
+hash = "50002e4863112fe8eca89cf23247453639dc1f5d4d237aeaa37253a22e6f4c8b"
 metafile = true
 
 [[files]]
