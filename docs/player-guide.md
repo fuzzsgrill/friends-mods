@@ -238,6 +238,7 @@ Oh The Biomes We've Gone work too.
 | **Mob Grinding Utils** | Parts for mob farms: Fans push mobs along, Spikes and the Mob Masher kill them, the Absorption Hopper picks up drops and XP, and the XP can be stored as a fluid in a tank |
 | **Right-click harvest** | Right-click a fully grown crop to pick it; it replants itself. From FTB Ultimine |
 | **Ultimine** | Hold the **`** key (top left, under Esc) while mining to break up to 64 matching blocks at once, like a whole ore vein or tree. You need a tool in your hand, and it costs hunger. Hold it while right-clicking crops to harvest a whole field, or with a hoe, axe or shovel to till, strip or make paths in bulk. Sneak while holding it to pick a shape |
+| **Pipez** | Simple pipes for items, fluids, power and gas, plus a Universal Pipe for all of them. Pipes do nothing until you sneak + right-click the side touching a chest or machine with the Pipez Wrench to make it pull. Upgrades make them faster and add filters |
 
 If a key does nothing, look for a clash in **Options → Controls → Key Binds**.
 
