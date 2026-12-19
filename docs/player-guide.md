@@ -233,6 +233,8 @@ Oh The Biomes We've Gone work too.
 | **Modular Routers** | One small block that moves items, fluids and power, depending on the modules you put in it: pull from a chest, send to another, break or place blocks, and more. Upgrades make it faster |
 | **Ender IO** | Machines powered by FE. The **Alloy Smelter** makes alloys like Electrical Steel and Energetic Alloy (it also works as a furnace). Conduits carry items, fluids and power in one block |
 | **Oritech** | A big tech mod with animated machines: pulverizer, foundry (alloys), laser drills, and more. It adds nickel and platinum ore; platinum only comes from Oritech, and old areas get it through Retrogen |
+| **Lilypad of Fertility** | From Reliquary. Place it on water among your crops and everything nearby grows faster; the closer, the faster, and several lilypads stack. Made from a lily pad and 3 Fertile Essence (rib bone, catalyzing gland, slime pearl and green dye, all mob drops) |
+| **Farming for Blockheads fertilizers** | Red Fertilizer speeds up growth, Green gives more crops, Yellow stops trampling. Use them on farmland. The Market block sells seeds and saplings for emeralds |
 
 If a key does nothing, look for a clash in **Options → Controls → Key Binds**.
 
