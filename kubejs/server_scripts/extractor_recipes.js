@@ -1,5 +1,5 @@
 // XyCraft's Extractor has no recipes for ores. This lets it pull Prosperity Shards from a Prosperity Ore
-// block that has water touching it. The ore is not used up. 1200 ticks = 60 seconds per shard.
+// block that has water beside it (N/S/E/W; the Extractor ignores water above or below the ore). The ore is not used up. 1200 ticks = 60 seconds per shard.
 
 const PROSPERITY_TICKS = 1200
 

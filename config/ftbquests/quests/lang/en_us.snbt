@@ -646,7 +646,7 @@
 	]
 	quest.535978004F702691.title: "Power Without Wires"
 	quest.53EBD8E8C36FC36E.quest_desc: [
-		"Prosperity Shards have no crop, but XyCraft's Extractor can make them forever. Mine a Prosperity Ore block with Silk Touch and place it with water touching it."
+		"Prosperity Shards have no crop, but XyCraft's Extractor can make them forever. Mine a Prosperity Ore block with Silk Touch and place it with water next to one of its sides. Water under or over the ore does not count."
 		"Put the Extractor against the ore and a chest behind the Extractor. It makes 1 shard a minute and never uses up the ore."
 		"Its aluminum and kivi are below Y 60, also only in new land. Look at your Extractor to finish."
 	]

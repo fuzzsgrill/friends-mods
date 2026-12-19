@@ -82,7 +82,7 @@ hash = "903db747e1b9fd04821aaa64e3b823beebc6015a51d437f287fd1646b2ba45b9"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "31679c53e6ca5dcae5eb14ef7d6f070bc7f4c983612cf6102ead9bf35ea48b2e"
+hash = "f0fedfc80366e4afead225476c5a44aad9d9a65851818584787c01ed162056c0"
 
 [[files]]
 file = "config/gravestone-server.toml"
@@ -110,7 +110,7 @@ hash = "812215a65528eb152942259b1638bdfacf0af26036fd50cc6af62fed4aee4d51"
 
 [[files]]
 file = "kubejs/server_scripts/extractor_recipes.js"
-hash = "9df229e095d3227c0c2e0c88880987d8b3d43a54fca206d62a2eccac037cb759"
+hash = "c705faf010a134e3f6eed2dc4a7e13d9de93fcac5c34a3a5448a59ed2a0593b9"
 
 [[files]]
 file = "kubejs/server_scripts/fix_invisible_pets.js"

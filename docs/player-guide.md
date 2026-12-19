@@ -176,7 +176,7 @@ Mystical Agriculture has no prosperity crop, but XyCraft's **Extractor** can mak
 
 1. Mine a **Prosperity Ore** block with Silk Touch (below Y 24).
 2. Craft an **Extractor**. Its aluminum and kivi come from ores below Y 60.
-3. Place the ore with water touching it, the Extractor against the ore, and a chest behind the Extractor.
+3. Place the ore with water next to one of its sides (water under or over it does not count), the Extractor against the ore, and a chest behind the Extractor.
 
 It makes 1 shard a minute and never uses up the ore. All of these ores are only in land nobody had visited
 before they were added, so explore somewhere new.

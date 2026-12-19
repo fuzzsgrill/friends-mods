@@ -57,7 +57,7 @@ CHAPTER = Chapter(
         Quest(
             slug="extractor", title="Endless Shards", icon="xycraft_machines:extractor", x=6.0, y=1.0,
             description=[
-                "Prosperity Shards have no crop, but XyCraft's Extractor can make them forever. Mine a Prosperity Ore block with Silk Touch and place it with water touching it.",
+                "Prosperity Shards have no crop, but XyCraft's Extractor can make them forever. Mine a Prosperity Ore block with Silk Touch and place it with water next to one of its sides. Water under or over the ore does not count.",
                 "Put the Extractor against the ore and a chest behind the Extractor. It makes 1 shard a minute and never uses up the ore.",
                 "Its aluminum and kivi are below Y 60, also only in new land. Look at your Extractor to finish.",
             ],
