@@ -235,6 +235,7 @@ Oh The Biomes We've Gone work too.
 | **Oritech** | A big tech mod with animated machines: pulverizer, foundry (alloys), laser drills, and more. It adds nickel and platinum ore; platinum only comes from Oritech, and old areas get it through Retrogen |
 | **Lilypad of Fertility** | From Reliquary. Place it on water among your crops and everything nearby grows faster; the closer, the faster, and several lilypads stack. Made from a lily pad and 3 Fertile Essence (rib bone, catalyzing gland, slime pearl and green dye, all mob drops) |
 | **Farming for Blockheads fertilizers** | Red Fertilizer speeds up growth, Green gives more crops, Yellow stops trampling. Use them on farmland. The Market block sells seeds and saplings for emeralds |
+| **Mob Grinding Utils** | Parts for mob farms: Fans push mobs along, Spikes and the Mob Masher kill them, the Absorption Hopper picks up drops and XP, and the XP can be stored as a fluid in a tank |
 
 If a key does nothing, look for a clash in **Options → Controls → Key Binds**.
 
